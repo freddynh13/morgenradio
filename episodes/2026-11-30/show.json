@@ -1,0 +1,813 @@
+{
+  "date": "2026-11-30",
+  "dato_tekst": "mandag den 30. november 2026",
+  "title": "Luftalarm i beredskabet, Sánchez trækker sig og AGF's perfekte uge",
+  "station": "Morgenradio",
+  "slogan": "Frederiks personlige morgen",
+  "generated_at": "2026-11-30T14:43:32+01:00",
+  "tema": "Nye danske beredskabsanbefalinger med luftalarm og krisepjece fylder mest — krydret med politisk drama i Sydeuropa og en perfekt AGF-uge.",
+  "items": [
+    {
+      "type": "clip",
+      "src": "clip_00.mp3",
+      "duration": 335.43,
+      "label": "God morgen + vejret · Nyhederne",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "God morgen, Frederik. Det er mandag den 30. november, og du er landet i Morgenradio.",
+          "segment": "intro",
+          "start": 8.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Sidste mandag i november. Det er næsten jul, hvis man vil.",
+          "segment": "intro",
+          "start": 14.15
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Jeg vil gerne. Men først: myndighederne har i dag opdateret anbefalingerne for kriser.",
+          "segment": "intro",
+          "start": 18.41
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, og der er kommet en helt ny alarm i det danske beredskab. Den vender vi om lidt.",
+          "segment": "intro",
+          "start": 24.33
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi skal også til Spanien, hvor Pedro Sánchez trækker sig som partileder.",
+          "segment": "intro",
+          "start": 29.91
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så har AGF kronet en perfekt uge. Det kommer i sporten.",
+          "segment": "intro",
+          "start": 34.81
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vejret må vi nøjes med at kigge ud ad vinduet på i dag. Vi har simpelthen ingen vejrdata.",
+          "segment": "intro",
+          "start": 39.82
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Så det officielle råd herfra er: stik en hånd ud, Frederik, og klæd dig derefter.",
+          "segment": "intro",
+          "start": 46.37
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Solidt. Vi starter med nyhederne.",
+          "segment": "intro",
+          "start": 52.05
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Styrelsen for Samfundssikkerhed har i dag lanceret en ny pjece om krise og beredskab.",
+          "segment": "nyheder",
+          "start": 57.46
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og tonen er ligefrem. Der er krig i Europa, og Danmark står i en alvorlig sikkerhedspolitisk situation.",
+          "segment": "nyheder",
+          "start": 64.46
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er ordene fra pjecen, ja. Der var pressemøde i Ministeriet for Samfundssikkerhed og Beredskab i dag.",
+          "segment": "nyheder",
+          "start": 71.58
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ministeren, Lisbeth Bech-Nielsen fra SF, sagde, at det gør en forskel, at vi er forberedte, og at vi er klar til at hjælpe hinanden.",
+          "segment": "nyheder",
+          "start": 79.04
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og én ting er helt ny: luftalarmen bliver indført i det danske beredskab.",
+          "segment": "nyheder",
+          "start": 87.03
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hvordan adskiller den sig fra den sirene, vi kender?",
+          "segment": "nyheder",
+          "start": 93.1
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det eksisterende varselssignal betyder, at du skal søge indenfor og orientere dig om situationen.",
+          "segment": "nyheder",
+          "start": 96.41
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Luftalarmen betyder noget andet: du skal straks søge dækning.",
+          "segment": "nyheder",
+          "start": 102.92
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og lyden er en anden. Det er hurtigt faldende toner, hver tone varer cirka ét sekund.",
+          "segment": "nyheder",
+          "start": 107.95
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Serien varer i alt 45 sekunder, og signalet gentages. Betydningen er: søg straks dækning.",
+          "segment": "nyheder",
+          "start": 114.55
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Den lyder både fra de fysiske sirener og via Sirenen på mobilen.",
+          "segment": "nyheder",
+          "start": 123.29
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Myndighederne nævner for eksempel en farlig drone som en situation, hvor den kan lyde.",
+          "segment": "nyheder",
+          "start": 127.52
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det betyder ikke, at der sker skade på mennesker. Men risikoen er der, og derfor skal man hurtigt i dækning.",
+          "segment": "nyheder",
+          "start": 133.08
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og på pressemødet lød det, at man arbejder med det, vi har her og nu. Altså dækning i eksisterende bygninger.",
+          "segment": "nyheder",
+          "start": 140.56
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Pjecen er ude nu, og den samler også de øvrige anbefalinger til kriser og katastrofer. Det er DR, der refererer.",
+          "segment": "nyheder",
+          "start": 147.88
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så til Spanien. Pedro Sánchez trækker sig som leder af det socialdemokratiske parti PSOE.",
+          "segment": "nyheder",
+          "start": 156.86
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Efter søndagens valgnederlag. Og det stopper ikke der, vel?",
+          "segment": "nyheder",
+          "start": 164.53
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nej, ifølge Reuters opgiver han også sit mandat i parlamentets underhus.",
+          "segment": "nyheder",
+          "start": 168.67
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er altså under et døgn efter, han sagde, at partiet skulle kæmpe videre fra oppositionen.",
+          "segment": "nyheder",
+          "start": 174.6
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Præcis. Avisen El País skriver, at han meddelte det på et møde i partiledelsen.",
+          "segment": "nyheder",
+          "start": 180.48
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og han havde selv udskrevet valget. Partiet mistede fem mandater og endte på 116.",
+          "segment": "nyheder",
+          "start": 186.14
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Mens Partido Popular og det indvandrerkritiske Vox tilsammen har sikret sig et absolut flertal.",
+          "segment": "nyheder",
+          "start": 193.48
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Otte år ved magten er altså slut. Han fortsætter dog som fungerende premierminister med begrænsede beføjelser.",
+          "segment": "nyheder",
+          "start": 199.7
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Indtil der er en ny regering. Og PSOE får en midlertidig ledelse frem til efter valgene til maj.",
+          "segment": "nyheder",
+          "start": 207.81
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og mens vi er i Sydeuropa: en appeldomstol i Paris har i dag fundet Nicolas Sarkozy skyldig.",
+          "segment": "nyheder",
+          "start": 215.61
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "I ulovlig finansiering af præsidentkampagnen i 2007, ja. Domstolen stadfæster dommen fra sidste år.",
+          "segment": "nyheder",
+          "start": 222.19
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Han blev i september sidste år idømt fem års fængsel i sagen om kampagnemidler fra Libyens regering.",
+          "segment": "nyheder",
+          "start": 229.54
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Appeldomstolen har ikke fastsat straffen endnu, og der mangler afgørelse i tre andre anklagepunkter.",
+          "segment": "nyheder",
+          "start": 236.67
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Sarkozy har hele vejen nægtet sig skyldig.",
+          "segment": "nyheder",
+          "start": 244.07
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så en historie, du nok får til frokost på bureauet, Frederik: datacentrene kan ikke komme på det danske elnet lige nu.",
+          "segment": "nyheder",
+          "start": 247.73
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nå? Hvad er problemet?",
+          "segment": "nyheder",
+          "start": 255.99
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Transmissionsnettet skal udbygges først. Ellers kan der ikke indgås nye tilslutningsaftaler i den størrelsesorden.",
+          "segment": "nyheder",
+          "start": 257.93
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er Energinet, der melder det. Konstitueret direktør Søren Dupont Kristensen kalder det ikke tilfredsstillende for de projekter, der må vente.",
+          "segment": "nyheder",
+          "start": 265.35
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Han kalder det en bunden opgave at finde løsninger, men siger, at der er behov for nytænkning.",
+          "segment": "nyheder",
+          "start": 275.33
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Batterianlæg kan dog godt tilsluttes. Bare det sker sammen med grønne anlæg, altså solceller eller vindmøller.",
+          "segment": "nyheder",
+          "start": 281.64
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og til sidst: Sverige har fået en regering efter 78 dage.",
+          "segment": "nyheder",
+          "start": 289.45
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Med en gammel kending. Ulf Kristersson fortsætter som statsminister.",
+          "segment": "nyheder",
+          "start": 294.33
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "127 stemte for, 158 imod og 68 afstod. Der var altså ikke flertal imod ham.",
+          "segment": "nyheder",
+          "start": 299.68
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Selvom de rødgrønne vandt valget i september. De kunne bare ikke blive enige indbyrdes.",
+          "segment": "nyheder",
+          "start": 308.52
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nu er det en firkløverregering med Moderaterne, Kristendemokraterne, Liberalerne og Centerpartiet.",
+          "segment": "nyheder",
+          "start": 313.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Døbt samarbejdsregeringen. Kristersson sagde selv, at det ikke bliver nogen nem opgave.",
+          "segment": "nyheder",
+          "start": 319.7
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det var nyhederne. Og vi har brug for lidt luft nu.",
+          "segment": "nyheder",
+          "start": 325.98
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det har vi. Her er Tobias Rahim og Andreas Odbjerg med \"STOR MAND\".",
+          "segment": "nyheder",
+          "start": 330.16
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:0BGEImCBesJKIm5kZ0fOkH",
+      "name": "STOR MAND (feat. Andreas Odbjerg)",
+      "artist": "Tobias Rahim, andreas odbjerg",
+      "album": "Når sjælen kaster op",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739b6acf87601a2caa4c971c45",
+      "duration_ms": 182816,
+      "url": "https://open.spotify.com/track/0BGEImCBesJKIm5kZ0fOkH",
+      "kobling": "Vækker med dansk energi og godt humør til en mandag morgen, hvor nyhederne ellers er lidt alvorlige."
+    },
+    {
+      "type": "clip",
+      "src": "clip_01.mp3",
+      "duration": 116.58,
+      "label": "Nyt fra Aarhus · Sporten",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "Den der sang fylder altså et helt køkken ud en mandag morgen.",
+          "segment": "aarhus",
+          "start": 2.63
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Den fylder også en cykelsti. Jeg har set folk synge med ved Ringgaden.",
+          "segment": "aarhus",
+          "start": 7.14
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og lidt Aarhus-nyt: der er midtjysk opgør på vej, Silkeborg IF mod AGF.",
+          "segment": "aarhus",
+          "start": 11.94
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, og den er sat op til tv og stream, så den skal nok være til at finde.",
+          "segment": "aarhus",
+          "start": 17.88
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvor meget betyder sådan en kamp for stemningen i byen?",
+          "segment": "aarhus",
+          "start": 23.28
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Altså, Silkeborg ude er aldrig bare en kamp. Det er en temperaturmåling.",
+          "segment": "aarhus",
+          "start": 28.03
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og AGF kommer i hvert fald i godt humør, som vi skal høre om lige om lidt.",
+          "segment": "aarhus",
+          "start": 34.29
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så er vi der. AGF har kronet en perfekt uge med ny storsejr.",
+          "segment": "sport",
+          "start": 41.33
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvor perfekt er perfekt?",
+          "segment": "sport",
+          "start": 46.84
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Perfekt nok til at DR Sporten bruger ordet. Og storsejr oveni.",
+          "segment": "sport",
+          "start": 49.51
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Frederik, du må gerne lade den sidde lidt i kroppen i dag.",
+          "segment": "sport",
+          "start": 55.0
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Danskerne var også i målhumør i Toulouse, der vandt deres kamp.",
+          "segment": "sport",
+          "start": 58.21
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er en god weekend for dansk eksportfodbold.",
+          "segment": "sport",
+          "start": 62.39
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og en knap så god en for Manchester United. Det var et ydmygende nederlag.",
+          "segment": "sport",
+          "start": 65.67
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvor slemt?",
+          "segment": "sport",
+          "start": 71.4
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Norske Nettavisen kalder det nye skrækktal. Og Kristoffer Ajer scorede.",
+          "segment": "sport",
+          "start": 72.68
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ha! Der er noget poetisk over det.",
+          "segment": "sport",
+          "start": 79.31
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så er der dommersnak fra England. Manchester City mener sig snydt for et straffespark.",
+          "segment": "sport",
+          "start": 81.89
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvad skete der?",
+          "segment": "sport",
+          "start": 87.49
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "En udstrakt arm blev dømt i naturlig position. Eksperterne er uenige og mener, City blev frarøvet et afgørende straffespark.",
+          "segment": "sport",
+          "start": 89.04
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Den der naturlige position er vist fodboldens mest unaturlige begreb.",
+          "segment": "sport",
+          "start": 99.23
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er den eneste regel, hvor alle kender svaret, og ingen er enige.",
+          "segment": "sport",
+          "start": 105.7
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi lader den ligge der. Og skruer op i stedet.",
+          "segment": "sport",
+          "start": 110.74
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Dua Lipa, \"Levitating\".",
+          "segment": "sport",
+          "start": 114.39
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:39LLxExYz6ewLAcYrzQQyP",
+      "name": "Levitating",
+      "artist": "Dua Lipa",
+      "album": "Future Nostalgia",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c88bae7846e62a8ba59ee0bd",
+      "duration_ms": 203807,
+      "url": "https://open.spotify.com/track/39LLxExYz6ewLAcYrzQQyP",
+      "kobling": ""
+    },
+    {
+      "type": "clip",
+      "src": "clip_02.mp3",
+      "duration": 76.58,
+      "label": "Musiknyt",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "Der er ingen mandag, den sang ikke kan redde.",
+          "segment": "musik",
+          "start": 2.63
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så til noget, der faktisk er lidt historisk. Soundtracket til GTA VI er røget ind som nummer et på Billboard.",
+          "segment": "musik",
+          "start": 6.12
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Som det første computerspil-soundtrack nogensinde?",
+          "segment": "musik",
+          "start": 13.96
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, ifølge Pitchfork. Og det er den største uge for et soundtrack med flere kunstnere siden A Star Is Born.",
+          "segment": "musik",
+          "start": 17.64
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hold da op. Det siger noget om, hvor musik bliver opdaget nu.",
+          "segment": "musik",
+          "start": 25.65
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og der er en sidehistorie. Carly Rae Jepsen er tilbage i den britiske top 40.",
+          "segment": "musik",
+          "start": 30.28
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Med \"Run Away With Me\"?",
+          "segment": "musik",
+          "start": 36.05
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Præcis. Den bruges i spillet, og nu har den nået et nyt højdepunkt på listen. Hun kalder det selv et plottwist.",
+          "segment": "musik",
+          "start": 38.19
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Altså, Frederik, det er jo nærmest en case i placering og rækkevidde.",
+          "segment": "musik",
+          "start": 45.68
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Et needle drop er vist årets stærkeste kanal.",
+          "segment": "musik",
+          "start": 50.14
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så en til kalenderen langt ude i fremtiden: The Chemical Brothers headliner All Points East i London i 2027.",
+          "segment": "musik",
+          "start": 54.56
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Med The Streets, The Avalanches og Kelly Lee Owens på plakaten. Det skriver NME.",
+          "segment": "musik",
+          "start": 62.49
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "2027. Jeg har ikke engang planlagt denne uge.",
+          "segment": "musik",
+          "start": 67.52
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Så lad os tage en forsmag nu. Chemical Brothers og Q-Tip, \"Galvanize\".",
+          "segment": "musik",
+          "start": 71.29
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:4bz7uB4edifWKJXSDxwHcs",
+      "name": "Galvanize",
+      "artist": "The Chemical Brothers, Q-Tip",
+      "album": "Push The Button",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738e8f975a2b364769040c8169",
+      "duration_ms": 393813,
+      "url": "https://open.spotify.com/track/4bz7uB4edifWKJXSDxwHcs",
+      "kobling": "Direkte kobling til musiknyt: Chemical Brothers er netop annonceret som headliner på All Points East 2027 sammen med The Streets, og Carly Rae Jepsen er tilbage på hitlisterne takket være GTA VI."
+    },
+    {
+      "type": "clip",
+      "src": "clip_03.mp3",
+      "duration": 72.92,
+      "label": "Dagens lette historie · Tak for i dag",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så skal vi slutte et helt andet sted. I en fødehule i Zoologisk Have.",
+          "segment": "let",
+          "start": 2.63
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Der er født en isbjørneunge. Natten til lørdag.",
+          "segment": "let",
+          "start": 7.33
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Mindst én. De ved ikke, om der gemmer sig en mere derinde.",
+          "segment": "let",
+          "start": 9.83
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nej, seriøst?",
+          "segment": "let",
+          "start": 13.71
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja, det er for tidligt at sige, skriver zoo i en pressemeddelelse.",
+          "segment": "let",
+          "start": 15.94
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Zoodirektør Mads Frost Bertelsen siger, at de har glædet sig til dagen.",
+          "segment": "let",
+          "start": 20.76
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Men også at de første uger kan være svære, og at ro omkring dyrene er afgørende.",
+          "segment": "let",
+          "start": 26.44
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Så ungen bliver i hulen hos moderen de første måneder. Helt naturligt.",
+          "segment": "let",
+          "start": 33.01
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og den anden isbjørnehun ventes også at føde hen over vinteren.",
+          "segment": "let",
+          "start": 38.59
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "En travl vinter i den afdeling.",
+          "segment": "let",
+          "start": 43.02
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og dermed er vi ved vejs ende, Frederik. Tak fordi du lagde øre til.",
+          "segment": "outro",
+          "start": 48.38
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Husk nu lige den nye pjece, hvis du falder over den. Den er værd at kigge i.",
+          "segment": "outro",
+          "start": 53.33
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja. Og ellers: god mandag derude i Aarhus.",
+          "segment": "outro",
+          "start": 58.45
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Vi er tilbage i morgen. Hav en god en.",
+          "segment": "outro",
+          "start": 62.99
+        }
+      ]
+    }
+  ],
+  "podcast": "podcast.mp3",
+  "podcast_duration": 613.89,
+  "sources": [
+    {
+      "segment": "nyheder",
+      "titel": "Luftalarm og hjemmeberedskab: Her er de opdaterede krise-anbefalinger",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/luftalarm-og-hjemmeberedskab-her-er-de-opdaterede-krise-anbefalinger"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Pedro Sánchez træder tilbage som partileder efter valgnederlag",
+      "kilde": "DR Udland",
+      "link": "https://www.dr.dk/nyheder/udland/pedro-sanchez-traeder-tilbage-som-partileder-efter-valgnederlag"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Fransk appeldomstol finder Sarkozy skyldig i sag om ulovlig finansiering",
+      "kilde": "DR Nyheder",
+      "link": "https://www.dr.dk/nyheder/seneste/fransk-appeldomstol-finder-sarkozy-skyldig-i-sag-om-ulovlig-finansiering"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Datacentre kan ikke tilsluttes dansk elnet, som situationen er nu",
+      "kilde": "DR Nyheder",
+      "link": "https://www.dr.dk/nyheder/seneste/datacentre-kan-ikke-tilsluttes-dansk-elnet-som-situationen-er-nu"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Efter 78 dage får Sverige en ny regering med en gammel kending i spidsen",
+      "kilde": "DR Udland",
+      "link": "https://www.dr.dk/nyheder/udland/efter-78-dage-faar-sverige-en-ny-regering-med-en-gammel-kending-i-spidsen"
+    },
+    {
+      "segment": "aarhus",
+      "titel": "Silkeborg IF - Aarhus GF TV & Stream | TV-tid, kanal",
+      "kilde": "TVkampen.com",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56R2h5QlBFbi1ZaU92RVh4dWYzWTRHcTF3dHBmQTBEZEU1LVk4QUFMYVFreE1HRi1YM1k2dEhsRnIwbTRYX1AtTG0yYjZGU1RSODlOT1VHbndwT3IxTmR5SmNIS1BsN3JiMV9jeg?oc=5"
+    },
+    {
+      "segment": "sport",
+      "titel": "Udstrakt arm blev dømt 'i naturlig position': City frarøvet afgørende straffespark, vurderer eksperter",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12946179#liveblog-embed"
+    },
+    {
+      "segment": "sport",
+      "titel": "Nye skrekktall for Manchester United etter ydmykende tap",
+      "kilde": "Nettavisen",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNakljMjR6a3Bxb09HQWU3Y0hxY2kybHdlYVBlYWhtSUU5c2MtdnowU3NfdmNYUU0wODFEV1E2QTB5aXZFLWtDSVByS2swbGFZQ3ZWNXJMQ1Fhajl5Uk5zUldiUC0ycEZ3dzdvZTBLenN2OF9jTFYyYlViQkQwTE81TldYS0I5bzRwTjJYYlNfVm9SQTdFMnNid2x6VHZmeFItYUJXNjc4QXVnZmwxYnNmUXNzQQ?oc=5"
+    },
+    {
+      "segment": "sport",
+      "titel": "AGF kroner perfekt uge med ny storsejr",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12945715#liveblog-embed"
+    },
+    {
+      "segment": "sport",
+      "titel": "Danskerne var i målhumør i Toulouse-sejr",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12945574#liveblog-embed"
+    },
+    {
+      "segment": "musik",
+      "titel": "GTA VI Becomes First Video Game Soundtrack to Hit No. 1 on Billboard Chart",
+      "kilde": "Pitchfork News",
+      "link": "https://pitchfork.com/story/gta-vi-becomes-first-video-game-soundtrack-to-hit-no-1-on-billboard-chart/"
+    },
+    {
+      "segment": "musik",
+      "titel": "Carly Rae Jepsen reacts to ‘GTA 6’ “plot twist” ‘Run Away With Me’ revival",
+      "kilde": "NME",
+      "link": "https://www.nme.com/news/gaming-news/carly-rae-jepsen-run-away-with-me-grand-theft-auto-6-revival-interview-3977295"
+    },
+    {
+      "segment": "musik",
+      "titel": "The Chemical Brothers to headline London’s All Points East 2027",
+      "kilde": "NME",
+      "link": "https://www.nme.com/news/music/the-chemical-brothers-all-points-east-2027-line-up-tickets-3977224"
+    },
+    {
+      "segment": "let",
+      "titel": "Isbjørneunge født i Zoologisk Have",
+      "kilde": "DR Nyheder",
+      "link": "https://www.dr.dk/nyheder/seneste/isbjoerneunge-foedt-i-zoologisk-have"
+    }
+  ],
+  "kildestatus": {
+    "nyheder/DR Nyheder": "ok (20)",
+    "nyheder/DR Indland": "ok (20)",
+    "nyheder/DR Udland": "ok (20)",
+    "nyheder/TV 2 Nyheder": "ok (0)",
+    "nyheder/Politiken": "ok (20)",
+    "nyheder/Google News DK": "ok (30)",
+    "nyheder/Google News Tech": "ok (40)",
+    "nyheder/Google News Økonomi": "ok (40)",
+    "nyheder/Google News AI & marketing": "ok (40)",
+    "lokalt/TV 2 Østjylland": "ok (0)",
+    "lokalt/Google News Aarhus": "ok (4)",
+    "lokalt/Århus Stiftstidende": "ok (1)",
+    "sport/DR Sporten": "ok (20)",
+    "sport/TV 2 Sport": "ok (0)",
+    "sport/Bold.dk": "ok (1)",
+    "sport/Google News Fodbold": "ok (3)",
+    "sport/Google News Sport": "ok (40)",
+    "musik/GAFFA": "ok (0)",
+    "musik/Soundvenue": "ok (10)",
+    "musik/Pitchfork News": "ok (30)",
+    "musik/NME": "ok (10)",
+    "musik/Google News Musik": "ok (11)"
+  },
+  "test": false
+}

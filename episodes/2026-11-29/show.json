@@ -1,0 +1,885 @@
+{
+  "date": "2026-11-29",
+  "dato_tekst": "søndag den 29. november 2026",
+  "title": "Spansk valg, telelæk og Kesslers comeback",
+  "station": "Morgenradio",
+  "slogan": "Frederiks personlige morgen",
+  "generated_at": "2026-11-29T12:58:37+01:00",
+  "tema": "Spanien går til valg, dansk telekunde-datalæk fylder herhjemme — og Mikkel Kessler vandt sit comeback i ringen.",
+  "items": [
+    {
+      "type": "clip",
+      "src": "clip_00.mp3",
+      "duration": 316.6,
+      "label": "God morgen + vejret · Nyhederne",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "Godmorgen, Frederik! Du lytter til Morgenradio, og det er søndag den 29. november.",
+          "segment": "intro",
+          "start": 8.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Godmorgen. Sidste søndag i november. Det er næsten december.",
+          "segment": "intro",
+          "start": 14.09
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi skal til Spanien, hvor der er valg i dag. Og så er der det der datalæk hos teleselskaberne.",
+          "segment": "intro",
+          "start": 18.36
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og Kessler. Mikkel Kessler stod i en ring i går aftes. Det glæder jeg mig til.",
+          "segment": "intro",
+          "start": 24.09
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Men først vejret i Aarhus. Og jeg vil gerne sige undskyld på forhånd.",
+          "segment": "intro",
+          "start": 28.03
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Åh nej.",
+          "segment": "intro",
+          "start": 32.94
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "To grader og overskyet lige nu. I løbet af dagen let støvregn, og hundrede procent risiko for nedbør.",
+          "segment": "intro",
+          "start": 34.28
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hundrede. Ikke halvfems. Hundrede.",
+          "segment": "intro",
+          "start": 41.33
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vind op til ti meter i sekundet. Så cyklen bliver en forhandling i dag, Frederik.",
+          "segment": "intro",
+          "start": 44.74
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og solen står op 08:23 og går ned 15:51. Det er syv en halv time dagslys.",
+          "segment": "intro",
+          "start": 50.23
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nå. Lad os komme i gang.",
+          "segment": "intro",
+          "start": 59.06
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Spanien stemmer i dag. Parlamentsvalg, og det ligner et tæt et.",
+          "segment": "nyheder",
+          "start": 63.73
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hvad er det, der fylder dernede?",
+          "segment": "nyheder",
+          "start": 68.8
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Migration, boligmarked og leveomkostninger. Det er de tre tunge emner, skriver DR.",
+          "segment": "nyheder",
+          "start": 71.1
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Bolig igen. Det er jo nærmest den samme valgkamp overalt lige nu.",
+          "segment": "nyheder",
+          "start": 77.51
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja. Og ifølge Politiken kan højrefløjen dufte sejren. Flere målinger peger på, at det nationalkonservative Vox får de mandater, der kan vippe Pedro Sánchez af pinden.",
+          "segment": "nyheder",
+          "start": 82.33
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Efter otte år som premierminister.",
+          "segment": "nyheder",
+          "start": 94.12
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Præcis. Og han har jo overlevet før, så han forsøger et comeback. Vi ved mere i aften.",
+          "segment": "nyheder",
+          "start": 96.71
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Så er der det her sms-læk herhjemme, som bare bliver ved med at vokse.",
+          "segment": "nyheder",
+          "start": 103.23
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja. Det startede hos en teleudbyder, der hedder OnlineCity, som sender sms'er ud i stor stil for virksomheder.",
+          "segment": "nyheder",
+          "start": 107.82
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og nu er TDC Brands også ramt. Det er YouSee og Telmore.",
+          "segment": "nyheder",
+          "start": 116.69
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og billetten.dk. Ifølge DR og Politiken blev bruddet konstateret fredag aften.",
+          "segment": "nyheder",
+          "start": 122.07
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hvad er det så, de uvedkommende har fået fat i?",
+          "segment": "nyheder",
+          "start": 129.23
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hos billetten.dk er det mobilnumre, afsendernavne og de første tyve tegn af beskeden. For sms'er sendt mellem 22. oktober og 21. november.",
+          "segment": "nyheder",
+          "start": 132.99
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Tyve tegn er nok til, at en svindler kan lyde overbevisende.",
+          "segment": "nyheder",
+          "start": 144.97
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Netop derfor lyder opfordringen: vær opmærksom på sms'er og opkald, du ikke venter. Udlever aldrig adgangskoder, og reagér ikke på krav om betaling via sms.",
+          "segment": "nyheder",
+          "start": 149.42
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "TDC Brands siger, det er en begrænset del af kunderne, og at de berørte bliver kontaktet.",
+          "segment": "nyheder",
+          "start": 161.25
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og de understreger, at private beskeder mellem mennesker ikke er med i lækket.",
+          "segment": "nyheder",
+          "start": 167.23
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "I går kom det frem, at Det Danske Spejderkorps, bilkoncernen Semler og en masse gymnasieelever også var ramt.",
+          "segment": "nyheder",
+          "start": 172.04
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Frederik, du arbejder jo med sms og e-mail i marketing. Det her er nok en samtale, I tager på bureauet i morgen.",
+          "segment": "nyheder",
+          "start": 179.11
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, hvem har egentlig adgang til afsenderlisterne.",
+          "segment": "nyheder",
+          "start": 186.39
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så er der en retssag, jeg ikke havde set komme. OpenAI sagsøger Apple.",
+          "segment": "nyheder",
+          "start": 189.8
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hvad? Den anden vej rundt?",
+          "segment": "nyheder",
+          "start": 195.6
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja, det er et modsøgsmål. OpenAI anklager Apple for tyveri af forretningshemmeligheder, skriver blandt andre Finansavisen.",
+          "segment": "nyheder",
+          "start": 197.6
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Altså to af verdens største selskaber, der skændes om, hvem der kiggede i hvis papirer.",
+          "segment": "nyheder",
+          "start": 206.5
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi kender ikke detaljerne endnu. Samme dag blev Frankrigs kreditvurdering i øvrigt nedgraderet til negativ.",
+          "segment": "nyheder",
+          "start": 213.5
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så er der en ting, folk kan mærke direkte. Elprisen.",
+          "segment": "nyheder",
+          "start": 221.67
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja. November bød på den højeste elpris siden 2022, skriver energiselskabet OK.",
+          "segment": "nyheder",
+          "start": 227.18
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hvor meget taler vi?",
+          "segment": "nyheder",
+          "start": 234.46
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Den rå elpris lå på 2,25 kroner per kilowatt-time. I oktober var den halvanden krone. Det er halvtreds procent op.",
+          "segment": "nyheder",
+          "start": 235.85
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hold da op. På en måned.",
+          "segment": "nyheder",
+          "start": 245.25
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Forklaringen er noget, der hedder dunkelflaute. Vindstille gråvejrsdage og lave temperaturer.",
+          "segment": "nyheder",
+          "start": 247.7
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Dunkelflaute. Det er jo bare vejret i dag med et tysk navn.",
+          "segment": "nyheder",
+          "start": 254.99
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ha! Men det er præcis det. Hverken sol, vind eller de nordiske vandmagasiner kan følge med vinterforbruget, og så tændes der op under gas og kul.",
+          "segment": "nyheder",
+          "start": 259.31
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og gasprisen er høj på grund af konflikten mellem USA og Iran.",
+          "segment": "nyheder",
+          "start": 271.05
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja. Selv i den billigste time i november kostede strømmen 76 øre. Det er aldrig set før.",
+          "segment": "nyheder",
+          "start": 276.19
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og prognosen for december?",
+          "segment": "nyheder",
+          "start": 284.18
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "OK peger på omkring to kroner. Så billigere strøm ligger ikke lige om hjørnet.",
+          "segment": "nyheder",
+          "start": 286.85
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og på Christiansborg venter man stadig på et svar.",
+          "segment": "nyheder",
+          "start": 292.88
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja, regeringen kan stadig ikke sige, hvilke pensionister der får de tusind kroner mere om måneden. Det følger DR's politiske redaktion.",
+          "segment": "nyheder",
+          "start": 296.79
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Tusind kroner er mange penge, når man ikke ved, om man er med.",
+          "segment": "nyheder",
+          "start": 305.06
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nå, Frederik. Det er mørkt udenfor til klokken halv ni, så her er noget, der vækker. Gilli med \"Cabaret\".",
+          "segment": "nyheder",
+          "start": 309.28
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:2h9FJPS3zN0d0U4F7n6GOC",
+      "name": "Cabaret",
+      "artist": "Gilli",
+      "album": "Verden Er Din",
+      "image": "https://i.scdn.co/image/ab67616d0000b27368149cf4243d48664ad2f514",
+      "duration_ms": 143850,
+      "url": "https://open.spotify.com/track/2h9FJPS3zN0d0U4F7n6GOC",
+      "kobling": "Første sang skal vække på en mørk søndag, hvor solen først står op 08:23 — dansk energi og et stort omkvæd."
+    },
+    {
+      "type": "clip",
+      "src": "clip_01.mp3",
+      "duration": 147.72,
+      "label": "Nyt fra Aarhus · Sporten",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Der er altså noget ved Gilli en søndag morgen.",
+          "segment": "aarhus",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er billigere end kaffe. Og så til Aarhus.",
+          "segment": "aarhus",
+          "start": 5.79
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hvor det altså stadig er to grader og støvregn.",
+          "segment": "aarhus",
+          "start": 9.68
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja, og vinden kommer op på ti meter i sekundet. Så hvis du skal ud ad Aarhus Å og ind mod midtbyen, Frederik, så regn med modvind på vejen hjem.",
+          "segment": "aarhus",
+          "start": 13.57
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er altid modvind begge veje. Det er en naturlov i Aarhus.",
+          "segment": "aarhus",
+          "start": 22.52
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Men lyset: solen står op 08:23 og er væk igen 15:51. Så hvis du vil have dagslys i hovedet, skal det være i formiddag.",
+          "segment": "aarhus",
+          "start": 27.19
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og med de elpriser vi lige hørte om, så er en gåtur faktisk den billigste søndagsaktivitet.",
+          "segment": "aarhus",
+          "start": 36.57
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ha! Der fik du den hjem.",
+          "segment": "aarhus",
+          "start": 42.92
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Okay. Mikkel Kessler. Tretten år uden en kamp, og så Brøndby Hallen i går aftes.",
+          "segment": "sport",
+          "start": 47.62
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og hvordan gik det så?",
+          "segment": "sport",
+          "start": 54.09
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Han slog amerikanske Bernard Joseph. Sejr på point, og alle tre dommere var enige om, at Kessler vandt samtlige otte omgange.",
+          "segment": "sport",
+          "start": 55.54
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Samtlige otte. Det er jo ikke en nostalgisk afsked, det er en sejr.",
+          "segment": "sport",
+          "start": 65.7
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nej, og det sagde han selv bagefter. Han var vildt nervøs, og han føler overhovedet ikke, at det er slut.",
+          "segment": "sport",
+          "start": 70.83
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så der kommer mere?",
+          "segment": "sport",
+          "start": 77.23
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det lyder sådan. Det skriver DR Sporten i hvert fald.",
+          "segment": "sport",
+          "start": 79.24
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og i fodbold er der stadig krise på Old Trafford.",
+          "segment": "sport",
+          "start": 82.88
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ydmygelse på hjemmebane, kalder DR Sporten det. Manchester United er bare ikke kommet ud af det.",
+          "segment": "sport",
+          "start": 86.61
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvor længe har vi sagt den sætning nu?",
+          "segment": "sport",
+          "start": 93.7
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "For længe. Til gengæld var der dansk guld hos Lazio. Gustav Isaksen og Oliver Provstgaard scorede begge i en Lazio-sejr.",
+          "segment": "sport",
+          "start": 96.29
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "To danske mål i samme kamp. Det er pænt.",
+          "segment": "sport",
+          "start": 104.73
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og i dag er der Arsenal mod Manchester City. Haaland mod Ødegaard.",
+          "segment": "sport",
+          "start": 108.34
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Jeg så, at norske eksperter slår Haaland-alarm?",
+          "segment": "sport",
+          "start": 112.94
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, Dagbladet skriver, at det kan blive en krise. Og så kører der i forvejen rygter om et skifte i 2027. Real Madrid, Barcelona eller City.",
+          "segment": "sport",
+          "start": 116.74
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er jo tre ret forskellige fremtider.",
+          "segment": "sport",
+          "start": 128.02
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og apropos Real Madrid: de tabte et chokopgør, og en af stjernerne blev udvist. Det skriver VG.",
+          "segment": "sport",
+          "start": 130.85
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Efter elleve sejre i træk var på tegnebrættet. Av.",
+          "segment": "sport",
+          "start": 137.4
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Så hvis du skal have fodbold i dag, Frederik, så er det Arsenal-City, der er aftenens.",
+          "segment": "sport",
+          "start": 141.75
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "src": "clip_02.mp3",
+      "duration": 122.21,
+      "label": "Musiknyt",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi skal have en trist besked med. Mike Love er død.",
+          "segment": "musik",
+          "start": 2.63
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Beach Boys-forsangeren. 85 år gammel.",
+          "segment": "musik",
+          "start": 7.09
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja, han døde lørdag omgivet af sin familie. Det skriver Soundvenue med henvisning til blandt andre Variety.",
+          "segment": "musik",
+          "start": 10.18
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Han var med fra starten i 1961. Det eneste medlem, der var med hele vejen frem til i år.",
+          "segment": "musik",
+          "start": 19.22
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og han var stemmen på rigtig mange af de sange, folk kender.",
+          "segment": "musik",
+          "start": 25.95
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Han var også en splittende figur. Der var konflikter med de andre, ikke mindst med fætteren Brian Wilson, som døde sidste år.",
+          "segment": "musik",
+          "start": 31.28
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Men hans presseansvarlige kalder ham et amerikansk kulturikon, der inspirerede generationer af musikere.",
+          "segment": "musik",
+          "start": 40.84
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og han spillede jo næsten til det sidste. I oktober sad han ned på scenen til de sidste to shows.",
+          "segment": "musik",
+          "start": 47.45
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi spiller ham om lidt.",
+          "segment": "musik",
+          "start": 55.58
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Noah Kahan var i Royal Arena i går. Udsolgt.",
+          "segment": "musik",
+          "start": 56.82
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvordan var det?",
+          "segment": "musik",
+          "start": 61.59
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Soundvenue skriver, at han startede herligt skævt ud, men endte underligt mekanisk.",
+          "segment": "musik",
+          "start": 62.56
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hm, okay. Hvad var problemet?",
+          "segment": "musik",
+          "start": 68.28
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Et mismatch. Hans lyd er organisk og lille, og showet var stort, kommercielt og maskinelt. Med en meget træt mand bagved.",
+          "segment": "musik",
+          "start": 71.69
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og han taler jo meget åbent om angst og OCD fra scenen. Det er vel en del af hvorfor folk møder op.",
+          "segment": "musik",
+          "start": 78.4
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Helt klart. Sangene fungerer som et fælles åndedrag for folk, der kæmper med det samme.",
+          "segment": "musik",
+          "start": 86.02
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så en kort en: Lana Del Rey har meldt ud om sit countryalbum.",
+          "segment": "musik",
+          "start": 92.3
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det, der har skiftet navn tre gange?",
+          "segment": "musik",
+          "start": 97.4
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Netop. Først Lasso, så The Right Person Will Stay, og nu hedder det Stove.",
+          "segment": "musik",
+          "start": 99.95
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og hvornår kommer det?",
+          "segment": "musik",
+          "start": 106.4
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hun siger, hun tager sin tid med at kokkerere, og at det udkommer på det rette tidspunkt.",
+          "segment": "musik",
+          "start": 107.82
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er altså ikke en dato.",
+          "segment": "musik",
+          "start": 112.93
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nej. Men nu til Mike Love. Her er The Beach Boys med \"Good Vibrations\".",
+          "segment": "musik",
+          "start": 115.43
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:5t9KYe0Fhd5cW6UYT4qP8f",
+      "name": "Good Vibrations - Remastered 2001",
+      "artist": "The Beach Boys",
+      "album": "Smiley Smile (Remastered)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273fb9dac3244b8486758058a81",
+      "duration_ms": 219026,
+      "url": "https://open.spotify.com/track/5t9KYe0Fhd5cW6UYT4qP8f",
+      "kobling": "Mike Love, medstifter og forsanger i The Beach Boys, er død 85 år gammel — 'Good Vibrations' er hans store medskrevne klassiker. Alternativt Noah Kahan, der netop har spillet i Royal Arena."
+    },
+    {
+      "type": "clip",
+      "src": "clip_03.mp3",
+      "duration": 75.18,
+      "label": "Dagens lette historie · Tak for i dag",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Sofie. Jeg har fundet dagens bedste overskrift.",
+          "segment": "let",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Kom med den.",
+          "segment": "let",
+          "start": 5.85
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hummere er taget på hotel.",
+          "segment": "let",
+          "start": 7.0
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvad betyder det?",
+          "segment": "let",
+          "start": 8.91
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Op til nytår er efterspørgslen på friske hummere så stor, at Kristian Borbjerggaard fra Venø Seafood allerede har samlet flere ton.",
+          "segment": "let",
+          "start": 10.28
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Flere ton hummer. Okay.",
+          "segment": "let",
+          "start": 20.52
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og de holdes levende i tanke ude på Venø, indtil de skal bruges til nytårsmenuen. Det skriver DR.",
+          "segment": "let",
+          "start": 23.16
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så det er sådan en all inclusive, hvor man ikke selv har booket.",
+          "segment": "let",
+          "start": 30.59
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Præcis. Og udtjekning er den 31. december.",
+          "segment": "let",
+          "start": 35.41
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nu har jeg det lidt dårligt med det.",
+          "segment": "let",
+          "start": 39.71
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og det var Morgenradio for i dag, Frederik.",
+          "segment": "outro",
+          "start": 45.05
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Spanien stemmer, Kessler vandt alle otte omgange, og du skal passe på mærkelige sms'er.",
+          "segment": "outro",
+          "start": 49.0
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og tag en jakke på. To grader og støvregn hele dagen.",
+          "segment": "outro",
+          "start": 55.83
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Rigtig god søndag derude.",
+          "segment": "outro",
+          "start": 61.05
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi slutter dansk og med lidt løft. Her er Hjalmer med \"Hvis Du Går\".",
+          "segment": "outro",
+          "start": 63.27
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:2POOLkEGQC5JMEN6rtqDRa",
+      "name": "Hvis Du Går",
+      "artist": "Hjalmer",
+      "album": "Skabt Til At Være Ung",
+      "image": "https://i.scdn.co/image/ab67616d0000b273993e03e9a3df073d93a6ea55",
+      "duration_ms": 194993,
+      "url": "https://open.spotify.com/track/2POOLkEGQC5JMEN6rtqDRa",
+      "kobling": "Dansk afslutning med løft — holder balancen mellem dansk og internationalt hen over udsendelsen."
+    }
+  ],
+  "podcast": "podcast.mp3",
+  "podcast_duration": 674.09,
+  "sources": [
+    {
+      "segment": "nyheder",
+      "titel": "Spanien går til valg",
+      "kilde": "DR Udland",
+      "link": "https://www.dr.dk/nyheder/udland/spanien-gaar-til-valg"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "TDC og billetudbyder også ramt af datalæk hos teleudbyder",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/tdc-og-billetudbyder-ogsaa-ramt-af-datalaek-hos-teleudbyder"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Verdensnyheter, 28. november: OpenAI saksøker Apple for underslag av forretningshemmeligheter, Frankrikes kredittvurdering nedgradert til «negativ».",
+      "kilde": "Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPN1Y4dnBodFk1SWFFN2lfdzlCSE5mbkl0Qk0xdlVhZFhBRlRnQS00RmF3MzJ3ak5tby10Y3RNcnhtZ01Ib3picXJmV20tWUtsT3BDTEpkZWpBNmhPeUtBVzgyam1FNkh6NXU1VHVXTGdqcnhacjZYdWtSR2x2N0ZMdTcyUU8zd1lSR1cxQnUwT21fSkFsektORTJUQ3hTZWxKNWNqTTBnNjd6SHhsckowRHNKZnBCNUlQNWNBVlhoV1dMZTkyMW9BWVBQRUtYWWQ0R2ltaXF3?oc=5"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "November bød på højeste elpris siden 2022",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/november-boed-paa-hoejeste-elpris-siden-2022"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Regeringen kan stadig ikke svare på, hvilke pensionister der får 1000 kroner mere om måneden",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/politik/live-seneste-nyt-fra-dansk-politik-2?focusId=12939726#liveblog-embed"
+    },
+    {
+      "segment": "sport",
+      "titel": "Vildt nervøs Kessler føler overhovedet ikke, at det er slut",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/boksning/mikkel-kessler-goer-comeback-i-bokseringen-efter-13-aar"
+    },
+    {
+      "segment": "sport",
+      "titel": "Manchester Uniteds krise fortsætter efter ydmygelse på hjemmebane",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12934540#liveblog-embed"
+    },
+    {
+      "segment": "sport",
+      "titel": "Eksperter slår Haaland-alarm: - Kan bli krise",
+      "kilde": "Dagbladet",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcDBfaUxoQ1dDVERlckxEdUVVbjBnS0loa0xrdGhfYkIyNm9rLUkyUkpRVlItQ2ZYTEk1V1FUcGJVZmdQTl8ydGdCMkxXcm54ZE9pMmFXOXRNdHlfQmhyM1dleWdNTkFUSmY3VnFCdmlYdlZUZHJJdThZMUJLUERGR1hzQUJhci1YZ3c?oc=5"
+    },
+    {
+      "segment": "sport",
+      "titel": "Real Madrid-stjerne utvist i sjokktap",
+      "kilde": "VG",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qdVpDQ29BcWR4SFM2bFYwdnlXa2JJMEF0QTZsRDBpQmh2a2N4ekdWSkxYYmd0YXN5eDhWQ3NXSFhXUnNEa2pfZlZTRHh4YTNUdzFoSkgtMngyVUdaR1pONDJmZ2UzZVlwaFFTcUZfVlUxN3NTOXI3cm5R?oc=5"
+    },
+    {
+      "segment": "musik",
+      "titel": "Den polariserende Beach Boys-frontmand Mike Love er død",
+      "kilde": "Soundvenue",
+      "link": "https://soundvenue.com/musik/2026/11/kontroversiel-beach-boys-medstifter-er-doed-707092"
+    },
+    {
+      "segment": "musik",
+      "titel": "Noah Kahan startede herligt skævt ud, men endte underligt mekanisk i Royal Arena",
+      "kilde": "Soundvenue",
+      "link": "https://soundvenue.com/musik/2026/11/noah-kahan-startede-herligt-skaevt-ud-men-endte-underligt-mekanisk-i-royal-arena-706858"
+    },
+    {
+      "segment": "musik",
+      "titel": "Lana Del Rey deler opdatering om kommende album",
+      "kilde": "Soundvenue",
+      "link": "https://soundvenue.com/musik/2026/11/lana-del-rey-deler-opdatering-om-sine-kommende-album-707033"
+    },
+    {
+      "segment": "let",
+      "titel": "Koldt vand og stor efterspørgsel sender hummere på hotel",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/reels/koldt-vand-og-stor-efterspoergsel-sender-hummere-paa-hotel"
+    }
+  ],
+  "kildestatus": {
+    "nyheder/DR Nyheder": "ok (20)",
+    "nyheder/DR Indland": "ok (20)",
+    "nyheder/DR Udland": "ok (20)",
+    "nyheder/TV 2 Nyheder": "ok (0)",
+    "nyheder/Politiken": "ok (20)",
+    "nyheder/Google News DK": "ok (30)",
+    "nyheder/Google News Tech": "ok (40)",
+    "nyheder/Google News Økonomi": "ok (40)",
+    "nyheder/Google News AI & marketing": "ok (40)",
+    "lokalt/TV 2 Østjylland": "ok (0)",
+    "lokalt/Google News Aarhus": "ok (2)",
+    "lokalt/Århus Stiftstidende": "ok (1)",
+    "sport/DR Sporten": "ok (20)",
+    "sport/TV 2 Sport": "ok (0)",
+    "sport/Bold.dk": "ok (0)",
+    "sport/Google News Fodbold": "ok (3)",
+    "sport/Google News Sport": "ok (40)",
+    "musik/GAFFA": "ok (0)",
+    "musik/Soundvenue": "ok (10)",
+    "musik/Pitchfork News": "ok (30)",
+    "musik/NME": "ok (10)",
+    "musik/Google News Musik": "ok (12)"
+  },
+  "test": false
+}

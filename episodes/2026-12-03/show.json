@@ -1,0 +1,824 @@
+{
+  "date": "2026-12-03",
+  "dato_tekst": "torsdag den 3. december 2026",
+  "title": "Rekordstrøm, billig benzin og Spotify Wrapped",
+  "station": "Morgenradio",
+  "slogan": "Frederiks personlige morgen",
+  "generated_at": "2026-12-03T03:20:25+01:00",
+  "tema": "Rekordhøje elpriser i dag og faldende brændstofpriser rammer danskernes økonomi – og Spotify Wrapped fylder feeds'ene.",
+  "items": [
+    {
+      "type": "clip",
+      "src": "clip_00.mp3",
+      "duration": 255.97,
+      "label": "God morgen + vejret · Nyhederne",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "Godmorgen, Frederik! Det er torsdag den 3. december, og du har fundet Morgenradio frem. Godt at have dig med.",
+          "segment": "intro",
+          "start": 8.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Godmorgen. Og i dag skal du altså passe på med elkedlen.",
+          "segment": "intro",
+          "start": 16.24
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja, strømmen bliver vanvittigt dyr i løbet af dagen. Vi vender det om lidt.",
+          "segment": "intro",
+          "start": 20.4
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Til gengæld er benzinen blevet billigere, og danskerne har nærmest tømt tankstationerne.",
+          "segment": "intro",
+          "start": 25.97
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi skal også forbi Spotify Wrapped, en FCK-målmand der helst vil glemme i går, og et hemmeligt rum under en nordjysk kirke.",
+          "segment": "intro",
+          "start": 32.5
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Vejret? Jeg har ingen tal til dig i dag, systemet er gået i hi.",
+          "segment": "intro",
+          "start": 41.64
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Men det er december i Aarhus, så regn med gråt og fugtigt. Tag lyset på cyklen, Frederik.",
+          "segment": "intro",
+          "start": 46.32
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og handskerne. Dem glemmer alle i den første uge.",
+          "segment": "intro",
+          "start": 52.93
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nå. Strømmen. Politiken skriver, at prisen på en kilowatt-time i løbet af torsdagen kommer op mod en tier.",
+          "segment": "nyheder",
+          "start": 59.3
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "En tier? For én kilowatt-time?",
+          "segment": "nyheder",
+          "start": 67.22
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Inklusive alt, altså afgifter og transport og det hele. Og grunden er, at vinden har lagt sig over et gråt Europa.",
+          "segment": "nyheder",
+          "start": 69.46
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ingen vind, ingen billig strøm. Så enkelt er det desværre.",
+          "segment": "nyheder",
+          "start": 77.97
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og en af de der strømnørder, som avisen taler med, han siger bare: jeg spiser kold aftensmad torsdag.",
+          "segment": "nyheder",
+          "start": 82.3
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Rugbrødsmadder til aftensmad. Det er jo en livsstil, ikke en besparelse.",
+          "segment": "nyheder",
+          "start": 89.84
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ha! Men pointen holder. Udskyd tørretumbleren og opvasken til sent i aften, hvis du kan.",
+          "segment": "nyheder",
+          "start": 95.22
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Modsat historie ved pumperne. Benzin og diesel faldt to kroner literen i tirsdags.",
+          "segment": "nyheder",
+          "start": 101.79
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og folk reagerede prompte, kan man sige.",
+          "segment": "nyheder",
+          "start": 107.91
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hos OK steg det samlede salg af brændstof med treoghalvtreds procent på én dag. Det siger DR.",
+          "segment": "nyheder",
+          "start": 110.9
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hold da op.",
+          "segment": "nyheder",
+          "start": 117.84
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og hos Circle K lå salget omkring halvtreds procent over det normale. Flere stationer hos OK, Uno-X og Ingo løb kortvarigt tør.",
+          "segment": "nyheder",
+          "start": 118.66
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Altså tør for benzin. Det hører man ikke tit herhjemme.",
+          "segment": "nyheder",
+          "start": 128.15
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "OK's pressechef siger, at han ikke kan forestille sig, at det er sket før. Onsdag var der fyldt op igen hos Ingo.",
+          "segment": "nyheder",
+          "start": 132.25
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og prisfaldet er en del af den skattereform, regeringen indgik med Dansk Folkeparti i november.",
+          "segment": "nyheder",
+          "start": 140.69
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Så det er ikke en tilbudsuge. Det bliver hængende.",
+          "segment": "nyheder",
+          "start": 147.79
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Videre til noget, der er dit arbejdsfelt, Frederik. Fra i dag er det ulovligt i EU at lave de der nudify-apps.",
+          "segment": "nyheder",
+          "start": 151.52
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Altså AI-værktøjer, der klæder identificerbare mennesker af uden samtykke.",
+          "segment": "nyheder",
+          "start": 159.73
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja. DR har talt med seks piger, der har fået deres billeder misbrugt i seksualiseret deepfake-indhold. Én video er set over tolv tusind gange.",
+          "segment": "nyheder",
+          "start": 165.26
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og tallene er skræmmende. EU-Kommissionen vurderer, at der er delt omkring otte millioner deepfakes i 2025. I 2023 var det tre hundrede tusind.",
+          "segment": "nyheder",
+          "start": 176.19
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "EU's kommissær for tech-suverænitet, Henna Virkkunen, kalder det en form for kønsbaseret vold, der primært rammer kvinder og piger.",
+          "segment": "nyheder",
+          "start": 187.34
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Forbuddet rammer også dem, der driver og bruger værktøjerne. Og Elon Musks chatbot Grok er i søgelyset.",
+          "segment": "nyheder",
+          "start": 197.55
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så Nato. Topmødet i Tirana i 2027 er udskudt på ubestemt tid, ventes tidligst holdt i 2028.",
+          "segment": "nyheder",
+          "start": 205.58
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er første gang siden den russiske fuldskalainvasion af Ukraine i 2022, at de toogtredive landes ledere ikke mødes.",
+          "segment": "nyheder",
+          "start": 212.91
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Lars Løkke Rasmussen siger, at man godt ved, hvilken kurs der skal følges, og at det ikke kræver en masse møder at få genbekræftet.",
+          "segment": "nyheder",
+          "start": 222.11
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og lige kort fra tech-verdenen: Nvidias Jensen Huang var i elleve timers høring i Kongressen.",
+          "segment": "nyheder",
+          "start": 232.33
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Elleve timer?",
+          "segment": "nyheder",
+          "start": 239.58
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Elleve. Aftenposten skriver, at han bagefter bliver beskrevet som naiv. Og Wall Street tog et dyk.",
+          "segment": "nyheder",
+          "start": 240.59
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det holder vi øje med. Vi skifter gear med noget dansk og vågent her: Scarlet Pleasure og Deja vu.",
+          "segment": "nyheder",
+          "start": 248.23
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:0tingGcGmcXnRozU493hbr",
+      "name": "Deja vu",
+      "artist": "Scarlet Pleasure",
+      "album": "Limbo/Lagune",
+      "image": "https://i.scdn.co/image/ab67616d0000b27389595fc140d113d602c431d6",
+      "duration_ms": 209090,
+      "url": "https://open.spotify.com/track/0tingGcGmcXnRozU493hbr",
+      "kobling": "Vækker med fuld energi og et dansk navn, der også ligger højt i årets streamingtal."
+    },
+    {
+      "type": "clip",
+      "src": "clip_01.mp3",
+      "duration": 160.72,
+      "label": "Nyt fra Aarhus · Sporten",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Den sang gør altså noget godt ved klokken syv.",
+          "segment": "aarhus",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Den er bedre end kaffe. Og så lige til Aarhus-morgenen.",
+          "segment": "aarhus",
+          "start": 6.32
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Gråt, mørkt, december. Byen ligner en julekalender, der er sat på pause.",
+          "segment": "aarhus",
+          "start": 10.73
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Den var sød. Men der er faktisk et par praktiske ting i dag.",
+          "segment": "aarhus",
+          "start": 16.51
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Strømmen, ja. Hvis du lader en elbil i Aarhus i dag, så vent til efter myldretid.",
+          "segment": "aarhus",
+          "start": 21.33
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og hvis du cykler ind til bureauet, Frederik, så regn med våde veje og dårligt lys.",
+          "segment": "aarhus",
+          "start": 27.83
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Reflekser er ikke pinlige. Det er bare december.",
+          "segment": "aarhus",
+          "start": 34.49
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ellers er det sådan en morgen, hvor man køber en kanelsnegl og kalder det en sejr.",
+          "segment": "aarhus",
+          "start": 38.34
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er faktisk min hele livsfilosofi, bare komprimeret.",
+          "segment": "aarhus",
+          "start": 44.92
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Sport. Og der var fodbold i Parken i går aftes.",
+          "segment": "sport",
+          "start": 52.06
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "FCK mod FC Midtjylland. Og DR Sporten er ikke nådige ved FCK's målmand.",
+          "segment": "sport",
+          "start": 56.0
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvor galt?",
+          "segment": "sport",
+          "start": 61.96
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Midtjylland udnytter en usikker FCK-keeper og tager det første stik. Og så ser han igen skidt ud ved endnu en scoring.",
+          "segment": "sport",
+          "start": 62.8
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Av. To gange på én aften, det sidder altså lidt i kroppen bagefter.",
+          "segment": "sport",
+          "start": 72.7
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja. Det er den slags aften, hvor man helst vil hjem i bilen alene.",
+          "segment": "sport",
+          "start": 78.32
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og AGF var i Brabrand. Det gik heller ikke helt efter planen.",
+          "segment": "sport",
+          "start": 83.86
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nej. Pokalsensationen Brabrand leverer en ny overraskelse mod AGF, skriver DR.",
+          "segment": "sport",
+          "start": 88.97
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er jo nærmest nabolaget derude.",
+          "segment": "sport",
+          "start": 95.52
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det bliver nogle lange frokostpauser i Aarhus i dag.",
+          "segment": "sport",
+          "start": 98.45
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og i England? Thomas Frank mangler stadig den første Premier League-sejr.",
+          "segment": "sport",
+          "start": 102.82
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, og DR kalder det et absurd kollaps. Det er hårde ord.",
+          "segment": "sport",
+          "start": 108.94
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Men det er vel også en hård situation.",
+          "segment": "sport",
+          "start": 113.72
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er det. Og Manchester United tabte til Newcastle. VG skriver, at det er noget af det værste, de har set.",
+          "segment": "sport",
+          "start": 116.91
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hold da op.",
+          "segment": "sport",
+          "start": 125.97
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "NRK hænger især Luke Shaw ud. Aftenposten kalder krisen voksende og sjokkerende dårlig.",
+          "segment": "sport",
+          "start": 126.89
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og i toppen? Arsenal tabte point, så vidt jeg kan se.",
+          "segment": "sport",
+          "start": 134.19
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, de rodede sejren bort i slutminutterne. Et-et mod Brentford, og afstanden ned til City bliver mindre.",
+          "segment": "sport",
+          "start": 138.64
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så det er stadig et mesterskabsræs.",
+          "segment": "sport",
+          "start": 147.45
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er det bestemt. Og det er fint for alle os, der ikke hepper på Arsenal.",
+          "segment": "sport",
+          "start": 150.38
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi holder tempoet oppe. Her er MØ med Kamikaze.",
+          "segment": "sport",
+          "start": 156.68
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:6TjP1C3sGQH1jBfzUXfcMg",
+      "name": "Kamikaze",
+      "artist": "MØ",
+      "album": "Kamikaze",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c8bee94735ef69ae82e988b0",
+      "duration_ms": 212231,
+      "url": "https://open.spotify.com/track/6TjP1C3sGQH1jBfzUXfcMg",
+      "kobling": "Holder tempoet oppe efter nyhederne med hiphop/R&B og dansk pop i kendt afdeling."
+    },
+    {
+      "type": "clip",
+      "src": "clip_02.mp3",
+      "duration": 122.55,
+      "label": "Musiknyt",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "MØ i en morgenmix. Den er bare svær at sidde stille til.",
+          "segment": "musik",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så er det jo den uge, hvor hele dit feed er lilla og gult, Frederik. Spotify Wrapped er ude.",
+          "segment": "musik",
+          "start": 7.02
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Min var pinlig. Lad os gå videre.",
+          "segment": "musik",
+          "start": 14.47
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nej nej, vi bliver lige her. Soundvenue skriver, at dansk musik dominerer totalt igen.",
+          "segment": "musik",
+          "start": 17.06
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Gilli er den mest streamede artist i Danmark. Ottende år i træk.",
+          "segment": "musik",
+          "start": 23.8
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Otte år? Det er jo et dynasti.",
+          "segment": "musik",
+          "start": 28.82
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Efter ham kommer Annika, Lamin og Kesi. Drake og Justin Bieber er de eneste internationale navne i toppen.",
+          "segment": "musik",
+          "start": 31.18
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og årets mest streamede sang herhjemme er Vil du noget? med Guldimund og Saveus.",
+          "segment": "musik",
+          "start": 39.49
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Mest streamede album er Aphacas Vild ungdom. Og Annika ligger tre gange på sanglisten.",
+          "segment": "musik",
+          "start": 45.76
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Den eneste udenlandske, der rigtig bryder igennem, er britiske Olivia Dean.",
+          "segment": "musik",
+          "start": 52.51
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Globalt er det til gengæld de triste mænds år.",
+          "segment": "musik",
+          "start": 58.39
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvad mener du?",
+          "segment": "musik",
+          "start": 62.0
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Top tre globalt er Djo, Dominic Fike og Sombr. Altså følsom soveværelsesrock hele vejen ned.",
+          "segment": "musik",
+          "start": 63.09
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ha! Og i Norge dominerer Tobias Sten årets Wrapped, han slår simpelthen de internationale stjerner.",
+          "segment": "musik",
+          "start": 70.31
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Lokal musik vinder overalt. Det er faktisk ret fedt.",
+          "segment": "musik",
+          "start": 78.07
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så en koncertnyhed: Kings of Leon kommer til Tinderbox til sommer.",
+          "segment": "musik",
+          "start": 82.15
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Første gang i Danmark i ti år. Og det bliver deres eneste koncert i Skandinavien i 2027.",
+          "segment": "musik",
+          "start": 87.56
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvornår og hvor?",
+          "segment": "musik",
+          "start": 94.46
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Tusindårsskoven i Odense, fireogtyvende til seksogtyvende juni. Robbie Williams, Take That og Gilli er også på plakaten.",
+          "segment": "musik",
+          "start": 95.72
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og lige en sidste: Lana Del Rey siger, at hendes nye albums er færdige.",
+          "segment": "musik",
+          "start": 105.13
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og hun fejrer det med en julesingle, der hedder Calico Christmas. Selvfølgelig gør hun det.",
+          "segment": "musik",
+          "start": 110.7
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi bliver i Tinderbox-humøret. Kings of Leon, Use Somebody.",
+          "segment": "musik",
+          "start": 117.83
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:5VGlqQANWDKJFl0MBG3sg2",
+      "name": "Use Somebody",
+      "artist": "Kings of Leon",
+      "album": "Only By The Night",
+      "image": "https://i.scdn.co/image/ab67616d0000b2732519d01c0cca06f134eeadd8",
+      "duration_ms": 230760,
+      "url": "https://open.spotify.com/track/5VGlqQANWDKJFl0MBG3sg2",
+      "kobling": "Kings of Leon er netop annonceret til Tinderbox til sommer – første danske besøg i ti år. Alternativt en dansk topstreamet sang i Spotify Wrapped-ånd."
+    },
+    {
+      "type": "clip",
+      "src": "clip_03.mp3",
+      "duration": 95.75,
+      "label": "Dagens lette historie · Tak for i dag",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Den sang er altså atten år gammel nu. Tænk lige over det.",
+          "segment": "let",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Lad være. Og så til dagens lette historie, som er lidt af et eventyr.",
+          "segment": "let",
+          "start": 6.9
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nordjylland, ikke? Kirken ved Børglum Kloster.",
+          "segment": "let",
+          "start": 12.08
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Jo. Den er bygget for over otte hundrede år siden. Og den gemmer på et hemmeligt rum.",
+          "segment": "let",
+          "start": 15.53
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Et hemmeligt rum under en kirke. Det lyder som noget, man finder i en film.",
+          "segment": "let",
+          "start": 21.9
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og det er faktisk præcis sådan, de selv beskriver det til DR. Indiana Jones, bare uden rullesten og nazister.",
+          "segment": "let",
+          "start": 27.52
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er jo en betydeligt mere rolig arbejdsdag.",
+          "segment": "let",
+          "start": 35.69
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og nu skal det åbnes. Der er sat penge af på finansloven til at komme derned.",
+          "segment": "let",
+          "start": 39.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hvad tror du, der er?",
+          "segment": "let",
+          "start": 44.91
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Jeg tør ikke gætte. Men jeg håber virkelig på noget bedre end gamle mursten.",
+          "segment": "let",
+          "start": 46.49
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Jeg satser på en nøgle til endnu et hemmeligt rum. Det ville være stilen.",
+          "segment": "let",
+          "start": 52.19
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og dermed er vi ved vejs ende, Frederik. Tak fordi du lagde øre til i morges.",
+          "segment": "outro",
+          "start": 60.38
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Husk nu: billig benzin, dyr strøm. Og lys på cyklen.",
+          "segment": "outro",
+          "start": 66.48
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ha! Og så håber vi, at torsdagen bliver god, både på bureauet og bagefter.",
+          "segment": "outro",
+          "start": 70.6
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Vi er tilbage i morgen. Samme sted, samme gråvejr sandsynligvis.",
+          "segment": "outro",
+          "start": 76.47
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi slutter lunt af. Burhan G med Nik og Jay, Tættere På Himlen. Hav en dejlig torsdag.",
+          "segment": "outro",
+          "start": 81.54
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:686VTMfERxRJHivklJhayv",
+      "name": "Tættere På Himlen (feat. Nik & Jay)",
+      "artist": "Burhan G, Nik & Jay",
+      "album": "Burhan G (Special Edition)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738a2ed822326d85a4f4a12110",
+      "duration_ms": 286013,
+      "url": "https://open.spotify.com/track/686VTMfERxRJHivklJhayv",
+      "kobling": "Lun, glad afslutning på en gråvejrs-decembermorgen uden at blive melankolsk."
+    }
+  ],
+  "podcast": "podcast.mp3",
+  "podcast_duration": 647.38,
+  "sources": [
+    {
+      "segment": "nyheder",
+      "titel": "Strømpriser på himmelflugt: »Jeg spiser kold aftensmad torsdag«",
+      "kilde": "Politiken",
+      "link": "https://politiken.dk/danmark/art11084155/Str%C3%B8mpriser-p%C3%A5-himmelflugt-%C2%BBJeg-spiser-kold-aftensmad-torsdag%C2%AB"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Salg af brændstof er steget med over 50 procent hos flere tankstationer",
+      "kilde": "DR Nyheder",
+      "link": "https://www.dr.dk/nyheder/seneste/salg-af-braendstof-er-steget-med-over-50-procent-hos-flere-tankstationer"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Jensen Huang beskrives som naiv etter elleve timers høring i Kongressen",
+      "kilde": "Aftenposten",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPS19yLVJKNEFmRkdNZjdsSTdtWFN5aEFwV2RwTWNocjFzSWJvZjhUa0VfYVdRVE5VMlBxa0loSkFTbE9HRHl2T3lzaTBSRC1kbDFNekd5YXNIcVM3WHVNX21mTzY5SThOZ3VQeUgyWVdub29Tc1hOOFlUYlo2MzlZQ2RIbmI3d2h2RzZqSHNXbnlGX1JnUjNQVl9sTnNhcWJJWW9hVnAyV3J1QUxxY1NSSTNBQUxJZw?oc=5"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Nye regler mod deepfake-porno apps træder i kraft",
+      "kilde": "DR Udland",
+      "link": "https://www.dr.dk/nyheder/udland/eu/nye-regler-mod-deepfake-porno-apps-traeder-i-kraft"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Nato dropper topmøde, for første gang siden Ukraine-krigen startede",
+      "kilde": "DR Nyheder",
+      "link": "https://www.dr.dk/nyheder/seneste/nato-dropper-topmoede-foerste-gang-siden-ukraine-krigen-startede"
+    },
+    {
+      "segment": "sport",
+      "titel": "FCK-keeper ser igen skidt ud ved ny Midtjylland-scoring",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/fodbold/pokalturneringen/pokaldraeberne-fra-brabrand-tager-imod-agf-i-lokalbrag-foelg-kampen-her"
+    },
+    {
+      "segment": "sport",
+      "titel": "Thomas Frank stadig uden Premier League-sejr efter absurd kollaps",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12964064#liveblog-embed"
+    },
+    {
+      "segment": "sport",
+      "titel": "Ny Manchester United-nedtur: –⁠ Noe av det verste jeg har sett",
+      "kilde": "VG",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJZFJ2bjFOOHZqNkZGYkJqVnBnNHV1MnFOUFlqX24xV3lHZTNHaTdYUzZtUnhCcW1ERllVUlZQZzVROFhYTmx2blBXZXRVVnhEOTNtYXNaa2p6R0ZUNGZZeVRlV1RFTzdLRThIOFphWUFRQQ?oc=5"
+    },
+    {
+      "segment": "sport",
+      "titel": "Arsenal rotet bort seieren i sluttminuttene – avstanden til City minker",
+      "kilde": "VG",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9uNFVVX1FhbHF4aWdNc2g0YTA2bTVCV1AwX0F6S0pyMHl3TUQyNU02a21iSEJxZGlpMTlmREFtRi10cUFBeC1pZHNGbzF4STcyWUVkbWE2NlotRzFvNkx2dXpfbWVZbnpqRlRDUjFjU1BPVlg4R1NScndlNGw5Zw?oc=5"
+    },
+    {
+      "segment": "musik",
+      "titel": "Spotify Wrapped er ude nu – dansk musik dominerer",
+      "kilde": "Soundvenue",
+      "link": "https://soundvenue.com/musik/2026/12/spotify-wrapped-er-ude-nu-dansk-musik-dominerer-707517"
+    },
+    {
+      "segment": "musik",
+      "titel": "Kings of Leon spiller på Tinderbox til sommer",
+      "kilde": "Soundvenue",
+      "link": "https://soundvenue.com/musik/2026/12/kings-of-leon-spiller-paa-tinderbox-til-sommer-707507"
+    },
+    {
+      "segment": "musik",
+      "titel": "Lana Del Rey confirms new albums are “finished” by announcing new festive single ‘Calico Christmas’",
+      "kilde": "NME",
+      "link": "https://www.nme.com/news/music/lana-del-rey-confirms-new-albums-are-finished-by-announcing-new-festive-single-calico-christmas-3977501"
+    },
+    {
+      "segment": "let",
+      "titel": "'Indiana Jones, bare uden rullesten og nazister': Nu skal hemmeligt rum under kirke åbnes",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/indiana-jones-bare-uden-rullesten-og-nazister-nu-skal-hemmeligt-rum-under-kirke-aabnes"
+    }
+  ],
+  "kildestatus": {
+    "nyheder/DR Nyheder": "ok (20)",
+    "nyheder/DR Indland": "ok (20)",
+    "nyheder/DR Udland": "ok (20)",
+    "nyheder/TV 2 Nyheder": "ok (0)",
+    "nyheder/Politiken": "ok (20)",
+    "nyheder/Google News DK": "ok (30)",
+    "nyheder/Google News Tech": "ok (40)",
+    "nyheder/Google News Økonomi": "ok (40)",
+    "nyheder/Google News AI & marketing": "ok (40)",
+    "lokalt/TV 2 Østjylland": "ok (0)",
+    "lokalt/Google News Aarhus": "ok (2)",
+    "lokalt/Århus Stiftstidende": "ok (0)",
+    "sport/DR Sporten": "ok (20)",
+    "sport/TV 2 Sport": "ok (0)",
+    "sport/Bold.dk": "ok (0)",
+    "sport/Google News Fodbold": "ok (1)",
+    "sport/Google News Sport": "ok (40)",
+    "musik/GAFFA": "ok (0)",
+    "musik/Soundvenue": "ok (10)",
+    "musik/Pitchfork News": "ok (29)",
+    "musik/NME": "ok (10)",
+    "musik/Google News Musik": "ok (20)"
+  },
+  "test": false
+}

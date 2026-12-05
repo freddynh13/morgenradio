@@ -1,0 +1,873 @@
+{
+  "date": "2026-12-01",
+  "dato_tekst": "tirsdag den 1. december 2026",
+  "title": "Michael Caine er død, Kim Jong-un i Beijing og GTA-soundtrack på toppen",
+  "station": "Morgenradio",
+  "slogan": "Frederiks personlige morgen",
+  "generated_at": "2026-12-01T22:10:22+01:00",
+  "tema": "Grå første december i Aarhus: verden siger farvel til Michael Caine, Kim Jong-un er på historisk besøg i Kina, og julemåneden skydes i gang med pokalfodbold og GTA-soundtrack i toppen af hitlisten.",
+  "items": [
+    {
+      "type": "clip",
+      "src": "clip_00.mp3",
+      "duration": 296.77,
+      "label": "God morgen + vejret · Nyhederne",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "Godmorgen, Frederik. Det er tirsdag den 1. december, og du har sat Morgenradio på.",
+          "segment": "intro",
+          "start": 8.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Første december. Så er det officielt tilladt at tænde lys klokken halv otte om morgenen.",
+          "segment": "intro",
+          "start": 14.11
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og det bliver nødvendigt i dag. Men først: vi skal tale om Michael Caine, der er død.",
+          "segment": "intro",
+          "start": 20.51
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Kim Jong-un er landet i Beijing. Og en dansk læge får fængsel i USA.",
+          "segment": "intro",
+          "start": 26.7
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Plus pokalfodbold, og det første computerspil-soundtrack nogensinde i toppen af den amerikanske hitliste.",
+          "segment": "intro",
+          "start": 31.65
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Men vejret, Sofie. Hvor slemt?",
+          "segment": "intro",
+          "start": 39.29
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Aarhus lige nu: seks grader og helt overskyet. I løbet af dagen støvregn.",
+          "segment": "intro",
+          "start": 41.48
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Støvregn er det værste. Det er ikke regn nok til regntøj, men nok til at du bliver våd.",
+          "segment": "intro",
+          "start": 46.79
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hundrede procent risiko for nedbør, mellem fem og syv grader, og vind op til seks meter i sekundet.",
+          "segment": "intro",
+          "start": 53.12
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Så tag den rigtige jakke på til cyklen, Frederik. Og lygterne, altså.",
+          "segment": "intro",
+          "start": 60.33
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja, for solen står først op 8:26 og er nede igen 15:49.",
+          "segment": "intro",
+          "start": 65.35
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Syv timer og lidt. December, folkens.",
+          "segment": "intro",
+          "start": 69.36
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi starter med en, der gør ondt. Michael Caine er død.",
+          "segment": "nyheder",
+          "start": 74.78
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Skuespilleren og Oscarvinderen. Han blev 93 år.",
+          "segment": "nyheder",
+          "start": 79.47
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det bekræfter både Politiken og en række norske medier, blandt andre VG og NRK, i morges.",
+          "segment": "nyheder",
+          "start": 83.55
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Han var der jo bare altid. Gennem seks-syv årtier med film.",
+          "segment": "nyheder",
+          "start": 91.28
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og den stemme. Man kunne høre på to ord, at det var ham.",
+          "segment": "nyheder",
+          "start": 96.41
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja. Sir Michael Caine, 93 år.",
+          "segment": "nyheder",
+          "start": 101.27
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Videre til Beijing, hvor Kim Jong-un er ankommet på statsbesøg.",
+          "segment": "nyheder",
+          "start": 103.79
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og det er ikke bare et besøg. DR skriver, at han blev taget imod med pomp og pragt.",
+          "segment": "nyheder",
+          "start": 109.26
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er hans første statsbesøg i Kina, og han er inviteret af præsident Xi Jinping.",
+          "segment": "nyheder",
+          "start": 116.47
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hvad siger Xi så?",
+          "segment": "nyheder",
+          "start": 123.59
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ifølge statsmediet CCTV at Kinas, citat, urokkelige støtte til Kim Jong-un forbliver uændret.",
+          "segment": "nyheder",
+          "start": 125.07
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hm. Det er jo en melding til nogle andre end Nordkorea.",
+          "segment": "nyheder",
+          "start": 133.15
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Præcis. DR's ekspert peger på, at Trump gerne vil i dialog med Nordkorea, og Rusland knytter tættere bånd.",
+          "segment": "nyheder",
+          "start": 137.93
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Så Kina vil ikke miste grebet.",
+          "segment": "nyheder",
+          "start": 147.13
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nej. Og analysen er, at Kim spiller stormagterne ud mod hinanden. Xi var selv i Nordkorea i juni.",
+          "segment": "nyheder",
+          "start": 149.74
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Der blev de enige om mere samarbejde. Så det her er næste kapitel.",
+          "segment": "nyheder",
+          "start": 158.16
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så en dansk sag med lange ben. Lægen Poul Thorsen er idømt fængsel i USA.",
+          "segment": "nyheder",
+          "start": 163.89
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "27 måneder. Og en erstatning på knap en million dollar.",
+          "segment": "nyheder",
+          "start": 170.23
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det handler om misbrug af forskningsmidler fra det amerikanske center for sygdomskontrol, CDC.",
+          "segment": "nyheder",
+          "start": 175.01
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Anklagemyndigheden mener, han tilegnede sig over en million dollar. Penge der blandt andet gik til et hus og en Harley Davidson.",
+          "segment": "nyheder",
+          "start": 183.18
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Han erkendte sig skyldig i september, så det var kun strafudmålingen, der manglede.",
+          "segment": "nyheder",
+          "start": 194.29
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og det var en plea bargain. Hans danske advokat siger til Politiken, at han indgik aftalen med en pistol for panden.",
+          "segment": "nyheder",
+          "start": 201.83
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Altså, man accepterer straffen uden at anerkende skylden. Det findes ikke i dansk ret.",
+          "segment": "nyheder",
+          "start": 210.98
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Sagen er over 15 år gammel. Han blev anholdt i Tyskland sidste år og udleveret i maj.",
+          "segment": "nyheder",
+          "start": 217.76
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så Rusland, der har udvist den danske forsvarsattaché i Moskva.",
+          "segment": "nyheder",
+          "start": 224.46
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Et for et, altså. Svar på det danske træk.",
+          "segment": "nyheder",
+          "start": 229.66
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Udenrigsminister Lars Løkke Rasmussen siger til DR, at han ikke er overrasket.",
+          "segment": "nyheder",
+          "start": 232.97
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Men han understreger, at russerne ingen begrundelse har.",
+          "segment": "nyheder",
+          "start": 239.12
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Modsat Danmark, hvor PET har vurderet, at russiske efterretningstjenester stod bag et mislykket drabsforsøg i september.",
+          "segment": "nyheder",
+          "start": 243.53
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "På en ukrainsk-amerikansk rapper, ja. Her i Danmark.",
+          "segment": "nyheder",
+          "start": 252.99
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og lige en sidste fra USA: Chuck Schumer fortsætter som Demokraternes senatsleder.",
+          "segment": "nyheder",
+          "start": 257.09
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Han blev udfordret, ikke?",
+          "segment": "nyheder",
+          "start": 263.55
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Jo, af Chris Van Hollen fra Maryland, der mente, det var tid til generationsskifte.",
+          "segment": "nyheder",
+          "start": 265.53
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og hvordan gik det?",
+          "segment": "nyheder",
+          "start": 272.07
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "38 mod 12 til Schumer. Han er 76 og har haft posten siden 2017.",
+          "segment": "nyheder",
+          "start": 273.57
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og fra januar er han flertalsleder. Demokraterne har 56 mod 44 efter midtvejsvalget.",
+          "segment": "nyheder",
+          "start": 278.53
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Trump er blevet spurgt, og siger at Schumer har gjort et godt stykke arbejde og fortjener det.",
+          "segment": "nyheder",
+          "start": 285.15
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det var en sætning, jeg ikke havde regnet med i dag.",
+          "segment": "nyheder",
+          "start": 292.56
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "src": "clip_01.mp3",
+      "duration": 136.57,
+      "label": "Nyt fra Aarhus · Sporten",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "Nå, Aarhus. Første december, og byen ligger i grå filt.",
+          "segment": "aarhus",
+          "start": 2.63
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Seks grader og støvregn hele vejen igennem. Det er ikke julekalenderæstetik, det er bare vådt.",
+          "segment": "aarhus",
+          "start": 6.81
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Men det er faktisk det mest aarhusianske vejr, der findes i december.",
+          "segment": "aarhus",
+          "start": 13.95
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og vinden ligger på seks meter i sekundet, så det er til at holde ud på cyklen.",
+          "segment": "aarhus",
+          "start": 19.2
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Husk bare, at det er mørkt igen inden klokken fire. Lys på, Frederik.",
+          "segment": "aarhus",
+          "start": 25.2
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og hvis du skal ud over middag: paraply hjælper ikke mod støvregn. Hætte.",
+          "segment": "aarhus",
+          "start": 30.44
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Sport. Og der er pokalfodbold på programmet.",
+          "segment": "sport",
+          "start": 38.72
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Brøndby knuste Nykøbing FC seks-et i pokalkvartfinalen. Det skriver DR Sporten.",
+          "segment": "sport",
+          "start": 42.6
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Seks-et. Det er ikke en kamp, det er en overhaling.",
+          "segment": "sport",
+          "start": 49.58
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Patrick Mortensen kom blandt andet på måltavlen.",
+          "segment": "sport",
+          "start": 54.08
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så er der en lidt skæv en fra din egen by.",
+          "segment": "sport",
+          "start": 58.32
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, DR Sporten skriver, at en aarhusiansk klub skal spille sine hjemmekampe i København.",
+          "segment": "sport",
+          "start": 62.3
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hjemmekampe. I København.",
+          "segment": "sport",
+          "start": 70.07
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er ikke ligefrem kort vej for fansene, nej.",
+          "segment": "sport",
+          "start": 72.27
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og ude i Premier League?",
+          "segment": "sport",
+          "start": 76.43
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Liverpool mod Sunderland er på tv, hvor Isak møder nedrykningstruede Sunderland.",
+          "segment": "sport",
+          "start": 78.54
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og Newcastle mod Manchester United, hvor United ifølge TVkampen kæmper mod nedrykning.",
+          "segment": "sport",
+          "start": 85.61
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Altså. Manchester United og nedrykning i samme sætning. Det gør stadig ondt at sige.",
+          "segment": "sport",
+          "start": 93.2
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og nu stopper fodbolddirektøren.",
+          "segment": "sport",
+          "start": 100.62
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, han er færdig i klubben. Han erkender selv, at resultaterne har været skuffende, skriver Bergens Tidende.",
+          "segment": "sport",
+          "start": 103.45
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er i hvert fald en ærlig afskedssalut.",
+          "segment": "sport",
+          "start": 113.07
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så en trist en fra USA: NFL-stjernen Haloti Ngata er død, skriver VG.",
+          "segment": "sport",
+          "start": 116.78
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Reaktionerne derovre er, at man er lamslået og knust.",
+          "segment": "sport",
+          "start": 123.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Vi skifter gear. Her er noget, der holder humøret oppe i støvregnen.",
+          "segment": "sport",
+          "start": 127.82
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Burhan G og \"Kalder Mig Hjem\".",
+          "segment": "sport",
+          "start": 133.83
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:6JJeYjLr2JzX29EjabqV0k",
+      "name": "Kalder Mig Hjem",
+      "artist": "Burhan G",
+      "album": "Din For Evigt",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ff9d207f8e6f21836cf57180",
+      "duration_ms": 213240,
+      "url": "https://open.spotify.com/track/6JJeYjLr2JzX29EjabqV0k",
+      "kobling": "Dansk pop med drive til støvregn og 6 grader i Aarhus — noget der holder humøret oppe på første december."
+    },
+    {
+      "type": "clip",
+      "src": "clip_02.mp3",
+      "duration": 104.51,
+      "label": "Musiknyt",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Burhan G klokken ti over syv. Det virker bare.",
+          "segment": "musik",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så har vi en musikhistorie, du kommer til at kunne lide, Mads.",
+          "segment": "musik",
+          "start": 6.13
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Prøv mig.",
+          "segment": "musik",
+          "start": 11.08
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Soundtracket til Grand Theft Auto 6 ligger nummer et på den amerikanske Billboard-liste.",
+          "segment": "musik",
+          "start": 11.77
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nej, seriøst?",
+          "segment": "musik",
+          "start": 18.46
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ifølge NME er det det første soundtrack fra et computerspil nogensinde, der topper Billboard 200.",
+          "segment": "musik",
+          "start": 19.45
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hvem er på?",
+          "segment": "musik",
+          "start": 26.84
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Original musik fra Dua Lipa, Lana Del Rey, Justice og Travis Scott.",
+          "segment": "musik",
+          "start": 27.68
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er jo ikke et soundtrack. Det er et festivalplakat forklædt som et spil.",
+          "segment": "musik",
+          "start": 32.78
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og det siger faktisk en del om, hvor folk opdager ny musik nu.",
+          "segment": "musik",
+          "start": 38.56
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja. Spillet er blevet kanalen. Det kan man godt tygge lidt på, hvis man arbejder med digital markedsføring.",
+          "segment": "musik",
+          "start": 43.28
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Herhjemme har Tinderbox meldt 13 nye navne ud til næste år.",
+          "segment": "musik",
+          "start": 51.43
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Noget godt?",
+          "segment": "musik",
+          "start": 55.92
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Gilli, Lamin, Sivas og Pil. Og fra udlandet Becky G og Alison Moyet.",
+          "segment": "musik",
+          "start": 56.76
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Alison Moyet fra Yazoo. Det er sådan en, man ikke vidste, man ville se.",
+          "segment": "musik",
+          "start": 61.93
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er i Tusindårsskoven i Odense fra 24. til 26. juni 2027.",
+          "segment": "musik",
+          "start": 67.34
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og Jada er tilbage, har jeg set.",
+          "segment": "musik",
+          "start": 71.9
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja, første danmarksturné i seks år. Elleve koncerter i november næste år, blandt andet to i DR Koncerthuset.",
+          "segment": "musik",
+          "start": 74.34
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hun har holdt fire års pause og er blevet mor til to i mellemtiden.",
+          "segment": "musik",
+          "start": 82.56
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hun siger, at hun bare vil udgive musik, udgive musik og udgive musik.",
+          "segment": "musik",
+          "start": 87.66
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ambitiøst. Billetterne, hvornår?",
+          "segment": "musik",
+          "start": 92.99
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Fredag den 4. december klokken ti.",
+          "segment": "musik",
+          "start": 95.43
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Noteret. Og nu tager vi en af dem fra GTA-pladen.",
+          "segment": "musik",
+          "start": 98.02
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Lana Del Rey, \"Summertime Sadness\".",
+          "segment": "musik",
+          "start": 101.75
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:33CeM8NI7tfrNgciVOFMoo",
+      "name": "Summertime Sadness",
+      "artist": "Lana Del Rey",
+      "album": "Born To Die (Deluxe Version)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273d9f65b386758b99b283f1d93",
+      "duration_ms": 264773,
+      "url": "https://open.spotify.com/track/33CeM8NI7tfrNgciVOFMoo",
+      "kobling": "Direkte kobling til musiknyt: GTA VI-soundtracket med bl.a. Dua Lipa, Travis Scott og Lana Del Rey er det første spil-album nogensinde i toppen af Billboard 200."
+    },
+    {
+      "type": "clip",
+      "src": "clip_03.mp3",
+      "duration": 92.27,
+      "label": "Dagens lette historie · Tak for i dag",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Sommertristhed en første december i Aarhus. Det passer næsten for godt.",
+          "segment": "let",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Dagens lette historie. Hvad forbinder du med mormor og Familie Journalen?",
+          "segment": "let",
+          "start": 9.21
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Kryds og tværs? Eller strikketøj.",
+          "segment": "let",
+          "start": 15.98
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Tæt på. Politiken skriver, at unge nu står i kø til en gammeldags, analog beskæftigelse.",
+          "segment": "let",
+          "start": 19.04
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og hvor foregår det?",
+          "segment": "let",
+          "start": 27.2
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "På byens smarte barer. En ny generation står klar til at tage over.",
+          "segment": "let",
+          "start": 29.06
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Altså folk sidder på en bar og laver noget helt analogt.",
+          "segment": "let",
+          "start": 35.27
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja. Og en af arrangørerne siger, at hun faktisk havde undervurderet behovet.",
+          "segment": "let",
+          "start": 40.46
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er jo bare et modsvar til en skærm hele dagen.",
+          "segment": "let",
+          "start": 47.51
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Præcis. Jo mere alting bliver digitalt, jo mere vil folk sidde med noget i hænderne.",
+          "segment": "let",
+          "start": 52.15
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Jeg giver den tre år, så er der ventetid.",
+          "segment": "let",
+          "start": 59.94
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og det var Morgenradio for i dag, Frederik. Tak fordi du var med.",
+          "segment": "outro",
+          "start": 66.47
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Tag hætten på og lygterne til. Det bliver vådt hele vejen.",
+          "segment": "outro",
+          "start": 70.85
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ha' en rigtig god første december og en god tirsdag.",
+          "segment": "outro",
+          "start": 74.76
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Vi slutter med noget, der kan bære dig ind på bureauet.",
+          "segment": "outro",
+          "start": 78.26
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Kendrick Lamar, \"HUMBLE.\". Vi ses i morgen.",
+          "segment": "outro",
+          "start": 81.97
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:7KXjTSCq5nL1LoYtL7XAwS",
+      "name": "HUMBLE.",
+      "artist": "Kendrick Lamar",
+      "album": "DAMN.",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738b52c6b9bc4e43d873869699",
+      "duration_ms": 177000,
+      "url": "https://open.spotify.com/track/7KXjTSCq5nL1LoYtL7XAwS",
+      "kobling": "Hiphop-afslutning med energi inden arbejdsdagen på bureauet."
+    }
+  ],
+  "podcast": "podcast.mp3",
+  "podcast_duration": 642.5,
+  "sources": [
+    {
+      "segment": "nyheder",
+      "titel": "Skuespiller og Oscarvinder Michael Caine er død",
+      "kilde": "Politiken",
+      "link": "https://politiken.dk/kultur/art11082260/Skuespiller-og-Oscarvinder-Michael-Caine-er-d%C3%B8d"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Kim Jong-un er i Kina: Spiller stormagterne ud mod hinanden",
+      "kilde": "DR Udland",
+      "link": "https://www.dr.dk/nyheder/udland/kim-jong-un-er-i-kina-spiller-stormagterne-ud-mod-hinanden"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Dansk læge idømmes fængsel for snyd med forskningsmidler i USA",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/dansk-laege-idoemmes-faengsel-snyd-med-forskningsmidler-i-usa"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Løkke: 'Ingen begrundelse' for Ruslands udvisning af attaché",
+      "kilde": "DR Udland",
+      "link": "https://www.dr.dk/nyheder/udland/reels/loekke-ingen-begrundelse-ruslands-udvisning-af-attache"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Schumer slår udfordrer og forbliver Demokraternes senatsleder",
+      "kilde": "DR Udland",
+      "link": "https://www.dr.dk/nyheder/udland/schumer-slaar-udfordrer-og-forbliver-demokraternes-senatsleder"
+    },
+    {
+      "segment": "sport",
+      "titel": "Brøndby knuser Nykøbing i pokalkvartfinale",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold"
+    },
+    {
+      "segment": "sport",
+      "titel": "Liverpool – Sunderland på TV: Isak møter nedrykkstruede Sunderland",
+      "kilde": "TVkampen.com",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5tNmxKbDc1RXFWSUFxQXQxNzV5RGxrR0E1UXYwTWh3QUdTdWhsQXo0TmU4NUtDRnlqc25FRi1MakRaWm8tWnAzVEpKYUtSWUUya0xZNWNFY1FZNDhwOTVMb2FaS2lpZklwQVRScUJaZmp2ZWtCRzVYZlhJY2xjdw?oc=5"
+    },
+    {
+      "segment": "sport",
+      "titel": "Manchester Uniteds fotballdirektør er ferdig i klubben: – Innser at resultatene har vært skuffende",
+      "kilde": "Bergens Tidende",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTUxWN09welJBanNKLWt3b3hXdTFYTDBXc2pzZ1FEajV2SWV2NHpCNGhneEZiMmZKTjlPaVFQNEpLVlZtaHo0aVZkMXlJcy0xakZmRS1leWpzbUdJZGttaEZ3OHQzOUNKamlYU0xhNkpBdWI2OEdONTF1VGxCTUJMZ2VnY3hrcVVUZHhUcTY4a3paRzJEb0NwUjVvTVVDZmJKTGww?oc=5"
+    },
+    {
+      "segment": "sport",
+      "titel": "Aarhus-klub skal spille hjemmekampe i... København",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12953953#liveblog-embed"
+    },
+    {
+      "segment": "musik",
+      "titel": "‘Grand Theft Auto 6: The Album’ is first video game soundtrack to top US Billboard chart",
+      "kilde": "NME",
+      "link": "https://www.nme.com/news/gaming-news/grand-theft-auto-6-the-album-record-break-top-us-billboard-chart-3977394"
+    },
+    {
+      "segment": "musik",
+      "titel": "Store danske stjerner til Tinderbox – 13 nye navne i alt",
+      "kilde": "Soundvenue",
+      "link": "https://soundvenue.com/musik/2026/12/store-danske-stjerner-til-tinderbox-13-nye-navne-i-alt-707203"
+    },
+    {
+      "segment": "musik",
+      "titel": "Jada annoncerer første danmarksturné i seks år",
+      "kilde": "Soundvenue",
+      "link": "https://soundvenue.com/musik/2026/12/jada-annoncerer-foerste-danmarksturne-i-seks-aar-707352"
+    },
+    {
+      "segment": "let",
+      "titel": "Unge står i kø til populær beskæftigelse: »Jeg tror faktisk, at jeg havde undervurderet behovet«",
+      "kilde": "Politiken",
+      "link": "https://politiken.dk/ibyen/art11070822/Unge-st%C3%A5r-i-k%C3%B8-til-popul%C3%A6r-besk%C3%A6ftigelse-%C2%BBJeg-tror-faktisk-at-jeg-havde-undervurderet-behovet%C2%AB"
+    }
+  ],
+  "kildestatus": {
+    "nyheder/DR Nyheder": "ok (20)",
+    "nyheder/DR Indland": "ok (20)",
+    "nyheder/DR Udland": "ok (20)",
+    "nyheder/TV 2 Nyheder": "ok (0)",
+    "nyheder/Politiken": "ok (20)",
+    "nyheder/Google News DK": "ok (30)",
+    "nyheder/Google News Tech": "ok (40)",
+    "nyheder/Google News Økonomi": "ok (40)",
+    "nyheder/Google News AI & marketing": "ok (40)",
+    "lokalt/TV 2 Østjylland": "ok (0)",
+    "lokalt/Google News Aarhus": "ok (2)",
+    "lokalt/Århus Stiftstidende": "ok (0)",
+    "sport/DR Sporten": "ok (20)",
+    "sport/TV 2 Sport": "ok (0)",
+    "sport/Bold.dk": "ok (0)",
+    "sport/Google News Fodbold": "ok (2)",
+    "sport/Google News Sport": "ok (40)",
+    "musik/GAFFA": "ok (0)",
+    "musik/Soundvenue": "ok (10)",
+    "musik/Pitchfork News": "ok (29)",
+    "musik/NME": "ok (10)",
+    "musik/Google News Musik": "ok (15)"
+  },
+  "test": false
+}

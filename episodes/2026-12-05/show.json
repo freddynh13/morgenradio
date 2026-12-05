@@ -1,0 +1,986 @@
+{
+  "date": "2026-12-05",
+  "dato_tekst": "lørdag den 5. december 2026",
+  "title": "Hackere på ungdomsværelset, bitcoin-krak og EM-brag i Antalya",
+  "station": "Morgenradio",
+  "slogan": "Frederiks personlige morgen",
+  "generated_at": "2026-12-05T12:59:20+01:00",
+  "tema": "Kold, grå decemberlørdag i Aarhus med dansk cyberkriminalitet og bitcoin-fald i nyhederne, EM-drama mod Tyrkiet og en fyldt Premier League-lørdag.",
+  "items": [
+    {
+      "type": "clip",
+      "src": "clip_00.mp3",
+      "duration": 332.59,
+      "label": "God morgen + vejret · Nyhederne",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "Godmorgen, Frederik. Det er lørdag den 5. december, og du har fundet Morgenradio.",
+          "segment": "intro",
+          "start": 8.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Godmorgen. Og ja, det er stadig mørkt udenfor. Solen møder først ind klokken 33 minutter over otte.",
+          "segment": "intro",
+          "start": 14.93
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så vi tager den tidlige vagt. Vi skal tale om et hackernetværk af helt unge danskere, der har brudt ind i folks netbank.",
+          "segment": "intro",
+          "start": 23.22
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Bitcoin er styrtdykket, og i aften er der EM-håndbold mod Tyrkiet i en heksekedel.",
+          "segment": "intro",
+          "start": 33.28
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Plus en hel lørdag Premier League. Men først: vejret i Aarhus.",
+          "segment": "intro",
+          "start": 40.15
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er kort. Gråt. En grad lige nu, og overskyet hele vejen.",
+          "segment": "intro",
+          "start": 45.35
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Mellem minus en og to grader i løbet af dagen. Men nul procent regn, og vinden er nærmest ikke til stede.",
+          "segment": "intro",
+          "start": 50.37
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Så cykelturen ind til byen er faktisk til at holde ud. Bare husk handsker.",
+          "segment": "intro",
+          "start": 59.17
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og vær lige opmærksom i svingene. Minusgrader og våd asfalt er ikke venner.",
+          "segment": "intro",
+          "start": 65.38
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi starter med en historie, som Politiken har gravet frem. Et netværk af unge hackere.",
+          "segment": "nyheder",
+          "start": 74.39
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og bagmanden er tyve år.",
+          "segment": "nyheder",
+          "start": 80.98
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Tyve år, ja. Ifølge Politiken har de siddet på deres ungdomsværelser og brudt ind i danskeres netbank.",
+          "segment": "nyheder",
+          "start": 82.82
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og vi taler om op mod flere millioner kroner, der er stjålet.",
+          "segment": "nyheder",
+          "start": 90.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er det, der gør sagen speciel. Politiken skriver, at det er noget, ingen andre i Danmark er lykkedes med før.",
+          "segment": "nyheder",
+          "start": 95.31
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Altså et hemmeligt netværk, helt unge mennesker, og alligevel den slags adgang. Det er svært at ryste af sig.",
+          "segment": "nyheder",
+          "start": 103.97
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er det. Og hvis du sidder med digitale systemer til daglig, Frederik, så er det jo den slags, der får en til at tjekke sine logins igen.",
+          "segment": "nyheder",
+          "start": 112.32
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Tofaktor på alt. Det er stadig det bedste gratis råd, der findes.",
+          "segment": "nyheder",
+          "start": 123.05
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nå. Og så er der sket noget ret voldsomt på kryptomarkedet.",
+          "segment": "nyheder",
+          "start": 128.03
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Bitcoin krakker. NRK skriver, at kunstig intelligens får skylden.",
+          "segment": "nyheder",
+          "start": 132.55
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvordan hænger de to ting sammen?",
+          "segment": "nyheder",
+          "start": 137.54
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er lidt det, markedet diskuterer lige nu. Men tallene er til at forstå.",
+          "segment": "nyheder",
+          "start": 140.06
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Kom med dem.",
+          "segment": "nyheder",
+          "start": 145.81
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nettavisen skriver, at over tres procent af værdien er væk. Og E24 melder om bitcoin under 45.000 dollar.",
+          "segment": "nyheder",
+          "start": 146.73
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hold da op.",
+          "segment": "nyheder",
+          "start": 154.78
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja. Og heftig handel på den norske kryptobørs, skriver Dagens Næringsliv. Folk har haft travlt i nat.",
+          "segment": "nyheder",
+          "start": 155.62
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Over tres procent. Det er jo ikke en lille korrektion, det er et styrtdyk.",
+          "segment": "nyheder",
+          "start": 163.36
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nej. Og så skal man huske, at krypto har været her før. Men det gør det ikke sjovere for dem, der købte på toppen.",
+          "segment": "nyheder",
+          "start": 169.03
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi går til Washington. Donald Trump har fundet en ny pressesekretær.",
+          "segment": "nyheder",
+          "start": 177.77
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Mike Waltz. Lige nu USA's FN-ambassadør.",
+          "segment": "nyheder",
+          "start": 182.98
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja, det bekræfter Trump på Truth Social, skriver DR. Og han starter først den 1. januar.",
+          "segment": "nyheder",
+          "start": 186.04
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Trump roser ham ret kraftigt. Han skriver, at Waltz har skåret milliarder af dollars af FN's budget.",
+          "segment": "nyheder",
+          "start": 193.12
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og Det Hvide Hus har faktisk stået uden fast pressesekretær siden midten af oktober.",
+          "segment": "nyheder",
+          "start": 200.4
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Der har været lidt udskiftning, ja. Karoline Leavitt stoppede i slutningen af august.",
+          "segment": "nyheder",
+          "start": 206.51
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og hendes afløser, Katie Zacharia, sad kun i få dage i oktober. Det handlede om hendes manglende advokateksamen.",
+          "segment": "nyheder",
+          "start": 212.69
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hvem der overtager posten i FN, meldes ud på et passende tidspunkt, som det hedder.",
+          "segment": "nyheder",
+          "start": 220.84
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så en alvorlig nyhed fra Kina. Mindst 26 mennesker er omkommet i en brand i en motorvejstunnel.",
+          "segment": "nyheder",
+          "start": 226.88
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det skete fredag aften lokal tid i Fujian-provinsen. En lastbil begyndte at brænde inde i tunnelen.",
+          "segment": "nyheder",
+          "start": 234.01
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ifølge kinesiske statsmedier, som BBC citerer, udviklede branden tæt og giftig røg, mens folk sad fast i deres biler.",
+          "segment": "nyheder",
+          "start": 241.22
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "22 blev erklæret døde på stedet. Fire døde senere på hospitalet. Størstedelen sad i en bus bag lastbilen.",
+          "segment": "nyheder",
+          "start": 249.73
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Chaufføren er anholdt. Han koblede anhængeren fra og kørte fra stedet, da det brændte.",
+          "segment": "nyheder",
+          "start": 257.37
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og det skete 600 meter fra udgangen. Myndighederne efterforsker årsagen.",
+          "segment": "nyheder",
+          "start": 263.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Herhjemme har Datatilsynet truffet en afgørelse, der kan ændre en hel branche.",
+          "segment": "nyheder",
+          "start": 268.87
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "To influencere er blevet pålagt at fjerne billeder og videoer af deres børn.",
+          "segment": "nyheder",
+          "start": 274.54
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og det gælder også opslag, de ikke har fået penge for. Fordi profilen i sig selv er en virksomhed.",
+          "segment": "nyheder",
+          "start": 280.07
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Også billeder hvor børnene har ryggen til, eller hvor ansigtet er sløret.",
+          "segment": "nyheder",
+          "start": 287.21
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nej, seriøst?",
+          "segment": "nyheder",
+          "start": 292.52
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Jo. Argumentet er, at forældrene har en økonomisk interesse, og derfor ikke kan give samtykke på barnets vegne.",
+          "segment": "nyheder",
+          "start": 293.46
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Direktøren i bureauet Social Works, Nina Shini, kalder det et sundt vendepunkt til DR.",
+          "segment": "nyheder",
+          "start": 301.54
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hun siger, det indtil nu har hvilet på den enkeltes vurdering. Nu er der noget håndfast at læne sig op ad.",
+          "segment": "nyheder",
+          "start": 308.19
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og de vil fremover rådgive deres samarbejdspartnere til slet ikke at vise børnene.",
+          "segment": "nyheder",
+          "start": 315.53
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det får konsekvenser for en hel del kampagner, vil jeg tro.",
+          "segment": "nyheder",
+          "start": 321.2
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det tror jeg også. Men nu skal der puls på en mørk lørdag morgen. Her er Ukendt Kunstner med \"Overleve\".",
+          "segment": "nyheder",
+          "start": 325.29
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:36RlgMp6EFHKc2NEQ882nF",
+      "name": "Overleve",
+      "artist": "Ukendt Kunstner",
+      "album": "Den Anden Side",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c095d1a2d74eaa20fa089a23",
+      "duration_ms": 433534,
+      "url": "https://open.spotify.com/track/36RlgMp6EFHKc2NEQ882nF",
+      "kobling": "Solen står først op 08:33, så der skal energi og puls til at vække en mørk, frostklar lørdag morgen i Aarhus."
+    },
+    {
+      "type": "clip",
+      "src": "clip_01.mp3",
+      "duration": 216.78,
+      "label": "Nyt fra Aarhus · Sporten",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Den sang fungerer altså bedst, når det er mørkt udenfor.",
+          "segment": "aarhus",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og det er det jo. Vi er i Aarhus, og byen ligger stille endnu.",
+          "segment": "aarhus",
+          "start": 6.95
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Første december-weekend, gråt, en grad. Det er jo ren julemarkedsvejr.",
+          "segment": "aarhus",
+          "start": 11.73
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er det faktisk. Ingen regn, nærmest ingen vind. Man kan godt holde ud at stå udenfor.",
+          "segment": "aarhus",
+          "start": 17.12
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Så længe man bliver ved med at gå. Står du stille i en time, så mærker du de minusgrader.",
+          "segment": "aarhus",
+          "start": 23.98
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og husk, lyset forsvinder tidligt. Solnedgang 15.46.",
+          "segment": "aarhus",
+          "start": 30.84
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Altså syv timer og tretten minutter med dagslys. Det er sådan en dag, hvor man planlægger efter solen.",
+          "segment": "aarhus",
+          "start": 34.85
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ærinder først, sofa bagefter. Det er egentlig en meget god lørdag.",
+          "segment": "aarhus",
+          "start": 42.71
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og nu bliver det en rigtig god lørdag. Sporten er propfyldt.",
+          "segment": "sport",
+          "start": 50.53
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi starter i Antalya. Danmark møder værtsnationen Tyrkiet i aften.",
+          "segment": "sport",
+          "start": 55.06
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og det bliver ikke en stille aften. DR Sporten beskriver det som en heksekedel.",
+          "segment": "sport",
+          "start": 60.05
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvor slemt er det?",
+          "segment": "sport",
+          "start": 66.01
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Da Tyrkiet mødte Grækenland torsdag, var der over 5.000 toptændte tyrkiske fans i hallen.",
+          "segment": "sport",
+          "start": 67.37
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og hver eneste græsk boldbesiddelse blev mødt med buhråb, står der.",
+          "segment": "sport",
+          "start": 74.1
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Præcis. Helle Thomsen så første halvleg inde i hallen og kalder det en fed kulisse.",
+          "segment": "sport",
+          "start": 79.16
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hun siger, det er det, de kan. Man kender det fra tyrkisk fodbold, bare med flere mennesker.",
+          "segment": "sport",
+          "start": 85.43
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og spillerne nåede det ikke selv. De sad i bussen og hørte larmen på skærmen.",
+          "segment": "sport",
+          "start": 92.38
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Michala Møller siger, man kunne høre, fansene var på. Og at hun glæder sig rigtig meget.",
+          "segment": "sport",
+          "start": 98.2
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hun har spillet et halvt år i Ferencvaros i Ungarn, så hun kender trykket.",
+          "segment": "sport",
+          "start": 104.85
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og man fornemmer faktisk, at danskerne gnider sig i hænderne over det.",
+          "segment": "sport",
+          "start": 110.44
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det gør man altid, når der er stemning. Ingen gider spille i en tom hal.",
+          "segment": "sport",
+          "start": 115.73
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så er der dansk ishockeyhistorie på vej i nat.",
+          "segment": "sport",
+          "start": 121.17
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, Emma-Sofie Nordström. Hun kan blive den første danske kvinde nogensinde i PWHL.",
+          "segment": "sport",
+          "start": 124.87
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Verdens bedste kvindeliga. Hun blev draftet i sommer til Hamilton Havoc og har skrevet en etårig kontrakt.",
+          "segment": "sport",
+          "start": 131.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Efter en benhård træningslejr. Hun fortæller til DR, at folk bare forsvandt fra omklædningsrummet.",
+          "segment": "sport",
+          "start": 139.15
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hun siger: man kommer i hallen en dag, og så er personen, man sad ved siden af, væk.",
+          "segment": "sport",
+          "start": 146.56
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Brutalt. Hun er 24 og fra Herning, og hun stod i målet til VM på hjemmebane i november.",
+          "segment": "sport",
+          "start": 152.9
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvor Danmark nåede sin første VM-kvartfinale nogensinde.",
+          "segment": "sport",
+          "start": 159.48
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og hun håber, det kan hjælpe en masse små piger derhjemme. Det er svært ikke at holde med hende.",
+          "segment": "sport",
+          "start": 164.07
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så Premier League. Det er en af de der lørdage, ikke?",
+          "segment": "sport",
+          "start": 171.07
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Jo. Tottenham mod Arsenal. Arteta jagter sin første sejr i fire kampe i ligaen.",
+          "segment": "sport",
+          "start": 175.16
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nordlondonderby i den situation. Det er lidt af et pres.",
+          "segment": "sport",
+          "start": 180.92
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og Chelsea mod Liverpool, hvor Xabi Alonso møder sin gamle klub.",
+          "segment": "sport",
+          "start": 185.01
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Plus Brentford mod Manchester City.",
+          "segment": "sport",
+          "start": 189.68
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, Haaland mod et formstærkt Brentford. Og så United mod Coventry.",
+          "segment": "sport",
+          "start": 192.23
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Coventry? I Premier League?",
+          "segment": "sport",
+          "start": 197.12
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, og United jagter vigtige point i bundstriden, skriver TVkampen. Den sætning skal lige synke ind.",
+          "segment": "sport",
+          "start": 199.09
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ha!",
+          "segment": "sport",
+          "start": 206.39
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Så der er dækket op fra eftermiddagen og hele vejen til EM i aften.",
+          "segment": "sport",
+          "start": 206.61
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi holder varmen med lidt dansk. Her er Lukas Graham og \"Love Someone\".",
+          "segment": "sport",
+          "start": 211.5
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:3id2EVGKc3eFAMn9nFnB0r",
+      "name": "Love Someone",
+      "artist": "Lukas Graham",
+      "album": "3 (The Purple Album)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273d266be64b095db17c5b6814a",
+      "duration_ms": 205440,
+      "url": "https://open.spotify.com/track/3id2EVGKc3eFAMn9nFnB0r",
+      "kobling": "Dansk varme til en dag mellem minus en og plus to grader — holder morgenen glad uden at blive tung efter nyhedsblokken."
+    },
+    {
+      "type": "clip",
+      "src": "clip_02.mp3",
+      "duration": 126.05,
+      "label": "Musiknyt",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "Den holder altså stadig.",
+          "segment": "musik",
+          "start": 2.63
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Den gør. Og nu skal vi tale om koncerter, der ikke rigtig er koncerter.",
+          "segment": "musik",
+          "start": 4.56
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvad mener du?",
+          "segment": "musik",
+          "start": 10.28
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Drake spiller klokken otte i aften dansk tid. Inde i Fortnite.",
+          "segment": "musik",
+          "start": 11.41
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "I computerspillet?",
+          "segment": "musik",
+          "start": 16.4
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, i en virtuel begivenhed, der hedder Out of Time. Han kalder det selv sit første show i tre år.",
+          "segment": "musik",
+          "start": 17.85
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Men vent. Soundvenue skriver jo, at han turnerede med PartyNextDoor sidste år.",
+          "segment": "musik",
+          "start": 25.75
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det tæller åbenbart ikke. Men en virtuel optræden gør.",
+          "segment": "musik",
+          "start": 32.03
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Okay. Det er jo en helt ny definition af live.",
+          "segment": "musik",
+          "start": 36.38
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er hans første koncert siden hans albumtrilogi i år. Tre album på ét år.",
+          "segment": "musik",
+          "start": 40.08
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og gaming og musik smelter mere og mere sammen. Se bare Carly Rae Jepsen.",
+          "segment": "musik",
+          "start": 46.2
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja! Hendes helt store hit i år er fra 2015.",
+          "segment": "musik",
+          "start": 52.08
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "\"Run Away With Me\". Den er med på soundtracket til Grand Theft Auto 6.",
+          "segment": "musik",
+          "start": 55.55
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og ikke bare på radiostationen. Den ligger under en central mission tidligt i spillet.",
+          "segment": "musik",
+          "start": 61.18
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og nu har hun selv spillet den mission og lagt det på TikTok.",
+          "segment": "musik",
+          "start": 68.11
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hvordan gik det?",
+          "segment": "musik",
+          "start": 73.02
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hun stråler, men spillet driller hende. Pitchfork citerer hende for: jeg slog kun én person ihjel.",
+          "segment": "musik",
+          "start": 74.31
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Kun én.",
+          "segment": "musik",
+          "start": 82.21
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hun skriver selv, at det er et nyt liv til en sang, hun holder meget af. Og at hun gav det sit bedste skud.",
+          "segment": "musik",
+          "start": 82.77
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er faktisk ret god markedsføring af en ti år gammel sang.",
+          "segment": "musik",
+          "start": 91.39
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det kan man vist godt tage ved lære af. Og så er det julesangssæson.",
+          "segment": "musik",
+          "start": 96.3
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Soundvenue har anmeldt ti nye. Lykke Li får fem stjerner for \"Have Yourself a Merry Little Christmas\".",
+          "segment": "musik",
+          "start": 101.78
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "De kalder den svævende og dreampoppet. Som en kølig dis.",
+          "segment": "musik",
+          "start": 109.99
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og Olivia Rodrigo får fire. Anmelderen håber, hun kommer og holder jul hos familien.",
+          "segment": "musik",
+          "start": 114.5
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Men nu skal vi danse. Her er Drakee med \"One Dance\".",
+          "segment": "musik",
+          "start": 121.63
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:55ZWVMSdqi9VQACs86wdAt",
+      "name": "One Dance",
+      "artist": "Drakee",
+      "album": "One Dance",
+      "image": "https://i.scdn.co/image/ab67616d0000b273eee1d96647ec53dd6e384787",
+      "duration_ms": 173050,
+      "url": "https://open.spotify.com/track/55ZWVMSdqi9VQACs86wdAt",
+      "kobling": "Drake spiller virtuel koncert i Fortnite i aften, og Carly Rae Jepsen har lige prøvet at spille sin egen GTA 6-mission — begge er direkte nævnt i musiknyt."
+    },
+    {
+      "type": "clip",
+      "src": "clip_03.mp3",
+      "duration": 82.76,
+      "label": "Dagens lette historie · Tak for i dag",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Og så har jeg en helt lavpraktisk december-historie.",
+          "segment": "let",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Kom med den.",
+          "segment": "let",
+          "start": 6.94
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Politiken har kåret Københavns bedste skøjtebane. Og den værste.",
+          "segment": "let",
+          "start": 7.93
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Der er altså en værste?",
+          "segment": "let",
+          "start": 13.23
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Der er altid en værste. De tog en rigtig dansk skøjteprinsesse med ud på isen.",
+          "segment": "let",
+          "start": 15.13
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så skulle hun bedømme hvilke baner, der er værd at stille sig i kø ved.",
+          "segment": "let",
+          "start": 21.59
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Præcis. For det er jo der, december-skuffelsen bor. Man står tyve minutter i kø.",
+          "segment": "let",
+          "start": 27.72
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så er isen hullet, og skøjterne er to numre for store.",
+          "segment": "let",
+          "start": 34.34
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nemlig. Nu er det jo København, så det er lidt langt at køre fra Aarhus.",
+          "segment": "let",
+          "start": 39.06
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Men princippet holder. Tjek banen, før du stiller dig i køen.",
+          "segment": "let",
+          "start": 45.02
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og dermed er vi ved vejs ende, Frederik. Tak fordi du var med.",
+          "segment": "outro",
+          "start": 52.8
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Husk nu: en til to grader, gråt, og mørkt igen kvart i fire.",
+          "segment": "outro",
+          "start": 57.29
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Men tørt hele dagen. Så kom ud, mens der er lys.",
+          "segment": "outro",
+          "start": 61.65
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så Premier League fra eftermiddagen og EM mod Tyrkiet i aften. Det er en god lørdag.",
+          "segment": "outro",
+          "start": 65.13
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ha det godt derude. Vi slutter med MØ og \"Final Song\".",
+          "segment": "outro",
+          "start": 71.44
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:4qqArAiTPueDxIp7cf87h7",
+      "name": "Final Song",
+      "artist": "MØ",
+      "album": "Final Song",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738d3be8fc0f685dccb90dc549",
+      "duration_ms": 235826,
+      "url": "https://open.spotify.com/track/4qqArAiTPueDxIp7cf87h7",
+      "kobling": "Afslutning med energi og en dansk stemme inden kampdagen med EM om aftenen og Premier League fra eftermiddagen."
+    }
+  ],
+  "podcast": "podcast.mp3",
+  "podcast_duration": 770.56,
+  "sources": [
+    {
+      "segment": "nyheder",
+      "titel": "Bagmand er blot 20 år: Netværk af hackere er lykkedes med noget, ingen andre i Danmark har gjort før",
+      "kilde": "Politiken",
+      "link": "https://politiken.dk/danmark/art11072136/Netv%C3%A6rk-af-hackere-er-lykkedes-med-noget-ingen-andre-i-Danmark-har-gjort-f%C3%B8r"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Bitcoin krasjer, KI får skylden",
+      "kilde": "NRK",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5GeUhaSlF2TTdjR1dpUDJMSHZrYnYtLWlrMEkyRUo2RUxhSl9SOEQ2ckpabmg2R0Qtc0dWSWJfTG9PRDJNb2xZdmZmSjFFelVHUHZIOUhXbFlMTzBjUUoyOFdEcUoyVTlQMXBjOG1iZkZwajNT?oc=5"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "USA's FN-ambassadør bliver ny pressesekretær i Det Hvide Hus",
+      "kilde": "DR Nyheder",
+      "link": "https://www.dr.dk/nyheder/seneste/usa-s-fn-ambassadoer-bliver-ny-pressesekretaer-i-det-hvide-hus"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Brand i kinesisk motorvejstunnel har kostet 26 mennesker livet",
+      "kilde": "DR Nyheder",
+      "link": "https://www.dr.dk/nyheder/seneste/brand-i-kinesisk-motorvejstunnel-har-kostet-26-mennesker-livet"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Bureau efter influencerdom: Vi skal have børnene væk fra de sociale medier",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/bureau-efter-influencerdom-vi-skal-have-boernene-vaek-fra-de-sociale-medier"
+    },
+    {
+      "segment": "sport",
+      "titel": "Udsigt til tyrkisk inferno får danskere til at gnide sig i hænderne",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/haandbold/em/udsigt-til-tyrkisk-inferno-faar-danskere-til-gnide-sig-i-haenderne"
+    },
+    {
+      "segment": "sport",
+      "titel": "Manchester United – Coventry på TV: United jakter viktige poeng i bunnstriden",
+      "kilde": "TVkampen.com",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWGFvM2hqZ0N4dlpJRG9ZMGV3NXdpNFlldzI2WkFEdDdBTDNsRFNWa0pTSjJPbkRRcDBTX1JxSFJlZVRLbFJ4NGhWS0xraGZTMkVtNmJuUDhLbnRIaFBUVkpoMm1nN3NxbERtdUpfTWlPN2Vsb3FyTlpBU1pRV3A3Z1lkZDYyUQ?oc=5"
+    },
+    {
+      "segment": "sport",
+      "titel": "Tottenham – Arsenal på TV: Arteta jakter sin første seier på fire seriekamper",
+      "kilde": "TVkampen.com",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1zZ1hyV002MThUOGQtMDhTQkZPTjVQRDVSWmhWNV93al9wVUQxa2JWRU9xMWRvUmNkaXhwaGpfWS1YYmVmR3pScFJfMndQTVdONG55VkFSY2I3RnpKUW1Qc1NEZVkwRlVWWnhVN2tXckpVVGNOQnJvcDl3?oc=5"
+    },
+    {
+      "segment": "sport",
+      "titel": "Dansker skriver hockey-historie i USA",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/emma-sofie-fra-herning-staar-paa-taersklen-til-historisk-debut-i-usa"
+    },
+    {
+      "segment": "musik",
+      "titel": "Drake spiller koncert i ‘Fortnite’ i aften",
+      "kilde": "Soundvenue",
+      "link": "https://soundvenue.com/musik/2026/12/drake-spiller-koncert-i-fortnite-i-aften-708151"
+    },
+    {
+      "segment": "musik",
+      "titel": "Se Carly Rae Jepsen spille ‘GTA’-missionen, hvor hun er på soundtracket",
+      "kilde": "Soundvenue",
+      "link": "https://soundvenue.com/musik/2026/12/se-carly-rae-jepsen-spille-gta-missionen-hvor-hun-er-paa-soundtracket-708141"
+    },
+    {
+      "segment": "musik",
+      "titel": "Vi anmelder 10 nye julesange: »Jeg håber, hun kommer og holder jul hos min familie«",
+      "kilde": "Soundvenue",
+      "link": "https://soundvenue.com/musik/2026/12/vi-anmelder-10-nye-julesange-jeg-haaber-hun-kommer-og-holder-jul-hos-min-familie-707834"
+    },
+    {
+      "segment": "let",
+      "titel": "Her er byens bedste skøjtebane – og den værste",
+      "kilde": "Politiken",
+      "link": "https://politiken.dk/ibyen/art11059416/Her-er-byens-bedste-sk%C3%B8jtebane-%E2%80%93-og-den-v%C3%A6rste"
+    }
+  ],
+  "kildestatus": {
+    "nyheder/DR Nyheder": "ok (20)",
+    "nyheder/DR Indland": "ok (20)",
+    "nyheder/DR Udland": "ok (20)",
+    "nyheder/TV 2 Nyheder": "ok (0)",
+    "nyheder/Politiken": "ok (20)",
+    "nyheder/Google News DK": "ok (30)",
+    "nyheder/Google News Tech": "ok (40)",
+    "nyheder/Google News Økonomi": "ok (40)",
+    "nyheder/Google News AI & marketing": "ok (40)",
+    "lokalt/TV 2 Østjylland": "ok (0)",
+    "lokalt/Google News Aarhus": "ok (2)",
+    "lokalt/Århus Stiftstidende": "ok (0)",
+    "sport/DR Sporten": "ok (20)",
+    "sport/TV 2 Sport": "ok (0)",
+    "sport/Bold.dk": "ok (0)",
+    "sport/Google News Fodbold": "ok (8)",
+    "sport/Google News Sport": "ok (40)",
+    "musik/GAFFA": "ok (0)",
+    "musik/Soundvenue": "ok (10)",
+    "musik/Pitchfork News": "ok (29)",
+    "musik/NME": "ok (10)",
+    "musik/Google News Musik": "ok (14)"
+  },
+  "test": false
+}
