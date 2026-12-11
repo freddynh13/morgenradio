@@ -1,0 +1,992 @@
+{
+  "date": "2026-12-04",
+  "dato_tekst": "fredag den 4. december 2026",
+  "title": "Datalæk hos JP/Politiken, C25-rekord og håndboldbrag mod Spanien",
+  "station": "Morgenradio",
+  "slogan": "Frederiks personlige morgen",
+  "generated_at": "2026-12-04T06:36:51+01:00",
+  "tema": "Dansk datalæk og aktierekord derhjemme, mens håndboldkvinderne braser ind i EM med en kæmpesejr over Spanien.",
+  "items": [
+    {
+      "type": "clip",
+      "src": "clip_00.mp3",
+      "duration": 317.54,
+      "label": "God morgen + vejret · Nyhederne",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "Godmorgen, Frederik! Det er fredag den fjerde december, og du er landet i Morgenradio.",
+          "segment": "intro",
+          "start": 8.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Fredag. Det smukkeste ord i det danske sprog.",
+          "segment": "intro",
+          "start": 15.66
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og vi har en del med i dag. Hackere har været inde i kundedatabasen hos JP/Politikens Hus.",
+          "segment": "intro",
+          "start": 19.59
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Vi har også aktierekord på den danske børs. Første gang i to år.",
+          "segment": "intro",
+          "start": 27.46
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og håndboldkvinderne åbnede EM med at valse hen over Spanien. Det vender vi tilbage til.",
+          "segment": "intro",
+          "start": 33.05
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Men først: vejret i Aarhus. Fire grader lige nu, og skyerne kommer og går.",
+          "segment": "intro",
+          "start": 40.74
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Op ad dagen bliver det bare overskyet. Mellem tre og seks grader.",
+          "segment": "intro",
+          "start": 47.21
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og nul procent regn. Nul. Cyklen kan trygt tages frem.",
+          "segment": "intro",
+          "start": 52.89
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vinden er også mild, op til fire meter i sekundet. Det er næsten venligt.",
+          "segment": "intro",
+          "start": 57.61
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Solen står først op halv ni. Og går ned igen kvart i fire.",
+          "segment": "intro",
+          "start": 63.99
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja, december gør ikke noget halvt. Nyhederne nu.",
+          "segment": "intro",
+          "start": 69.06
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hackere har haft adgang til kundedatabasen hos JP/Politikens Hus. Det skriver Politiken selv.",
+          "segment": "nyheder",
+          "start": 75.99
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og det er ikke bare ét medie. Politiken, Jyllands-Posten, Ekstra Bladet.",
+          "segment": "nyheder",
+          "start": 82.8
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Også Finans, Børneavisen, Watch Medier, Monitormedier, Bold og Feltet er berørt.",
+          "segment": "nyheder",
+          "start": 88.08
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hvad har de så fået fat i?",
+          "segment": "nyheder",
+          "start": 93.95
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Navne, mailadresser og hvilken betalingsmetode folk bruger. For nogle også adressen.",
+          "segment": "nyheder",
+          "start": 95.85
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Men ikke konto- og betalingsoplysninger. Så der kan ikke flyttes penge.",
+          "segment": "nyheder",
+          "start": 102.01
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nej. Og derfor behøver man ifølge Politiken heller ikke spærre sit betalingskort.",
+          "segment": "nyheder",
+          "start": 107.21
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Risikoen er phishing. Mails der ligner, de kommer fra avisen.",
+          "segment": "nyheder",
+          "start": 113.15
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Præcis. Og bliver du bedt om betalingsoplysninger i sådan en mail, så er den gal.",
+          "segment": "nyheder",
+          "start": 117.62
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Alle abonnenter får direkte besked. Hullet kom onsdag aften og blev lukket samme aften.",
+          "segment": "nyheder",
+          "start": 123.56
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Direktør Klaus Høeg-Hagensen siger, at de ligesom mange andre oplever flere og flere forsøg.",
+          "segment": "nyheder",
+          "start": 129.93
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og at det denne gang desværre lykkedes. Han beklager generne for abonnenterne.",
+          "segment": "nyheder",
+          "start": 136.68
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Frederik, du sidder med mails og data til hverdag. Du kender nok allerede tegnene.",
+          "segment": "nyheder",
+          "start": 142.39
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Noget lysere: C25-indekset lukkede torsdag i den højeste kurs nogensinde.",
+          "segment": "nyheder",
+          "start": 148.4
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hold da op. Ny rekord?",
+          "segment": "nyheder",
+          "start": 153.75
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ny rekord, ifølge DR. Og det er første gang i to år, indekset sætter rekord.",
+          "segment": "nyheder",
+          "start": 155.37
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "To år er længe at vente i den branche.",
+          "segment": "nyheder",
+          "start": 160.94
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er det. Der har været en del tunge måneder undervejs.",
+          "segment": "nyheder",
+          "start": 163.72
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så skifter vi til Velkommen-sagen. Nu bekræfter Københavns Politi, at de efterforsker den.",
+          "segment": "nyheder",
+          "start": 167.9
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Elselskaberne, ja. Fire konkurser i sommer og tusindvis af vrede kunder.",
+          "segment": "nyheder",
+          "start": 174.5
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vicepolitiinspektør Peter Reisz siger til DR, at der er foretaget ransagninger hos flere personer med formodet tilknytning.",
+          "segment": "nyheder",
+          "start": 179.77
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og beløbet er stort. Konkursadvokaterne taler om 292 millioner kroner.",
+          "segment": "nyheder",
+          "start": 189.12
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Fra knap 43.000 kunder. Systematiske overopkrævninger over flere år, lyder det.",
+          "segment": "nyheder",
+          "start": 194.72
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Folk betalte store forudbetalinger og kunne ikke få pengene igen, selv når de sagde op.",
+          "segment": "nyheder",
+          "start": 201.04
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "I foråret fik Velkommen og Nettopower tre måneders karantæne fra at tage nye kunder.",
+          "segment": "nyheder",
+          "start": 208.0
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Forsyningstilsynet fandt, at de i 95 procent af tilfældene var for langsomme til at betale tilbage.",
+          "segment": "nyheder",
+          "start": 214.72
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og kuratorerne har fortalt om slettede mails og en direktørtelefon, der var renset for data.",
+          "segment": "nyheder",
+          "start": 222.64
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Over i USA. Nvidias topchef Jensen Huang sad i den varme stol i Senatets bankudvalg.",
+          "segment": "nyheder",
+          "start": 230.0
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og det handlede ikke ret meget om chips, gjorde det?",
+          "segment": "nyheder",
+          "start": 236.72
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nej. Igen og igen blev han spurgt om sin affære med Alice Huang, tidligere chef i Megaspeed.",
+          "segment": "nyheder",
+          "start": 240.88
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hun mistænkes for at være kinesisk spion. Det afviser det kinesiske styre.",
+          "segment": "nyheder",
+          "start": 248.24
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Han har indrømmet forholdet. Det stod på i mere end et år, ifølge DR.",
+          "segment": "nyheder",
+          "start": 254.16
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og forholdet fortsatte, efter hendes selskab var blevet blacklistet af Nvidia.",
+          "segment": "nyheder",
+          "start": 259.68
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja. Det var også dét svar, der for alvor stak ud under høringen.",
+          "segment": "nyheder",
+          "start": 265.92
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så en sidste. Donald Trump har en holdning til Nobelkomitéen.",
+          "segment": "nyheder",
+          "start": 271.04
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Jeg er chokeret.",
+          "segment": "nyheder",
+          "start": 276.16
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Formanden Jørgen Watne Frydnes er som den første nogensinde ikke genudnævnt af sit eget parti.",
+          "segment": "nyheder",
+          "start": 277.44
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og det beviser ifølge Trump, at komitéen er stærkt politisk styret.",
+          "segment": "nyheder",
+          "start": 284.96
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Han skriver også, at det er meget flovt for Norge, at han ikke har fået prisen.",
+          "segment": "nyheder",
+          "start": 290.32
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Norges statsminister Jonas Gahr Støre svarer, at prisen uddeles af komitéens fem medlemmer.",
+          "segment": "nyheder",
+          "start": 296.64
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og at de udnævnes af Stortinget, som de altid er blevet.",
+          "segment": "nyheder",
+          "start": 303.92
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nå. Lad os få lidt lys ind i det mørke. Her er Lukas Graham med \"Mama Said\".",
+          "segment": "nyheder",
+          "start": 308.79
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:7675gjlUZzneYiMrQ9Inx8",
+      "name": "Mama Said",
+      "artist": "Lukas Graham",
+      "album": "Lukas Graham (Blue Album)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739c2ba50154a64c3c898ec7e2",
+      "duration_ms": 206756,
+      "url": "https://open.spotify.com/track/7675gjlUZzneYiMrQ9Inx8",
+      "kobling": "Energisk dansk opvækker på en mørk decembermorgen med solopgang først kl. 08:31."
+    },
+    {
+      "type": "clip",
+      "src": "clip_01.mp3",
+      "duration": 162.25,
+      "label": "Nyt fra Aarhus · Sporten",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "Den sang kan vække en død klokken halv syv.",
+          "segment": "aarhus",
+          "start": 2.63
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hvilket er præcis, hvad vi har brug for, når solen først møder ind halv ni.",
+          "segment": "aarhus",
+          "start": 5.74
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Lidt fra Aarhus. Det bliver en grå, tør dag. Ingen regn overhovedet.",
+          "segment": "aarhus",
+          "start": 11.16
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og næsten ingen vind. Det er faktisk en ret behagelig decemberfredag.",
+          "segment": "aarhus",
+          "start": 16.07
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Op til seks grader på det varmeste. Så cykelturen ind til bureauet bliver til at holde ud, Frederik.",
+          "segment": "aarhus",
+          "start": 21.05
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Men tag lys på. Det bliver mørkt igen kvart i fire.",
+          "segment": "aarhus",
+          "start": 28.28
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja, man går fra mørke til mørke lige nu.",
+          "segment": "aarhus",
+          "start": 31.96
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Til gengæld er der jo julelys i hele byen. Det hjælper lidt.",
+          "segment": "aarhus",
+          "start": 34.85
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det gør det. Og nu til sporten.",
+          "segment": "aarhus",
+          "start": 39.19
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Danmarks håndboldkvinder åbnede EM i går. Og de åbnede med et brag.",
+          "segment": "sport",
+          "start": 44.16
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvor galt gik det for Spanien?",
+          "segment": "sport",
+          "start": 49.66
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "36-23. Treogtredive mål til Danmark, nej undskyld, seksogtredive. Trettenmålssejr.",
+          "segment": "sport",
+          "start": 52.13
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hold da op.",
+          "segment": "sport",
+          "start": 58.87
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og det var den formodede gruppefinale. DR Sporten kalder det ligefrem en ydmygelse.",
+          "segment": "sport",
+          "start": 59.77
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvem stod for målene?",
+          "segment": "sport",
+          "start": 66.59
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Helena Elver blev kampens topscorer. Og hun roste bagefter en holdkammerat som et friskt pust.",
+          "segment": "sport",
+          "start": 68.32
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er en god måde at starte en slutrunde på.",
+          "segment": "sport",
+          "start": 76.04
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er svært at bede om mere. Over til fodbolden.",
+          "segment": "sport",
+          "start": 79.74
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Arsenal, ikke? Jeg hørte noget om slutminutter.",
+          "segment": "sport",
+          "start": 83.76
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Jo. De rodede sejren bort til sidst, og afstanden til City er skrumpet.",
+          "segment": "sport",
+          "start": 87.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvad sagde Ødegaard?",
+          "segment": "sport",
+          "start": 93.46
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Frustreret. Han siger, at de må se sig selv i spejlet.",
+          "segment": "sport",
+          "start": 95.1
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er aldrig et godt tegn, når man begynder at tale om spejle.",
+          "segment": "sport",
+          "start": 99.54
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nej. Og Manchester United har det heller ikke sjovt.",
+          "segment": "sport",
+          "start": 104.72
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvor slemt?",
+          "segment": "sport",
+          "start": 108.99
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "DR Sporten skriver, at den nye træners start er den dårligste i 105 år.",
+          "segment": "sport",
+          "start": 109.89
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hundrede og fem år. Det er jo ikke en dårlig stime, det er historie.",
+          "segment": "sport",
+          "start": 115.73
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, man skal tilbage til før radioen for at finde noget værre.",
+          "segment": "sport",
+          "start": 121.32
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og hjemme i Superligaen var der noget mærkeligt i Lyngby?",
+          "segment": "sport",
+          "start": 126.41
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Lyngby ydmygede deres lokalrivaler, og så sluttede kampen helt bizart.",
+          "segment": "sport",
+          "start": 131.1
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvordan bizart?",
+          "segment": "sport",
+          "start": 136.85
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Der var en afbrydelse, som angriberen Frederik Gytkjær nærmest ikke kunne tro på.",
+          "segment": "sport",
+          "start": 138.08
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Han måtte vist give sig selv en lussing for at forstå det.",
+          "segment": "sport",
+          "start": 144.74
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Præcis sådan beskriver han det. Dejligt at fodbold stadig kan overraske.",
+          "segment": "sport",
+          "start": 149.5
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi skruer ned for tempoet et øjeblik. The Weeknd og Daft Punk, \"I Feel It Coming\".",
+          "segment": "sport",
+          "start": 155.42
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:3dhjNA0jGA8vHBQ1VdD6vV",
+      "name": "I Feel It Coming",
+      "artist": "The Weeknd, Daft Punk",
+      "album": "Starboy",
+      "image": "https://i.scdn.co/image/ab67616d0000b2734718e2b124f79258be7bc452",
+      "duration_ms": 269186,
+      "url": "https://open.spotify.com/track/3dhjNA0jGA8vHBQ1VdD6vV",
+      "kobling": "Lun R&B-groove der passer til gråt, overskyet vejr uden regn — holder tempoet oppe uden at blive for hårdt."
+    },
+    {
+      "type": "clip",
+      "src": "clip_02.mp3",
+      "duration": 142.31,
+      "label": "Musiknyt",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Den der groove passer mistænkeligt godt til en grå fredag.",
+          "segment": "musik",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så til noget, der ligger lige i dit felt, Frederik. AI og musik.",
+          "segment": "musik",
+          "start": 7.05
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, Koda sagsøgte jo AI-tjenesten Suno sidste november.",
+          "segment": "musik",
+          "start": 12.15
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og nu bliver sagen større. Britiske PRS tilslutter sig på vegne af 190.000 medlemmer.",
+          "segment": "musik",
+          "start": 16.34
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hvad var beviserne egentlig?",
+          "segment": "musik",
+          "start": 22.81
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "I første omgang danske sange. \"Barbie Girl\", \"Sleeping My Day Away\", \"Move Your Feet\" og \"Final Song\".",
+          "segment": "musik",
+          "start": 24.94
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og nu kommer der internationale på. \"Wonderwall\", \"Fix You\", \"Last Christmas\" og \"Take on Me\".",
+          "segment": "musik",
+          "start": 32.71
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Pointen er, at man med helt simple prompts kan få noget ud, der ligner originalen til forveksling.",
+          "segment": "musik",
+          "start": 39.87
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Koda kalder det historiens største musiktyveri. Det er en kras formulering.",
+          "segment": "musik",
+          "start": 47.34
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det siger Nicky Trebbien, der er juridisk og politisk direktør. Og PRS-chefen følger op.",
+          "segment": "musik",
+          "start": 53.05
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ben McOwen Wilson siger, at musik ikke bare er data, man frit kan høste.",
+          "segment": "musik",
+          "start": 59.75
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Bag hvert værk ligger et menneskes idéer og følelser, som han siger det.",
+          "segment": "musik",
+          "start": 65.23
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er en sag, der kommer til at sætte spor langt uden for musikbranchen.",
+          "segment": "musik",
+          "start": 70.72
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Helt enig. Og så en dansk succes: Ukendt Kunstners film \"Sort\".",
+          "segment": "musik",
+          "start": 76.28
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nå ja. Ingen vidste jo overhovedet, hvad det var for en størrelse.",
+          "segment": "musik",
+          "start": 81.08
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Musikvideo? Spillefilm? Folk spurgte helt seriøst, om det var en rigtig film.",
+          "segment": "musik",
+          "start": 86.1
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og hvor mange kom så?",
+          "segment": "musik",
+          "start": 91.97
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "43.026 billetter i åbningsweekenden. Årets næststørste for en dansk film.",
+          "segment": "musik",
+          "start": 93.57
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Kun slået af \"Klassefesten 4\". Det er ret vildt for noget så hemmelighedsfuldt.",
+          "segment": "musik",
+          "start": 99.13
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Soundvenue kalder det en masterclass i mystik. Og det er vist ret præcist.",
+          "segment": "musik",
+          "start": 105.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og helt kort: Smukfest har meldt 17 nye navne ud til deres elektroniske scene, Ekko.",
+          "segment": "musik",
+          "start": 110.78
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvem skal man lægge mærke til?",
+          "segment": "musik",
+          "start": 117.18
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Sub Focus, John Newman og Steve Angello fra Swedish House Mafia. Dansk er der Eloq og Paydar.",
+          "segment": "musik",
+          "start": 119.83
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er til 2027. Første til ottende august i Bøgeskoven.",
+          "segment": "musik",
+          "start": 129.75
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Man må planlægge i god tid.",
+          "segment": "musik",
+          "start": 135.72
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Her er Charli xcx med \"Von dutch\".",
+          "segment": "musik",
+          "start": 138.59
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:3Y1EvIgEVw51XtgNEgpz5c",
+      "name": "Von dutch",
+      "artist": "Charli xcx",
+      "album": "BRAT",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f88b43d15fd14e9525338b59",
+      "duration_ms": 164284,
+      "url": "https://open.spotify.com/track/3Y1EvIgEVw51XtgNEgpz5c",
+      "kobling": "Ukendt Kunstner er nævnt i musiknyt med deres historiske filmsucces; alternativt Charli XCX efter hendes Apple Music Hall-show eller Bruno Mars, der netop har annonceret Europa-turné i 2027."
+    },
+    {
+      "type": "clip",
+      "src": "clip_03.mp3",
+      "duration": 106.42,
+      "label": "Dagens lette historie · Tak for i dag",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Og så dagens lidt skæve historie. Elpriserne er på det højeste i 13 år.",
+          "segment": "let",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så alle slukker lyset, ikke?",
+          "segment": "let",
+          "start": 8.3
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ikke i Kolding. Der blænder de op for Kolding Light Festival.",
+          "segment": "let",
+          "start": 10.53
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Timingen er jo næsten for god.",
+          "segment": "let",
+          "start": 15.4
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Men festivalchef Jesper Johansen er helt rolig. De har ikke store energiomkostninger.",
+          "segment": "let",
+          "start": 17.79
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så siger han noget sjovt: de slukker faktisk mere lys, end de tænder.",
+          "segment": "let",
+          "start": 24.57
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hvordan det?",
+          "segment": "let",
+          "start": 30.32
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "En stor del af gadebelysningen skal slukkes, for at installationerne tager sig ud.",
+          "segment": "let",
+          "start": 31.27
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Han argumenterer endda for, at byen bruger mindre strøm i alt.",
+          "segment": "let",
+          "start": 37.82
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Fordi folk er ude til festival i stedet for hjemme foran skærmen.",
+          "segment": "let",
+          "start": 42.76
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Under energikrisen i 2022 blev festivalen først aflyst og så lavet uden strøm fra nettet.",
+          "segment": "let",
+          "start": 47.95
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og set i bakspejlet mener han, det var lidt af en overreaktion.",
+          "segment": "let",
+          "start": 55.05
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "I år kører de videre. Festivalen varer til den femte december.",
+          "segment": "let",
+          "start": 60.08
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så det er sidste chance i morgen, hvis man lige skal en tur over Lillebælt.",
+          "segment": "let",
+          "start": 65.03
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og det var Morgenradio for i dag. Tak fordi du lyttede med, Frederik.",
+          "segment": "outro",
+          "start": 73.74
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Husk nu: grå himmel, men nul regn. Det er en gaveregn i december.",
+          "segment": "outro",
+          "start": 79.29
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og hold et ekstra vågent øje med mails, der ser ud til at komme fra din avis.",
+          "segment": "outro",
+          "start": 84.52
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Rigtig god fredag derude. Vi ses i næste uge.",
+          "segment": "outro",
+          "start": 90.72
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi sender dig ind i weekenden med Medina og \"Kun For Mig\".",
+          "segment": "outro",
+          "start": 94.35
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:7hBGy8DIYXuUZf5ZUjKHPO",
+      "name": "Kun For Mig",
+      "artist": "Medina",
+      "album": "Velkommen Til Medina",
+      "image": "https://i.scdn.co/image/ab67616d0000b27375bbceefa1ce802c55b5a236",
+      "duration_ms": 254586,
+      "url": "https://open.spotify.com/track/7hBGy8DIYXuUZf5ZUjKHPO",
+      "kobling": "Fredagsafslutning med fest i — sender Frederik videre ind i weekenden med fuld energi."
+    }
+  ],
+  "podcast": "podcast.mp3",
+  "podcast_duration": 740.9,
+  "sources": [
+    {
+      "segment": "nyheder",
+      "titel": "Hackere har haft adgang til JP/Politikens Hus' kundedatabase",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/hackere-har-haft-adgang-til-jp-politikens-hus-kundedatabase"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Dansk aktieindeks sætter ny rekord",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/dansk-aktieindeks-saetter-ny-rekord"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Politiet bekræfter: Ransagninger hos skandaleramt elselskab",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/penge/politiet-bekraefter-ransager-skandaleramt-elselskab"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Nvidias topchef blev grillet af amerikanske politikere: Svar om affære med påstået kinesisk agent stak i den grad ud",
+      "kilde": "DR Udland",
+      "link": "https://www.dr.dk/nyheder/udland/nvidias-topchef-blev-grillet-af-amerikanske-politikere-svar-om-affaere-med-paastaaet-kinesisk-agent"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Trump: Nobel-ballade beviser, at komiteen er politisk styret",
+      "kilde": "DR Udland",
+      "link": "https://www.dr.dk/nyheder/udland/trump-nobel-ballade-beviser-komiteen-er-politisk-styret"
+    },
+    {
+      "segment": "sport",
+      "titel": "Helena Elver fremhæver holdkammerat som 'friskt pust'",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/haandbold/em/danmark-aabner-em-spanien-venter-bag-foerste-laage"
+    },
+    {
+      "segment": "sport",
+      "titel": "Frustrert Ødegaard: – Må se oss selv i speilet",
+      "kilde": "Nettavisen",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVVJtSmsyRVpVejJWQ0VrR2JmazI0eTNhUUJnVFNmOFdWaUU3eEc2Wmsxc0w5dnB3UXhUWHM2T1BQT3FYYWVwNk1DdU9rZTRuVHNMc1FwY3ZoQUhhY1gwMXg0UXNwcDE3RGxwQmNfWTREWHpiZnpqbDNWZks1aEVFcnNseTFkdTdLUzBZNVZFZV9ENkdiM3VjQQ?oc=5"
+    },
+    {
+      "segment": "sport",
+      "titel": "Ny United-træners start er den skrækkeligste i 105 år",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12965620#liveblog-embed"
+    },
+    {
+      "segment": "sport",
+      "titel": "Bizar afslutning på Lyngbys ydmygelse af lokalrivaler",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12971311#liveblog-embed"
+    },
+    {
+      "segment": "musik",
+      "titel": "Internationale musikstjerner bliver del af dansk AI-søgsmål",
+      "kilde": "Soundvenue",
+      "link": "https://soundvenue.com/musik/2026/12/internationale-musikstjerner-bliver-del-af-dansk-ai-soegsmaal-707765"
+    },
+    {
+      "segment": "musik",
+      "titel": "Ukendt Kunstners historiske filmsucces var en masterclass i mystik",
+      "kilde": "Soundvenue",
+      "link": "https://soundvenue.com/musik/2026/12/ukendt-kunstners-historiske-filmsucces-var-en-masterclass-i-mystik-707576"
+    },
+    {
+      "segment": "musik",
+      "titel": "Smukfest annoncerer de første 17 navne til ny scene",
+      "kilde": "Soundvenue",
+      "link": "https://soundvenue.com/musik/2026/12/smukfest-annoncerer-de-foerste-17-navne-til-ny-scene-707791"
+    },
+    {
+      "segment": "let",
+      "titel": "Lyseksplosion i Kolding trods skyhøj elpris",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/lyseksplosion-i-kolding-trods-skyhoej-elpris"
+    }
+  ],
+  "kildestatus": {
+    "nyheder/DR Nyheder": "ok (20)",
+    "nyheder/DR Indland": "ok (20)",
+    "nyheder/DR Udland": "ok (20)",
+    "nyheder/TV 2 Nyheder": "ok (0)",
+    "nyheder/Politiken": "ok (20)",
+    "nyheder/Google News DK": "ok (30)",
+    "nyheder/Google News Tech": "FEJL (HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/topics/)",
+    "nyheder/Google News Økonomi": "ok (40)",
+    "nyheder/Google News AI & marketing": "ok (40)",
+    "lokalt/TV 2 Østjylland": "ok (0)",
+    "lokalt/Google News Aarhus": "FEJL (HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?)",
+    "lokalt/Århus Stiftstidende": "ok (0)",
+    "sport/DR Sporten": "ok (20)",
+    "sport/TV 2 Sport": "ok (1)",
+    "sport/Bold.dk": "ok (0)",
+    "sport/Google News Fodbold": "ok (2)",
+    "sport/Google News Sport": "ok (40)",
+    "musik/GAFFA": "ok (0)",
+    "musik/Soundvenue": "ok (10)",
+    "musik/Pitchfork News": "ok (29)",
+    "musik/NME": "ok (10)",
+    "musik/Google News Musik": "ok (18)"
+  },
+  "test": false
+}

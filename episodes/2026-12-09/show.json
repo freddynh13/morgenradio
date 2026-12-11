@@ -1,0 +1,830 @@
+{
+  "date": "2026-12-09",
+  "dato_tekst": "onsdag den 9. december 2026",
+  "title": "Eriksen stopper, Spotify fyrer 400 og regn over Aarhus",
+  "station": "Morgenradio",
+  "slogan": "Frederiks personlige morgen",
+  "generated_at": "2026-12-09T17:47:58+01:00",
+  "tema": "Christian Eriksen stopper karrieren — og ellers Spotify-fyringer, TV 2-sagen og en grå regnvejrsdag i Aarhus.",
+  "items": [
+    {
+      "type": "clip",
+      "src": "clip_00.mp3",
+      "duration": 274.95,
+      "label": "God morgen + vejret · Nyhederne",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "Godmorgen, Frederik. Det er onsdag den niende december, og du har fat i Morgenradio.",
+          "segment": "intro",
+          "start": 8.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Godmorgen. Og det er sådan en dag, hvor man lige bliver et halvt minut ekstra under dynen.",
+          "segment": "intro",
+          "start": 14.91
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi skal tale om TV 2, der nu erkender, at de pressede Rasmus Wallbridge urimeligt.",
+          "segment": "intro",
+          "start": 19.86
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Spotify fyrer fire hundrede. Og så stopper Christian Eriksen karrieren.",
+          "segment": "intro",
+          "start": 26.28
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja, det sidste der skal vi bruge lidt tid på i sporten.",
+          "segment": "intro",
+          "start": 32.16
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Vi skal. Men vejret først, for det er ikke til at tage fejl af.",
+          "segment": "intro",
+          "start": 36.12
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Syv grader og overskyet i Aarhus lige nu. I løbet af dagen let regn.",
+          "segment": "intro",
+          "start": 39.57
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hundrede procent risiko for nedbør. Altså ikke firs. Hundrede.",
+          "segment": "intro",
+          "start": 44.74
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Mellem to og otte grader, og vind op til syv meter i sekundet.",
+          "segment": "intro",
+          "start": 49.84
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Så cykler du, Frederik, så er det regnbukserne og ikke optimismen, der skal frem.",
+          "segment": "intro",
+          "start": 55.17
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og solen står først op halv ni og er nede igen kvart i fire.",
+          "segment": "intro",
+          "start": 61.03
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Syv timer lys. Vi er tæt på bunden nu.",
+          "segment": "intro",
+          "start": 66.41
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "TV 2 har lavet en intern undersøgelse af programmet Alle elsker Rasmus. Konklusionerne kommer i morgen.",
+          "segment": "nyheder",
+          "start": 72.46
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Men allerede nu erkender de en hel del.",
+          "segment": "nyheder",
+          "start": 79.71
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja. De skriver, at Rasmus Wallbridge ikke havde noget reelt valg, da præmissen blev afsløret for ham.",
+          "segment": "nyheder",
+          "start": 82.9
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og at han blev spillet ud mod sin ven og sine kollegaer, og sad med en følelse af, at karrieren var i fare.",
+          "segment": "nyheder",
+          "start": 90.29
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "TV 2 skriver direkte, at hans klare oplevelse var, at der ville være økonomiske konsekvenser, hvis han sagde nej.",
+          "segment": "nyheder",
+          "start": 98.48
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hvem fandt egentlig på det med skjult kamera?",
+          "segment": "nyheder",
+          "start": 106.27
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det gjorde TV 2 selv. Både det skjulte kamera og at holde hovedpræmissen hemmelig for ham.",
+          "segment": "nyheder",
+          "start": 109.42
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og de øvrige medvirkende vidste heller ikke, hvor lang tid optagelserne ville vare.",
+          "segment": "nyheder",
+          "start": 115.94
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "De deltog i troen på, at det var en kærlighedserklæring mellem venner.",
+          "segment": "nyheder",
+          "start": 120.72
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "TV 2 kalder nu selv præmissen grundlæggende uetisk. Programmet skulle aldrig have været lavet, skriver de.",
+          "segment": "nyheder",
+          "start": 125.78
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og der er en uforbeholden undskyldning til alle medvirkende. Resten får vi i morgen.",
+          "segment": "nyheder",
+          "start": 132.57
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Så til noget, der nok rammer tættere på din branche, Frederik. Spotify fyrer fire hundrede mennesker.",
+          "segment": "nyheder",
+          "start": 139.33
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Fem procent af stillingerne. Og der er varslet mere.",
+          "segment": "nyheder",
+          "start": 145.88
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, ændringer i nogle lande, som kan ramme omkring to hundrede og halvtreds stillinger næste år.",
+          "segment": "nyheder",
+          "start": 150.04
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "De skriver selv, at de godt ved, hvor smertefuldt det er for dem, der skal forlade virksomheden.",
+          "segment": "nyheder",
+          "start": 156.8
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og ifølge Politiken siger Spotify, at musikindustrien går gennem sin største omvæltning siden piratkopieringen.",
+          "segment": "nyheder",
+          "start": 163.36
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er altså en kraftig sammenligning.",
+          "segment": "nyheder",
+          "start": 170.45
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er det. Og det er jo et firma, der ellers har haft medvind i mange år.",
+          "segment": "nyheder",
+          "start": 173.14
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så er der en tung sag fra Canada. Et søgsmål mod OpenAI.",
+          "segment": "nyheder",
+          "start": 178.05
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det handler om skoleskyderiet i Tumbler Ridge i februar, hvor fem børn og en ansat blev dræbt.",
+          "segment": "nyheder",
+          "start": 182.86
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Pårørende og myndighederne i British Columbia har lagt sag an. De vil have erstatning, ansvar placeret og bedre sikkerhed på platformen.",
+          "segment": "nyheder",
+          "start": 190.44
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og i retssagen er chathistorikken mellem gerningspersonen og ChatGPT lagt frem.",
+          "segment": "nyheder",
+          "start": 199.82
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ifølge DR viser den, at chatbotten hjalp med at undgå at blive opdaget under planlægningen.",
+          "segment": "nyheder",
+          "start": 205.96
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Kontoen var ellers lukket otte måneder før på grund af bekymrende adfærd. Så blev der bare oprettet en ny.",
+          "segment": "nyheder",
+          "start": 212.29
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og ifølge et retsdokument blev hun instrueret i at præsentere voldelige opfordringer som fiktion.",
+          "segment": "nyheder",
+          "start": 219.57
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er en sag, der kommer til at fylde.",
+          "segment": "nyheder",
+          "start": 227.24
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Kort fra Israel: Eisenkots bud på en ny regering skal til afstemning i Knesset torsdag.",
+          "segment": "nyheder",
+          "start": 229.83
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og Netanyahu opfordrer til demonstration imod den. Han er først besejret, når Knesset har sagt ja.",
+          "segment": "nyheder",
+          "start": 236.78
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så en fejl herhjemme. Krisepjecen Forberedt på kriser er sendt til unge mellem femten og sytten.",
+          "segment": "nyheder",
+          "start": 244.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Den er altså målrettet alle over atten.",
+          "segment": "nyheder",
+          "start": 252.52
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja. Styrelsen for Samfundssikkerhed kalder det beklageligt. Tanken var, at forældre skulle tage snakken derhjemme.",
+          "segment": "nyheder",
+          "start": 256.11
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "I stedet får man den selv i e-Boks som sekstenårig en tirsdag aften.",
+          "segment": "nyheder",
+          "start": 263.88
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi skynder os videre til noget musik. Her er Ukendt Kunstner med Lange Nætter.",
+          "segment": "nyheder",
+          "start": 269.23
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:6CX6RNQ0PR5bZ1VIYXWMvl",
+      "name": "Lange Nætter",
+      "artist": "Ukendt Kunstner",
+      "album": "Den Anden Side",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c095d1a2d74eaa20fa089a23",
+      "duration_ms": 119752,
+      "url": "https://open.spotify.com/track/6CX6RNQ0PR5bZ1VIYXWMvl",
+      "kobling": "Vækker på en mørk regnvejrsmorgen og spiller op til dagens lette historie om Ukendt Kunstners lynudsolgte kæmpekoncert."
+    },
+    {
+      "type": "clip",
+      "src": "clip_01.mp3",
+      "duration": 168.72,
+      "label": "Nyt fra Aarhus · Sporten",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Lange nætter, ja. Det passer jo mistænkeligt godt på december i Aarhus.",
+          "segment": "aarhus",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Syv timers dagslys, og regn hele vejen igennem. Det er ikke en dag til frokost i Mølleparken.",
+          "segment": "aarhus",
+          "start": 8.08
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nej. Men det er en dag til at sidde indenfor og se på kurver, der peger den forkerte vej.",
+          "segment": "aarhus",
+          "start": 14.73
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ha! Det var en meget specifik hverdagsbeskrivelse.",
+          "segment": "aarhus",
+          "start": 20.72
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Jeg siger bare, at december og annoncebudgetter har det med at løbe tør samtidig.",
+          "segment": "aarhus",
+          "start": 24.74
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vinden kommer op på syv meter i sekundet, så det er ikke paraplyvejr. Det er hættevejr.",
+          "segment": "aarhus",
+          "start": 30.8
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og tager du cyklen ind til byen, Frederik, så regn med våde sokker inden klokken ni.",
+          "segment": "aarhus",
+          "start": 35.95
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Til gengæld bliver det ikke koldt. Otte grader på det varmeste.",
+          "segment": "aarhus",
+          "start": 41.11
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er næsten en fornærmelse. Hverken rigtig vinter eller rigtig noget som helst.",
+          "segment": "aarhus",
+          "start": 45.53
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så er der jo den nyhed, som rigtig mange har haft svært ved at lægge fra sig.",
+          "segment": "sport",
+          "start": 53.7
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Christian Eriksen stopper karrieren. Med øjeblikkelig virkning. Han skrev det selv på Instagram.",
+          "segment": "sport",
+          "start": 58.68
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Over hundrede og halvtreds landskampe. Seksogfyrre mål. Og en Champions League-finale.",
+          "segment": "sport",
+          "start": 65.96
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja. Og Kasper Hjulmand siger til DR, at det er en af de allerstørste, der stiller støvlerne på hylden.",
+          "segment": "sport",
+          "start": 72.37
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Han så ham første gang som helt ung i Odense, dengang han var DBU-instruktør.",
+          "segment": "sport",
+          "start": 80.22
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og han husker ham på sidelinjen ved debuten under Morten Olsen. Spinkel, med trøjen ned over hænderne.",
+          "segment": "sport",
+          "start": 86.24
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvilket øjeblik står klarest for Hjulmand?",
+          "segment": "sport",
+          "start": 93.26
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Comebacket i Amsterdam. Testkampen mod Holland efter hjertestoppet.",
+          "segment": "sport",
+          "start": 96.64
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Han kom ind i pausen, ikke?",
+          "segment": "sport",
+          "start": 101.34
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Jo. Og efter to minutter smadrer han bolden op i krydset og dikterer rytmen resten af kampen.",
+          "segment": "sport",
+          "start": 103.67
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hjulmand siger, at alle på stadion kunne mærke, at klasse ikke kan holdes nede.",
+          "segment": "sport",
+          "start": 110.8
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og han siger også, at det er svært for Christian. Benene kunne stadig. Han elsker det bare så meget.",
+          "segment": "sport",
+          "start": 116.65
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "DBU har lovet en hyldest i Parken. Vi er evigt taknemmelige, skriver de.",
+          "segment": "sport",
+          "start": 123.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Den aften skal man nok se.",
+          "segment": "sport",
+          "start": 129.5
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så er der Champions League, hvor der er fuld gang i den.",
+          "segment": "sport",
+          "start": 131.57
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Arsenal mod Real Madrid er den store. Oddsfolkene hælder til uafgjort, men det siger de jo tit.",
+          "segment": "sport",
+          "start": 135.5
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og der er Dortmund mod Inter, hvor tyskerne jagter revanche mod italienerne.",
+          "segment": "sport",
+          "start": 142.43
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Plus Liverpool mod Porto, hvor Liverpool spiller om direkte avancement.",
+          "segment": "sport",
+          "start": 148.51
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og Lens mod Bodø/Glimt, hvor nordmændene stadig mangler deres første udesejr.",
+          "segment": "sport",
+          "start": 153.16
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Så der er noget at have aftenen til, Frederik.",
+          "segment": "sport",
+          "start": 159.8
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi hæver tempoet lidt. Doja Cat, Say So.",
+          "segment": "sport",
+          "start": 163.9
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:3Dv1eDb0MEgF93GpLXlucZ",
+      "name": "Say So",
+      "artist": "Doja Cat",
+      "album": "Hot Pink",
+      "image": "https://i.scdn.co/image/ab67616d0000b273d0bbfea6226b5c3707de92ed",
+      "duration_ms": 237894,
+      "url": "https://open.spotify.com/track/3Dv1eDb0MEgF93GpLXlucZ",
+      "kobling": "Internationalt feelgood-gear der holder energien oppe efter nyhedsblokken, uden at blive melankolsk."
+    },
+    {
+      "type": "clip",
+      "src": "clip_02.mp3",
+      "duration": 91.69,
+      "label": "Musiknyt",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Den der holder altså stadig.",
+          "segment": "musik",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Den gør. Og vi bliver i det internationale, for Heartland har offentliggjort et navn.",
+          "segment": "musik",
+          "start": 5.36
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Jennifer Lopez. Torsdagens hovednavn næste år.",
+          "segment": "musik",
+          "start": 11.47
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ifølge Soundvenue har hun kun spillet i Danmark én gang. I Forum i 2012.",
+          "segment": "musik",
+          "start": 15.29
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Så det er næsten femten år siden. Og det bliver første gang nogensinde på en dansk festival.",
+          "segment": "musik",
+          "start": 21.79
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Festivaldirektøren kalder det en milepæl. De startede jo med seks tusind mennesker i 2016.",
+          "segment": "musik",
+          "start": 28.92
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Heartland ligger tiende til tolvte juni. Alex Warren, Thomas Helmig og Christopher er også på.",
+          "segment": "musik",
+          "start": 36.09
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så er der solgt en jakke.",
+          "segment": "musik",
+          "start": 43.65
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, Michael Jacksons Thriller-jakke. Den røde og sorte. Tretten millioner dollars.",
+          "segment": "musik",
+          "start": 45.8
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hold da op.",
+          "segment": "musik",
+          "start": 52.53
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er mere end syv gange, hvad den kostede, da den blev solgt i 2011. Verdensrekord.",
+          "segment": "musik",
+          "start": 54.15
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så er det jo december, så Barack Obama har lavet sin årsliste.",
+          "segment": "musik",
+          "start": 60.08
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Selvfølgelig har han det. Hvem er med i år?",
+          "segment": "musik",
+          "start": 65.38
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Tinashe, Ratboys, Kelela, D'Angelo, Rostam og The Strokes, ifølge Pitchfork.",
+          "segment": "musik",
+          "start": 68.56
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og NME nævner også Beyoncé, Bruce Springsteen og Olivia Dean.",
+          "segment": "musik",
+          "start": 75.09
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Han har også bøger med. Blandt andet Odysseen.",
+          "segment": "musik",
+          "start": 80.89
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Den er svær at argumentere imod.",
+          "segment": "musik",
+          "start": 84.65
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi bliver hos J.Lo. Her er Jennifer Lopez og Pitbull med On The Floor.",
+          "segment": "musik",
+          "start": 86.65
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:3C0nOe05EIt1390bVABLyN",
+      "name": "On The Floor",
+      "artist": "Jennifer Lopez, Pitbull",
+      "album": "Love?",
+      "image": "https://i.scdn.co/image/ab67616d0000b273d7b2aa3834b82b1cbe899a48",
+      "duration_ms": 284866,
+      "url": "https://open.spotify.com/track/3C0nOe05EIt1390bVABLyN",
+      "kobling": "Direkte kobling til musiknyt: J.Lo er hovednavn på næste års Heartland, og Michael Jacksons Thriller-jakke er lige solgt for rekordbeløb."
+    },
+    {
+      "type": "clip",
+      "src": "clip_03.mp3",
+      "duration": 63.2,
+      "label": "Dagens lette historie · Tak for i dag",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Og så tilbage til Ukendt Kunstner, som vi startede med.",
+          "segment": "let",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja, for de har lige lavet noget vildt. Seksogtyve tusind billetter til en koncert i København.",
+          "segment": "let",
+          "start": 6.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hvor lang tid holdt de?",
+          "segment": "let",
+          "start": 12.58
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "En halv time. Alle sammen. Det skriver Politiken.",
+          "segment": "let",
+          "start": 13.88
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nej, seriøst?",
+          "segment": "let",
+          "start": 17.74
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Der er oprettet venteliste nu.",
+          "segment": "let",
+          "start": 19.86
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Altså, et band der har været væk i årevis. Og så rydder de bordet på tredive minutter.",
+          "segment": "let",
+          "start": 22.82
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Der er noget, folk har savnet.",
+          "segment": "let",
+          "start": 29.54
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og det var Morgenradio for i dag. Tak fordi du lyttede med, Frederik.",
+          "segment": "outro",
+          "start": 34.94
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Husk regnjakken. Og husk, at det bliver lysere om halvanden uge.",
+          "segment": "outro",
+          "start": 39.4
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ha! Det er næsten et løfte.",
+          "segment": "outro",
+          "start": 44.34
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er det eneste, jeg har. Hav en rigtig god onsdag.",
+          "segment": "outro",
+          "start": 46.95
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi slutter dansk og med fart i. Medina, Velkommen Til Medina.",
+          "segment": "outro",
+          "start": 50.44
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:5qbV1BltkZE7RUqSPfqQwV",
+      "name": "Velkommen Til Medina",
+      "artist": "Medina",
+      "album": "Velkommen Til Medina",
+      "image": "https://i.scdn.co/image/ab67616d0000b27375bbceefa1ce802c55b5a236",
+      "duration_ms": 295653,
+      "url": "https://open.spotify.com/track/5qbV1BltkZE7RUqSPfqQwV",
+      "kobling": "Dansk afslutning med fart i — et lille modtræk til 2 til 8 grader, blæst og 100 procent regn over Aarhus."
+    }
+  ],
+  "podcast": "podcast.mp3",
+  "podcast_duration": 610.94,
+  "sources": [
+    {
+      "segment": "nyheder",
+      "titel": "TV 2 erkender at have sat Rasmus Wallbridge under 'urimeligt pres'",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/tv-2-s-undersoegelse-af-alle-elsker-rasmus-udkommer-i-morgen"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Spotify fyrer 400 - varsler flere nedlæggelser",
+      "kilde": "DR Nyheder",
+      "link": "https://www.dr.dk/nyheder/seneste/spotify-fyrer-400-varsler-flere-nedlaeggelser"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Chatbot gav råd til våben og tidspunkt, inden et af Canadas værste skoleskyderier fandt sted",
+      "kilde": "DR Udland",
+      "link": "https://www.dr.dk/nyheder/udland/chatbot-gav-raad-til-vaaben-og-tidspunkt-inden-et-af-canadas-vaerste-skoleskyderier-fandt-sted"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Eisenkots nye regering i Israel skal til afstemning torsdag",
+      "kilde": "DR Udland",
+      "link": "https://www.dr.dk/nyheder/udland/eisenkots-nye-regering-i-israel-skal-til-afstemning-torsdag"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Krisepjece sendt til unge mellem 15 og 17 år ved en fejl",
+      "kilde": "DR Nyheder",
+      "link": "https://www.dr.dk/nyheder/seneste/krisepjece-sendt-til-unge-mellem-15-og-17-aar-ved-en-fejl"
+    },
+    {
+      "segment": "sport",
+      "titel": "Christian Eriksen stopper karrieren",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/fodbold/landsholdet/chrstian-eriksen-stopper-karrieren"
+    },
+    {
+      "segment": "sport",
+      "titel": "DBU lover Eriksen-hyldest i Parken: 'Vi er evigt taknemmelige'",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/fodbold/eriksen-stopper-karrieren"
+    },
+    {
+      "segment": "sport",
+      "titel": "Arsenal - Real Madrid sammendrag Fotball resultat og høydepunkter",
+      "kilde": "Eurosport",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZEszWlJ1MkZIZ0Myc01USEcxakQwMG5nbnZWQXNIN0VGdnRNc2hyMkt4THE4VmdtbUlqRG1ldm1EbnB6ZnJvTWJHY3YtQVRacm9NVV9zamVDc1lIbEptclgxUlp2Y1REcEhZTFBPOWV5eWVGejE3M015SXB4MDd4UHY1UEhzcFlFVUEybWoweXZFSUpJZTNJQVUzVFlJU2RJN09Faw?oc=5"
+    },
+    {
+      "segment": "sport",
+      "titel": "Borussia Dortmund – Inter på TV: Dortmund jakter revansje mot italienerne",
+      "kilde": "TVkampen.com",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZTFmS0dsdWozU3hOSWJhYWQtaklYSmh1WHV4NDFlMXVGTk54cEVDS2tkZERrRXZVSEhVUFVFUE5ieVNYWDlzNG8wT1pESFRabTBYWWxxR3FLSWMxZ0MxRG5PclpoUHpCa1FuZTA2VkdiSlpUSG5oR3NTQU9uY21LLXB3?oc=5"
+    },
+    {
+      "segment": "musik",
+      "titel": "Jennifer Lopez er hovednavn på næste års Heartland",
+      "kilde": "Soundvenue",
+      "link": "https://soundvenue.com/musik/2026/12/jennifer-lopez-er-hovednavn-paa-naeste-aars-heartland-708471"
+    },
+    {
+      "segment": "musik",
+      "titel": "Michael Jackson’s iconic ‘Thriller’ jacket sells for world record-breaking $13million",
+      "kilde": "NME",
+      "link": "https://www.nme.com/news/music/michael-jackson-iconic-thriller-jacket-sells-world-record-breaking-13million-3978352"
+    },
+    {
+      "segment": "musik",
+      "titel": "These are Barack Obama’s favourite songs, movies and books of 2026",
+      "kilde": "NME",
+      "link": "https://www.nme.com/news/music/these-are-barack-obamas-favourite-songs-movies-and-books-of-2026-3978361"
+    },
+    {
+      "segment": "let",
+      "titel": "Billetter til Ukendt Kunstners kæmpe koncert væk på 30 minutter",
+      "kilde": "Politiken",
+      "link": "https://politiken.dk/ibyen/koncert/art11093028/Billetter-til-Ukendt-Kunstners-k%C3%A6mpe-koncert-v%C3%A6k-p%C3%A5-30-minutter"
+    }
+  ],
+  "kildestatus": {
+    "nyheder/DR Nyheder": "ok (20)",
+    "nyheder/DR Indland": "ok (20)",
+    "nyheder/DR Udland": "ok (20)",
+    "nyheder/TV 2 Nyheder": "ok (0)",
+    "nyheder/Politiken": "ok (20)",
+    "nyheder/Google News DK": "ok (30)",
+    "nyheder/Google News Tech": "ok (40)",
+    "nyheder/Google News Økonomi": "ok (40)",
+    "nyheder/Google News AI & marketing": "ok (40)",
+    "lokalt/TV 2 Østjylland": "ok (0)",
+    "lokalt/Google News Aarhus": "ok (2)",
+    "lokalt/Århus Stiftstidende": "ok (0)",
+    "sport/DR Sporten": "ok (20)",
+    "sport/TV 2 Sport": "ok (0)",
+    "sport/Bold.dk": "ok (0)",
+    "sport/Google News Fodbold": "ok (9)",
+    "sport/Google News Sport": "ok (40)",
+    "musik/GAFFA": "ok (0)",
+    "musik/Soundvenue": "ok (10)",
+    "musik/Pitchfork News": "ok (29)",
+    "musik/NME": "ok (10)",
+    "musik/Google News Musik": "ok (12)"
+  },
+  "test": false
+}

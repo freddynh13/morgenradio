@@ -1,0 +1,908 @@
+{
+  "date": "2026-12-07",
+  "dato_tekst": "mandag den 7. december 2026",
+  "title": "Skolemilliarder, Nvidia-uro og Danmarks EM-gruppe",
+  "station": "Morgenradio",
+  "slogan": "Frederiks personlige morgen",
+  "generated_at": "2026-12-07T14:29:54+01:00",
+  "tema": "Grå decembermandag i Aarhus med støvregn — hjemme fylder skolemilliarder og tørklædestrid, ude vælter det med tech-uro om Nvidia og Musk, og landsholdet har fået sin EM-kvalifikationsgruppe.",
+  "items": [
+    {
+      "type": "clip",
+      "src": "clip_00.mp3",
+      "duration": 302.88,
+      "label": "God morgen + vejret · Nyhederne",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "God morgen, Frederik. Det er mandag den 7. december, og du har fundet Morgenradio frem. Godt valg.",
+          "segment": "intro",
+          "start": 8.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Godmorgen. Og ja, det er stadig mørkt udenfor. Bare så du ved det.",
+          "segment": "intro",
+          "start": 15.73
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi skal om lidt tale om de hundrede skoler, der får ekstra hjælp fra regeringen.",
+          "segment": "intro",
+          "start": 20.84
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så vælter det med tech-uro. Nvidia falder, og Musk har droppet en fusion.",
+          "segment": "intro",
+          "start": 27.03
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Plus landsholdets EM-gruppe. Den er, øh … ikke helt nem.",
+          "segment": "intro",
+          "start": 32.92
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nej. Men først vejret, og det er ikke et festfyrværkeri.",
+          "segment": "intro",
+          "start": 37.25
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Fem grader i Aarhus lige nu og let støvregn. Og det bliver sådan hele dagen.",
+          "segment": "intro",
+          "start": 41.59
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hundrede procent risiko for nedbør. Altså ikke engang et lille håb.",
+          "segment": "intro",
+          "start": 47.47
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Mellem nul og ni grader, vind op til syv meter i sekundet. Solen står først op 08:36.",
+          "segment": "intro",
+          "start": 52.66
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og går ned igen 15:44. Så hvis du skal cykle, Frederik: regnjakke og lys. Begge dele.",
+          "segment": "intro",
+          "start": 59.24
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så til nyhederne. Regeringen har offentliggjort listen over hundrede skoler, der får ekstra hjælp.",
+          "segment": "nyheder",
+          "start": 68.55
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det blev præsenteret på et pressemøde mandag. Og det handler om dansk og matematik.",
+          "segment": "nyheder",
+          "start": 75.69
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja, og både DR og Politiken har lagt kort ud, hvor man kan se præcis hvor skolerne ligger.",
+          "segment": "nyheder",
+          "start": 81.75
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Er man på listen, kan man se frem til en økonomisk indsprøjtning. Sådan beskriver Politiken det.",
+          "segment": "nyheder",
+          "start": 88.31
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvor meget den enkelte skole får, er ikke det, der står tydeligst endnu.",
+          "segment": "nyheder",
+          "start": 95.31
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nej. Men hundrede skoler er trods alt en del.",
+          "segment": "nyheder",
+          "start": 100.56
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så en sag, der fylder meget politisk lige nu. Dansk Folkeparti vil forbyde det islamiske tørklæde.",
+          "segment": "nyheder",
+          "start": 103.84
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "For alle offentligt ansatte, studerende og elever. Det er et beslutningsforslag, skriver DR.",
+          "segment": "nyheder",
+          "start": 111.21
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det kommer efter, at statsministeren i en podcast sagde, at hun ikke har noget positivt at sige om det muslimske tørklæde.",
+          "segment": "nyheder",
+          "start": 117.91
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og nu advarer fem store fagforbund. Lærerne, socialrådgiverne, pædagogerne, sygeplejerskerne og FOA.",
+          "segment": "nyheder",
+          "start": 126.81
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Socialrådgivernes forkvinde, Signe Færch, kalder det helt ude i skoven.",
+          "segment": "nyheder",
+          "start": 134.1
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og FOA's formand, Mona Striib, siger, at debatten er lidt tåbelig, set i forhold til hvor få det faktisk handler om.",
+          "segment": "nyheder",
+          "start": 139.28
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Lærerforeningen kalder det fuldstændig uproblematisk, at nogle lærere bærer tørklæde.",
+          "segment": "nyheder",
+          "start": 147.74
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Deres pointe er, at det er en del af mangfoldigheden i skolen. Forskellige traditioner, forskellig påklædning.",
+          "segment": "nyheder",
+          "start": 153.94
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Konsekvensen, hvis forslaget får opbakning, vil være at kvinder med tørklæde må tage det af eller finde et nyt job.",
+          "segment": "nyheder",
+          "start": 161.96
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og hvor mange det præcis drejer sig om, er der ikke tal på.",
+          "segment": "nyheder",
+          "start": 170.34
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi tager lige til Israel, hvor der kan være et regeringsskifte på vej.",
+          "segment": "nyheder",
+          "start": 174.64
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja. Den tidligere generalstabschef Gadi Eisenkot har efter otteogtyve dages forhandlinger meldt sig klar til at danne regering.",
+          "segment": "nyheder",
+          "start": 180.08
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Han er seksogtres og var chef for det israelske militær fra 2015 til 2019.",
+          "segment": "nyheder",
+          "start": 191.01
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og han sad i krigskabinettet efter angrebet den 7. oktober 2023, men trak sig igen i juni 2024.",
+          "segment": "nyheder",
+          "start": 197.39
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Siden har han kritiseret Netanyahu for at trække krigen i langdrag af politiske grunde.",
+          "segment": "nyheder",
+          "start": 205.57
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Eisenkot mistede selv sin yngste søn i Gaza i december 2023. Og to nevøer i samme krig.",
+          "segment": "nyheder",
+          "start": 213.06
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "En afstemning i de kommende dage afgør, om Netanyahu må forlade posten efter snart to årtier.",
+          "segment": "nyheder",
+          "start": 220.55
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Så, ja. Det kan blive stort.",
+          "segment": "nyheder",
+          "start": 228.56
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så er der uro på markederne. Nvidia faldt kraftigt i førhandelen.",
+          "segment": "nyheder",
+          "start": 230.97
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ifølge E24 og norske DN faldt aktien efter en høring med topchefen Jensen Huang.",
+          "segment": "nyheder",
+          "start": 236.82
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og det smittede af. Taiwan-børsen faldt kraftigt, og Wall Street gik ned.",
+          "segment": "nyheder",
+          "start": 243.71
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hold da op.",
+          "segment": "nyheder",
+          "start": 250.0
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Frederik, du sidder jo med AI i marketing til daglig. Det her er nok værd at skimme inden første møde.",
+          "segment": "nyheder",
+          "start": 250.94
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, for når Nvidia nyser, så får hele AI-branchen tørklæde på. Øh, halstørklæde altså.",
+          "segment": "nyheder",
+          "start": 259.73
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Flot redning.",
+          "segment": "nyheder",
+          "start": 267.13
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og mere tech: Tesla og SpaceX har stoppet forhandlingerne om en mulig fusion.",
+          "segment": "nyheder",
+          "start": 268.25
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "To udvalg har siddet med det siden oktober, skriver Politiken. Mandag stoppede det.",
+          "segment": "nyheder",
+          "start": 274.88
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Så Musks to selskaber bliver altså ikke lagt sammen alligevel.",
+          "segment": "nyheder",
+          "start": 282.03
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nej. Og hvorfor det stoppede, melder historien ikke noget om.",
+          "segment": "nyheder",
+          "start": 287.37
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Okay. Vi har brug for lidt lys i den her mørke mandag.",
+          "segment": "nyheder",
+          "start": 292.62
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så lad os få dansk højtryk. Her er Nik og Jay med \"Kommer igen\".",
+          "segment": "nyheder",
+          "start": 297.27
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:2sxqIvqefGLMcmldv2lFx9",
+      "name": "Kommer igen",
+      "artist": "Nik & Jay",
+      "album": "Kommer Igen",
+      "image": "https://i.scdn.co/image/ab67616d0000b27334f8bac9de96e87134a8b30a",
+      "duration_ms": 221000,
+      "url": "https://open.spotify.com/track/2sxqIvqefGLMcmldv2lFx9",
+      "kobling": "Solen står først op 08:36 og det støvregner — der skal dansk højtryk til at vække Aarhus i mørket."
+    },
+    {
+      "type": "clip",
+      "src": "clip_01.mp3",
+      "duration": 188.43,
+      "label": "Nyt fra Aarhus · Sporten",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Den sang holder altså stadig.",
+          "segment": "aarhus",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Den gør. Og så lidt fra Aarhus, hvor det, øh, primært handler om vejret i dag.",
+          "segment": "aarhus",
+          "start": 4.97
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Støvregn. Den der fine slags, der ikke ligner noget, men gennembløder dig alligevel.",
+          "segment": "aarhus",
+          "start": 11.26
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Præcis. Og med sol først klokken halv ni og mørkt igen før kvart i fire.",
+          "segment": "aarhus",
+          "start": 18.04
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Så har man under syv timers lys. Det er jo næsten ikke en arbejdsdag, det er en pause.",
+          "segment": "aarhus",
+          "start": 23.84
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ha! Prøv at sige det til chefen.",
+          "segment": "aarhus",
+          "start": 30.78
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Mit råd: tag frokostpausen udenfor. Også selvom det drypper.",
+          "segment": "aarhus",
+          "start": 33.36
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Enig. Og ellers er skolehistorien fra før jo også en aarhusdiskussion. Kortene ligger hos DR og Politiken.",
+          "segment": "aarhus",
+          "start": 38.2
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, så kan man selv kigge efter sin egen skole.",
+          "segment": "aarhus",
+          "start": 46.75
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så sporten. Frederik, den her har du nok allerede set.",
+          "segment": "sport",
+          "start": 53.27
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "EM-kvalifikationen er trukket. Danmark er i pulje med Schweiz, Skotland, Letland og Malta.",
+          "segment": "sport",
+          "start": 57.9
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og landstræner Brian Riemer frasiger sig favoritværdigheden. Han kalder det en dynamitgruppe.",
+          "segment": "sport",
+          "start": 65.22
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Han siger, at det bliver en vej, hvor vi skal spille op til vores bedste.",
+          "segment": "sport",
+          "start": 72.78
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og hvad skal der så til?",
+          "segment": "sport",
+          "start": 78.72
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Enten vinde gruppen. Eller slutte blandt de otte bedste toere på tværs af grupperne.",
+          "segment": "sport",
+          "start": 80.67
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så en andenplads er ikke nok i sig selv.",
+          "segment": "sport",
+          "start": 87.5
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nej. DR kalder det selv en bøvlet vej til EM. Schweiz og Skotland er ikke gratis point.",
+          "segment": "sport",
+          "start": 90.75
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og vi åbner ude mod Malta og slutter hjemme i Parken mod Schweiz.",
+          "segment": "sport",
+          "start": 97.83
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Som altid. Det hele afgøres i den sidste kamp. Det er dansk fodbold i en nøddeskal.",
+          "segment": "sport",
+          "start": 103.11
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ude i Premier League hentede Arsenal point mod Tottenham.",
+          "segment": "sport",
+          "start": 109.86
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, Gabriel scorede på dødbold. Det er fjerde uafgjorte i træk for Arsenal.",
+          "segment": "sport",
+          "start": 114.5
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Fjerde i træk? Av.",
+          "segment": "sport",
+          "start": 120.59
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og Tottenham scorede ifølge norske medier et decideret kunstmål. Så den var underholdende.",
+          "segment": "sport",
+          "start": 122.06
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Herhjemme sluttede FC Midtjylland efteråret af med sejr over Silkeborg.",
+          "segment": "sport",
+          "start": 129.38
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og de gik ubesejret gennem hele efterårssæsonen. Det er ret vildt.",
+          "segment": "sport",
+          "start": 135.15
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ingen nederlag overhovedet. Hvornår har vi sidst set det?",
+          "segment": "sport",
+          "start": 140.51
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ikke tit. Og så Formel 1, hvor sæsonen er slut i Abu Dhabi.",
+          "segment": "sport",
+          "start": 145.15
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Verstappen vandt. Foran Piastri og Antonelli.",
+          "segment": "sport",
+          "start": 149.95
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Han pressede sig forbi Piastri på næstsidste omgang. Helt klassisk Verstappen.",
+          "segment": "sport",
+          "start": 153.61
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og Norris blev fjerde og sikrede McLaren tredjepladsen hos konstruktørerne.",
+          "segment": "sport",
+          "start": 159.95
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Bag Mercedes og Ferrari. Men de ventede med at fejre, for Norris er under lup for en mulig overtrædelse.",
+          "segment": "sport",
+          "start": 166.05
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nå. Så den er ikke helt i hus endnu.",
+          "segment": "sport",
+          "start": 174.5
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nej. Og Kimi Antonelli er altså den nykårede verdensmester. Lige til notesblokken.",
+          "segment": "sport",
+          "start": 177.8
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi skifter gear. Her er SZA med \"Kill Bill\".",
+          "segment": "sport",
+          "start": 184.65
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:3OHfY25tqY28d16oZczHc8",
+      "name": "Kill Bill",
+      "artist": "SZA",
+      "album": "SOS",
+      "image": "https://i.scdn.co/image/ab67616d0000b273bc18bdade69ec5ef0bb25b17",
+      "duration_ms": 153946,
+      "url": "https://open.spotify.com/track/3OHfY25tqY28d16oZczHc8",
+      "kobling": "Internationalt R&B/pop-løft efter en nyhedsblok med tunge tech- og politiknyheder."
+    },
+    {
+      "type": "clip",
+      "src": "clip_02.mp3",
+      "duration": 119.98,
+      "label": "Musiknyt",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Altså, den sang er stadig uhyggeligt fængende i forhold til, hvad teksten handler om.",
+          "segment": "musik",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja, man nynner med på noget ret voldsomt.",
+          "segment": "musik",
+          "start": 9.42
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så musiknyt: Ukendt Kunstner har annonceret et stort show i København.",
+          "segment": "musik",
+          "start": 12.69
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Refshaleøen, lørdag den 21. august 2027. Det skriver Soundvenue.",
+          "segment": "musik",
+          "start": 18.52
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er altså halvandet år ude i fremtiden. Men billetterne kommer i salg allerede onsdag klokken ti.",
+          "segment": "musik",
+          "start": 23.64
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Onsdag den niende. Og prisen er 595 kroner.",
+          "segment": "musik",
+          "start": 31.62
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det kommer i kølvandet på deres biograffilm \"Sort\", som har solgt over 50.000 billetter.",
+          "segment": "musik",
+          "start": 35.06
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og over 43.000 af dem i åbningsweekenden. Årets næststørste for en dansk film.",
+          "segment": "musik",
+          "start": 42.09
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Kun slået af \"Klassefesten 4\". Selvfølgelig.",
+          "segment": "musik",
+          "start": 48.32
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og det sjove er jo, at musikken fra filmen ikke er på streaming.",
+          "segment": "musik",
+          "start": 51.83
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nej, en kilde tæt på duoen siger, der ikke er konkrete planer om at udgive den. I hvert fald ikke i 2026.",
+          "segment": "musik",
+          "start": 56.94
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så man skal faktisk møde op for at høre det. Det er næsten befriende.",
+          "segment": "musik",
+          "start": 65.33
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Eller ret frustrerende, alt efter temperament.",
+          "segment": "musik",
+          "start": 70.84
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så er der rekord til Drake. Han spillede koncert inde i Fortnite.",
+          "segment": "musik",
+          "start": 74.51
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Over nitten millioner spillere loggede på. Til tyve minutters virtuelt show.",
+          "segment": "musik",
+          "start": 79.94
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nitten millioner? Det er den største live-begivenhed i spillets historie, ifølge NME.",
+          "segment": "musik",
+          "start": 86.01
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Der er altså et paid social-budget, der græder lidt i et hjørne lige nu.",
+          "segment": "musik",
+          "start": 92.8
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ha, ja. Og i England er kampen om julehittet i gang.",
+          "segment": "musik",
+          "start": 98.55
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nye julesange fra Sam Fender, Lana Del Rey, CMAT og Elton John. Om nogen af dem rammer toppen, ved vi ikke endnu.",
+          "segment": "musik",
+          "start": 102.71
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Elton John i julekampen er jo nærmest en tradition.",
+          "segment": "musik",
+          "start": 111.73
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og apropos Drake. Her er \"Started From the Bottom\".",
+          "segment": "musik",
+          "start": 115.81
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:3dgQqOiQ9fCKVhNOedd2lf",
+      "name": "Started From the Bottom",
+      "artist": "Drake",
+      "album": "Nothing Was The Same (Deluxe)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273adfb5909ec66db5fbb4d06c8",
+      "duration_ms": 174120,
+      "url": "https://open.spotify.com/track/3dgQqOiQ9fCKVhNOedd2lf",
+      "kobling": "Ukendt Kunstner annoncerer stort show i København i musiknyt — og Drake satte Fortnite-rekord, mens Sam Fender er med i kampen om det britiske julehit."
+    },
+    {
+      "type": "clip",
+      "src": "clip_03.mp3",
+      "duration": 97.23,
+      "label": "Dagens lette historie · Tak for i dag",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så dagens lette historie. Du kan nu blive gift ved Stonehenge.",
+          "segment": "let",
+          "start": 2.63
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ved stenene? Altså inde i selve cirklen?",
+          "segment": "let",
+          "start": 8.05
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Inde i cirklen, ja. Op til tredive gæster, og det foregår efter lukketid.",
+          "segment": "let",
+          "start": 11.39
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Okay, det er faktisk ret flot. Hvad koster sådan en fornøjelse?",
+          "segment": "let",
+          "start": 17.48
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Knap 12.500 britiske pund. Altså godt 110.000 kroner.",
+          "segment": "let",
+          "start": 22.74
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "For stenene. Uden mad.",
+          "segment": "let",
+          "start": 27.16
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Uden mad, ja. English Heritage, der passer på stedet, åbner for fire datoer i 2027.",
+          "segment": "let",
+          "start": 28.99
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og pengene går til vedligeholdelse, forstår jeg.",
+          "segment": "let",
+          "start": 35.92
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Præcis. De passer over 400 bygninger og monumenter, så bryllupper er en vigtig indtægt.",
+          "segment": "let",
+          "start": 39.92
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og stenene er jo omkring fem tusind år gamle. Rejst tre tusind år før vores tidsregning.",
+          "segment": "let",
+          "start": 47.18
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og man ved stadig ikke, hvordan de flyttede sten på op til halvtreds ton.",
+          "segment": "let",
+          "start": 54.53
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Eller hvorfor. Så det er verdens dyreste bryllupslokale med ukendt formål.",
+          "segment": "let",
+          "start": 60.62
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og det var Morgenradio for i dag. Tak fordi du lyttede med, Frederik.",
+          "segment": "outro",
+          "start": 69.51
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Husk regnjakken. Og lyset på cyklen. Det er mørkt til halv ni.",
+          "segment": "outro",
+          "start": 74.79
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ha, ja. Og hold øje med Nvidia hen over dagen.",
+          "segment": "outro",
+          "start": 79.52
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "God mandag derude. Vi slutter med fart på.",
+          "segment": "outro",
+          "start": 83.04
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Her er Lukas Graham med \"Lie\". Vi ses i morgen.",
+          "segment": "outro",
+          "start": 86.24
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:0WS38WPeIvOy2IDhMLdWY1",
+      "name": "Lie",
+      "artist": "Lukas Graham",
+      "album": "4 (The Pink Album)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739686920a6a51c20807a62ec0",
+      "duration_ms": 179841,
+      "url": "https://open.spotify.com/track/0WS38WPeIvOy2IDhMLdWY1",
+      "kobling": "Energisk dansk afslutning, der sender Frederik ud i støvregnen med fart på."
+    }
+  ],
+  "podcast": "podcast.mp3",
+  "podcast_duration": 720.9,
+  "sources": [
+    {
+      "segment": "nyheder",
+      "titel": "Se kortet: Her ligger de 100 skoler, som regeringen giver ekstra hjælp",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/politik/live-seneste-nyt-fra-dansk-politik-2?focusId=12995469#liveblog-embed"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Messerschmidt sendte presbold til Mette Frederiksen – nu advarer fem store fagforbund",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/messerschmidt-sendte-presbold-til-mette-frederiksen-nu-advarer-fem-store-fagforbund"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Hvem er Israels (måske) kommende premierminister?",
+      "kilde": "DR Udland",
+      "link": "https://www.dr.dk/nyheder/udland/hvem-er-israels-maaske-kommende-premierminister"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Kraftig Nvidia-fall i førhandelen",
+      "kilde": "E24",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjc3JRbVFscERENUs4SEdVU1VsWm9CVnZXb1JKRXJVRTNaNjdMNWVWNjRZS0JrWHVkdDFaSUtHRGwxY201MzI5Q3lfajhMN2wtaVRlLURCbnFQd3AyNG1NMXVVdmJ5ektFaGUxWkxnVkZCdW1OUVRQYzhMNGtLQmM?oc=5"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Tesla og SpaceX stopper forhandlinger om mulig fusion",
+      "kilde": "Politiken",
+      "link": "https://politiken.dk/internationalt/art11088778/Tesla-og-SpaceX-stopper-forhandlinger-om-mulig-fusion"
+    },
+    {
+      "segment": "sport",
+      "titel": "Brian Riemer frasiger sig favoritværdighed i 'dynamitgruppe'",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/fodbold/landsholdet/hvordan-bliver-danmarks-vej-til-em"
+    },
+    {
+      "segment": "sport",
+      "titel": "Dødball reddet Arsenal mot rivalen",
+      "kilde": "Nettavisen",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMm9tdlIwaWhSWnpLNk9YMHNlVjdpZWM5dWp5QlByZWZybnluQ2I4ZDVQUG5fXzc0UnBNTXd0UWwwcWNoRWFOdFVhb0dzeTRzU2NZRjRKVEZhR2U5VTB0UEhSVkJUQWdHdWtOTEQwd19VRWJRMjJoTGNjVGdTeXI0ak9DTHNuSms0ODM5c215MHpGaXUtLTRpak8tS1I0MFNGbzFKVXhwbEE?oc=5"
+    },
+    {
+      "segment": "sport",
+      "titel": "FCM slår Silkeborg og går ubesejret gennem efterårssæsonen",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12990309#liveblog-embed"
+    },
+    {
+      "segment": "sport",
+      "titel": "Verstappen triumferer i årets sidste Formel 1-grandprix",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/seneste-sport/verstappen-triumferer-i-aarets-sidste-formel-1-grandprix"
+    },
+    {
+      "segment": "musik",
+      "titel": "Ukendt Kunstner annoncerer stort show i København",
+      "kilde": "Soundvenue",
+      "link": "https://soundvenue.com/musik/2026/12/ukendt-kunstner-annoncerer-stort-show-i-koebenhavn-708225"
+    },
+    {
+      "segment": "musik",
+      "titel": "Drake’s ‘Fortnite’ gig breaks record for biggest live event in game’s history",
+      "kilde": "NME",
+      "link": "https://www.nme.com/news/gaming-news/drake-fortnite-gig-out-time-record-breaking-infinite-rewatch-3977993"
+    },
+    {
+      "segment": "musik",
+      "titel": "These are the contenders for this year’s UK Christmas Number One",
+      "kilde": "NME",
+      "link": "https://www.nme.com/news/music/christmas-number-one-single-2026-list-3977985"
+    },
+    {
+      "segment": "let",
+      "titel": "Nu kan der holdes vielser ved Stonehenge",
+      "kilde": "DR Udland",
+      "link": "https://www.dr.dk/nyheder/udland/nu-kan-der-holdes-vielser-ved-stonehenge"
+    }
+  ],
+  "kildestatus": {
+    "nyheder/DR Nyheder": "ok (20)",
+    "nyheder/DR Indland": "ok (20)",
+    "nyheder/DR Udland": "ok (20)",
+    "nyheder/TV 2 Nyheder": "ok (0)",
+    "nyheder/Politiken": "ok (20)",
+    "nyheder/Google News DK": "ok (30)",
+    "nyheder/Google News Tech": "ok (40)",
+    "nyheder/Google News Økonomi": "ok (40)",
+    "nyheder/Google News AI & marketing": "ok (40)",
+    "lokalt/TV 2 Østjylland": "ok (0)",
+    "lokalt/Google News Aarhus": "ok (4)",
+    "lokalt/Århus Stiftstidende": "ok (0)",
+    "sport/DR Sporten": "ok (20)",
+    "sport/TV 2 Sport": "ok (0)",
+    "sport/Bold.dk": "ok (0)",
+    "sport/Google News Fodbold": "ok (3)",
+    "sport/Google News Sport": "ok (40)",
+    "musik/GAFFA": "ok (0)",
+    "musik/Soundvenue": "ok (10)",
+    "musik/Pitchfork News": "ok (29)",
+    "musik/NME": "ok (10)",
+    "musik/Google News Musik": "ok (10)"
+  },
+  "test": false
+}

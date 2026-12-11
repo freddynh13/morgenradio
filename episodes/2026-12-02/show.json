@@ -1,0 +1,819 @@
+{
+  "date": "2026-12-02",
+  "dato_tekst": "onsdag den 2. december 2026",
+  "title": "Buffett er død, Magasin-læk og grå Aarhus-onsdag",
+  "station": "Morgenradio",
+  "slogan": "Frederiks personlige morgen",
+  "generated_at": "2026-12-02T00:27:47+01:00",
+  "tema": "Warren Buffett og Michael Caine er døde, mens dansk hverdag fylder med datalæk, togkaos og en gråvejrsdag i Aarhus.",
+  "items": [
+    {
+      "type": "clip",
+      "src": "clip_00.mp3",
+      "duration": 287.68,
+      "label": "God morgen + vejret · Nyhederne",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "Godmorgen, Frederik. Det er onsdag den anden december, og du har fundet Morgenradio.",
+          "segment": "intro",
+          "start": 8.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Godmorgen. December. Allerede.",
+          "segment": "intro",
+          "start": 15.26
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi har en tung en i dag. Warren Buffett er død, seksoghalvfems år gammel.",
+          "segment": "intro",
+          "start": 17.81
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så et datalæk hos Magasin, der er større end først meldt ud.",
+          "segment": "intro",
+          "start": 24.0
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Plus sport, musik og en lille historie om unge, der strikker på barer.",
+          "segment": "intro",
+          "start": 29.34
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Den sidste glæder jeg mig til.",
+          "segment": "intro",
+          "start": 35.28
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vejret i Aarhus: seks grader og overskyet lige nu. I løbet af dagen støvregn.",
+          "segment": "intro",
+          "start": 37.83
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Otteoghalvfems procent risiko for nedbør. Det er jo bare regn med en høflig formulering.",
+          "segment": "intro",
+          "start": 44.36
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Mellem seks og ni grader, vind op til syv meter i sekundet.",
+          "segment": "intro",
+          "start": 51.82
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og solen står op otteogtyve minutter over otte. Går ned igen 15.48.",
+          "segment": "intro",
+          "start": 56.83
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så cykelturen ind til bureauet bliver i mørke og fugt. Tag regnjakken på.",
+          "segment": "intro",
+          "start": 62.51
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Warren Buffett er død. Han blev seksoghalvfems år. Det skriver nyhedsbureauet AP.",
+          "segment": "nyheder",
+          "start": 71.43
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Manden de kaldte Oraklet fra Omaha.",
+          "segment": "nyheder",
+          "start": 77.51
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja. Han overtog et mindre, lokalt tekstilfirma og gjorde det til Berkshire Hathaway.",
+          "segment": "nyheder",
+          "start": 80.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Med ejerandele i nogle af verdens største børsnoterede selskaber. Det gjorde ham til en af de allerrigeste.",
+          "segment": "nyheder",
+          "start": 86.46
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så sent som i september trådte han tilbage som bestyrelsesformand og overlod posten til sin søn Howard.",
+          "segment": "nyheder",
+          "start": 94.5
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Han var også kendt for et meget omfattende velgørende arbejde.",
+          "segment": "nyheder",
+          "start": 102.46
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Historien opdateres i løbet af morgenen.",
+          "segment": "nyheder",
+          "start": 107.12
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og i amerikansk politik beholder Chuck Schumer grebet om Demokraterne.",
+          "segment": "nyheder",
+          "start": 110.12
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Han blev udfordret indefra, ikke?",
+          "segment": "nyheder",
+          "start": 115.38
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Jo, af Chris Van Hollen fra Maryland. Han mente, det var tid til et generationsskifte.",
+          "segment": "nyheder",
+          "start": 117.86
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Men det blev otteogtredive mod tolv til Schumer, ifølge flere amerikanske medier.",
+          "segment": "nyheder",
+          "start": 124.33
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Han er seksoghalvfjerds og har haft posten siden 2017. Fra januar er han flertalsleder.",
+          "segment": "nyheder",
+          "start": 130.41
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Demokraterne har seksoghalvtreds mod fireogfyrre efter midtvejsvalget i november.",
+          "segment": "nyheder",
+          "start": 136.95
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og Trump er blevet spurgt. Han siger, Schumer har gjort et godt stykke arbejde og fortjener det.",
+          "segment": "nyheder",
+          "start": 143.04
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hm. Den var jeg ikke klar over.",
+          "segment": "nyheder",
+          "start": 150.25
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Herhjemme: den danske læge Poul Thorsen er idømt syvogtyve måneders fængsel i USA.",
+          "segment": "nyheder",
+          "start": 152.58
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "For misbrug af forskningsmidler. Penge fra det amerikanske center for sygdomskontrol.",
+          "segment": "nyheder",
+          "start": 158.74
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Anklagemyndigheden i Georgia mener, han tilegnede sig mere end en million dollar.",
+          "segment": "nyheder",
+          "start": 165.13
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Som blandt andet gik til et hus og en Harley Davidson.",
+          "segment": "nyheder",
+          "start": 171.21
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Han skal også betale knap en million dollar tilbage til den amerikanske sundhedsmyndighed.",
+          "segment": "nyheder",
+          "start": 175.27
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Han erklærede sig skyldig i september. Sagen har kørt i mere end femten år.",
+          "segment": "nyheder",
+          "start": 182.03
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Han blev anholdt i Tyskland sidste år og udleveret til USA i maj.",
+          "segment": "nyheder",
+          "start": 188.0
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så datalækket hos Magasin. Det rammer flere, end man hidtil troede.",
+          "segment": "nyheder",
+          "start": 193.07
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er tidligere medarbejdere, det går ud over. Hvor slemt er det?",
+          "segment": "nyheder",
+          "start": 198.54
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er voldsomt. Ifølge DR kan der være lækket CPR-numre, oplysninger fra personalesager, løn, skat og bankforhold.",
+          "segment": "nyheder",
+          "start": 203.7
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Også sygdom og fagforeningsforhold?",
+          "segment": "nyheder",
+          "start": 212.68
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja. Og kopier af identitetsdokumenter og billeder kan være omfattet.",
+          "segment": "nyheder",
+          "start": 215.41
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Magasin opdagede uautoriseret aktivitet i it-systemerne den attende oktober.",
+          "segment": "nyheder",
+          "start": 220.72
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og først nu har gennemgangen af materialet gjort det muligt at finde flere berørte.",
+          "segment": "nyheder",
+          "start": 226.66
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "De advarer selv om risiko for identitetstyveri og phishing.",
+          "segment": "nyheder",
+          "start": 233.14
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så har du arbejdet der engang, Frederik, så vær ekstra skeptisk over for mails lige nu.",
+          "segment": "nyheder",
+          "start": 237.75
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og til sidst: den danske forsvarsattaché i Moskva er udvist. Han har syv dage til at forlade Rusland.",
+          "segment": "nyheder",
+          "start": 244.54
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er et modsvar. Danmark udviste Ruslands forsvarsattaché den tyvende november.",
+          "segment": "nyheder",
+          "start": 252.43
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Efter at PET mener, russiske efterretningstjenester hyrede to danske mænd til at dræbe en ukrainsk-amerikansk rapper.",
+          "segment": "nyheder",
+          "start": 258.76
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Tidligere ambassadør i Moskva Carsten Søndergaard kalder det forventeligt. Øje for øje, siger han til DR.",
+          "segment": "nyheder",
+          "start": 267.9
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Han siger det meget tørt: du får en liste, og så ryger de hjem. I princippet for resten af livet.",
+          "segment": "nyheder",
+          "start": 276.1
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi skifter gear. Her er Lukas Graham og \"7 Years\".",
+          "segment": "nyheder",
+          "start": 283.67
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:7129iqBafaphfc3WPCGC0L",
+      "name": "7 Years",
+      "artist": "Lukas Graham",
+      "album": "Lukas Graham (Blue Album)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739c2ba50154a64c3c898ec7e2",
+      "duration_ms": 237300,
+      "url": "https://open.spotify.com/track/7129iqBafaphfc3WPCGC0L",
+      "kobling": "Energisk dansk opvågner til en mørk morgen, hvor solen først står op 08:28."
+    },
+    {
+      "type": "clip",
+      "src": "clip_01.mp3",
+      "duration": 145.27,
+      "label": "Nyt fra Aarhus · Sporten",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Den sang kan stadig få en bus fuld af voksne mennesker til at synge med.",
+          "segment": "aarhus",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så lidt Aarhus. Altså, der er ikke meget at pynte på i dag.",
+          "segment": "aarhus",
+          "start": 9.89
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nej. Støvregn, seks til ni grader, og mørkt til næsten halv ni.",
+          "segment": "aarhus",
+          "start": 16.14
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vind op til syv meter i sekundet. Det er den slags, der finder vej ind under kraven.",
+          "segment": "aarhus",
+          "start": 22.5
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Min anbefaling: lys på cyklen og lidt ekstra tid.",
+          "segment": "aarhus",
+          "start": 30.97
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og solen går ned 15.48. Så hvis du vil se dagslys, Frederik, så tag frokosten udenfor.",
+          "segment": "aarhus",
+          "start": 35.91
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "I støvregn.",
+          "segment": "aarhus",
+          "start": 44.59
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja, okay. Så tag en kop kaffe ved vinduet i stedet.",
+          "segment": "aarhus",
+          "start": 45.7
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Der er uro i Manchester United igen. Klubbens fodbolddirektør stopper.",
+          "segment": "sport",
+          "start": 53.57
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvad er begrundelsen?",
+          "segment": "sport",
+          "start": 60.13
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "At man erkender, at resultaterne har været skuffende. Det skriver blandt andet Bergens Tidende.",
+          "segment": "sport",
+          "start": 62.1
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er en pæn måde at sige det på.",
+          "segment": "sport",
+          "start": 71.01
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og det bliver ikke pænere. United skal møde Newcastle, og de kæmper mod nedrykning.",
+          "segment": "sport",
+          "start": 74.2
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Manchester United. Mod nedrykning.",
+          "segment": "sport",
+          "start": 81.98
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er der, vi er. Og i toppen møder serielederen Arsenal et Brentford i storform.",
+          "segment": "sport",
+          "start": 85.17
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Den kan blive drilsk for Arsenal.",
+          "segment": "sport",
+          "start": 92.85
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja. Og Liverpool møder nedrykningstruede Sunderland, hvor Isak er med.",
+          "segment": "sport",
+          "start": 95.95
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Herhjemme har Brøndby været i pokalturneringen.",
+          "segment": "sport",
+          "start": 102.51
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og der var ingen nåde. Seks-et over Nykøbing FC i kvartfinalen.",
+          "segment": "sport",
+          "start": 106.92
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hold da op.",
+          "segment": "sport",
+          "start": 112.82
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Patrick Mortensen kom også på måltavlen, skriver DR Sporten.",
+          "segment": "sport",
+          "start": 113.85
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så er der det der med et nyt nationalstadion.",
+          "segment": "sport",
+          "start": 119.48
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, regeringen åbner for et nyt nationalstadion i hovedstadsområdet.",
+          "segment": "sport",
+          "start": 123.98
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvad siger jyden i dig?",
+          "segment": "sport",
+          "start": 130.36
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Jyden i mig siger, at der også spilles fodbold vest for Valby Bakke.",
+          "segment": "sport",
+          "start": 132.51
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Noteret. Vi holder tempoet. Her er The Weeknd og \"Blinding Lights\".",
+          "segment": "sport",
+          "start": 138.89
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:0VjIjW4GlUZAMYd2vXMi3b",
+      "name": "Blinding Lights",
+      "artist": "The Weeknd",
+      "album": "After Hours",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738863bc11d2aa12b54f5aeb36",
+      "duration_ms": 200040,
+      "url": "https://open.spotify.com/track/0VjIjW4GlUZAMYd2vXMi3b",
+      "kobling": "Internationalt hit med drive, der holder tempoet oppe efter nyhederne."
+    },
+    {
+      "type": "clip",
+      "src": "clip_02.mp3",
+      "duration": 92.81,
+      "label": "Musiknyt",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "Den sang nægter at blive gammel.",
+          "segment": "musik",
+          "start": 2.63
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nej. Og apropos ting, der flytter sig: et spilsoundtrack ligger nummer et i USA.",
+          "segment": "musik",
+          "start": 5.07
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Er det Grand Theft Auto?",
+          "segment": "musik",
+          "start": 11.18
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja. \"Grand Theft Auto 6: The Album\" er det første spilsoundtrack nogensinde på toppen af Billboard. Det skriver NME.",
+          "segment": "musik",
+          "start": 13.01
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er vildt. Hvem er på?",
+          "segment": "musik",
+          "start": 21.87
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Dua Lipa, Lana Del Rey, Justice og Travis Scott. Med originalmusik.",
+          "segment": "musik",
+          "start": 23.78
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Altså, det siger jo noget om, hvor et spil placerer sig kulturelt nu.",
+          "segment": "musik",
+          "start": 28.89
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og hvor man rammer et publikum. Der er nok en læring til en marketingafdeling.",
+          "segment": "musik",
+          "start": 34.16
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Tinderbox har også meldt nye navne ud. Tretten i alt.",
+          "segment": "musik",
+          "start": 40.11
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Gilli er blandt dem. Han er aktuel med familiealbummet \"Verden er din\".",
+          "segment": "musik",
+          "start": 44.16
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og Lamin, Sivas og Pil, der åbnede Orange Scene i år.",
+          "segment": "musik",
+          "start": 49.58
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Fra udlandet kommer Becky G og Alison Moyet fra firsernes Yazoo.",
+          "segment": "musik",
+          "start": 53.62
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er i Tusindårsskoven i Odense, fireogtyvende til seksogtyvende juni.",
+          "segment": "musik",
+          "start": 58.51
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så Jada. Hun tager på danmarksturné for første gang i seks år.",
+          "segment": "musik",
+          "start": 64.01
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Efter fire års pause, hvor hun er blevet mor til to.",
+          "segment": "musik",
+          "start": 68.97
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Elleve koncerter i november næste år. To af dem i DR Koncerthuset.",
+          "segment": "musik",
+          "start": 72.94
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hun siger selv, hun bare vil udgive musik, udgive musik og udgive musik.",
+          "segment": "musik",
+          "start": 77.98
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Billetsalget starter på fredag klokken ti.",
+          "segment": "musik",
+          "start": 83.47
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og siden vi talte om det der album: her er Lana Del Rey, \"Young And Beautiful\".",
+          "segment": "musik",
+          "start": 86.68
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:2nMeu6UenVvwUktBCpLMK9",
+      "name": "Young And Beautiful",
+      "artist": "Lana Del Rey",
+      "album": "Young And Beautiful",
+      "image": "https://i.scdn.co/image/ab67616d0000b273d7fb3e4c63020039d1cff6b2",
+      "duration_ms": 236053,
+      "url": "https://open.spotify.com/track/2nMeu6UenVvwUktBCpLMK9",
+      "kobling": "Lana Del Rey og Justice er begge på 'GTA VI: The Album', der netop er det første spilsoundtrack nogensinde på toppen af Billboard 200 - og Jada er aktuel med sin første danmarksturné i seks år."
+    },
+    {
+      "type": "clip",
+      "src": "clip_03.mp3",
+      "duration": 61.76,
+      "label": "Dagens lette historie · Tak for i dag",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Og så den lette. Sofie, hvad laver unge mennesker på barer i København?",
+          "segment": "let",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "De strikker. Og hækler. Ifølge Politiken.",
+          "segment": "let",
+          "start": 8.41
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ha!",
+          "segment": "let",
+          "start": 11.75
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Jo, det var engang noget med mormor og Familie Journalen. Nu er det rykket ind på byens smarte barer.",
+          "segment": "let",
+          "start": 11.99
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og der er kø?",
+          "segment": "let",
+          "start": 20.21
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja. En af arrangørerne siger, hun faktisk havde undervurderet behovet.",
+          "segment": "let",
+          "start": 21.27
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Altså, jeg forstår det godt. Noget analogt. Ingen skærm.",
+          "segment": "let",
+          "start": 26.97
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Præcis. Man laver noget med hænderne og snakker med nogen.",
+          "segment": "let",
+          "start": 31.53
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Jeg giver det et halvt år, før der er en i Aarhus.",
+          "segment": "let",
+          "start": 36.25
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Der er sikkert allerede tre.",
+          "segment": "let",
+          "start": 40.32
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og det var Morgenradio for i dag, Frederik. Tak fordi du lyttede med.",
+          "segment": "outro",
+          "start": 45.32
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Husk regnjakken. Og lyset på cyklen.",
+          "segment": "outro",
+          "start": 49.91
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ha en rigtig god onsdag derude.",
+          "segment": "outro",
+          "start": 52.3
+        }
+      ]
+    }
+  ],
+  "podcast": "podcast.mp3",
+  "podcast_duration": 599.89,
+  "sources": [
+    {
+      "segment": "nyheder",
+      "titel": "Den amerikanske milliardær Warren Buffett er død",
+      "kilde": "DR Udland",
+      "link": "https://www.dr.dk/nyheder/udland/den-amerikanske-milliardaer-warren-buffett-er-doed"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Schumer slår udfordrer og forbliver Demokraternes senatsleder",
+      "kilde": "DR Udland",
+      "link": "https://www.dr.dk/nyheder/udland/schumer-slaar-udfordrer-og-forbliver-demokraternes-senatsleder"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Dansk læge idømmes fængsel for snyd med forskningsmidler i USA",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/dansk-laege-idoemmes-faengsel-snyd-med-forskningsmidler-i-usa"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Datalæk hos Magasin rammer flere end hidtil kendt",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/datalaek-hos-magasin-rammer-flere-end-hidtil-kendt"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Tidligere ambassadør om udvisning: Du får en liste, og så ryger de hjem",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/tidligere-ambassadoer-om-udvisning-du-faar-en-liste-og-saa-ryger-de-hjem"
+    },
+    {
+      "segment": "sport",
+      "titel": "Manchester Uniteds fotballdirektør er ferdig i klubben: – Innser at resultatene har vært skuffende",
+      "kilde": "Bergens Tidende",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTUxWN09welJBanNKLWt3b3hXdTFYTDBXc2pzZ1FEajV2SWV2NHpCNGhneEZiMmZKTjlPaVFQNEpLVlZtaHo0aVZkMXlJcy0xakZmRS1leWpzbUdJZGttaEZ3OHQzOUNKamlYU0xhNkpBdWI2OEdONTF1VGxCTUJMZ2VnY3hrcVVUZHhUcTY4a3paRzJEb0NwUjVvTVVDZmJKTGww?oc=5"
+    },
+    {
+      "segment": "sport",
+      "titel": "Brentford – Arsenal på TV: Serielederen møter et Brentford i storform",
+      "kilde": "TVkampen.com",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9YWVhsbE9MeEdyUy1WQWMwTW9KVXlxTEVxb3NMOXV5RlRGV3Z5Sm1VTFRVN0VRdzdxVHRaTFQ2eFZXOC1BWm9STWtsYU05TDJNZnFsSk1tYTJiekFFOTI1VlU2UmZGSFdVQzFiUWlxTGhzZms0dnVkZTNR?oc=5"
+    },
+    {
+      "segment": "sport",
+      "titel": "Brøndby knuser Nykøbing i pokalkvartfinale",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold"
+    },
+    {
+      "segment": "sport",
+      "titel": "Regeringen åbner for nyt nationalstadion i hovedstadsområdet",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12955407#liveblog-embed"
+    },
+    {
+      "segment": "musik",
+      "titel": "‘Grand Theft Auto 6: The Album’ is first video game soundtrack to top US Billboard chart",
+      "kilde": "NME",
+      "link": "https://www.nme.com/news/gaming-news/grand-theft-auto-6-the-album-record-break-top-us-billboard-chart-3977394"
+    },
+    {
+      "segment": "musik",
+      "titel": "Store danske stjerner til Tinderbox – 13 nye navne i alt",
+      "kilde": "Soundvenue",
+      "link": "https://soundvenue.com/musik/2026/12/store-danske-stjerner-til-tinderbox-13-nye-navne-i-alt-707203"
+    },
+    {
+      "segment": "musik",
+      "titel": "Jada annoncerer første danmarksturné i seks år",
+      "kilde": "Soundvenue",
+      "link": "https://soundvenue.com/musik/2026/12/jada-annoncerer-foerste-danmarksturne-i-seks-aar-707352"
+    },
+    {
+      "segment": "let",
+      "titel": "Unge står i kø til populær beskæftigelse: »Jeg tror faktisk, at jeg havde undervurderet behovet«",
+      "kilde": "Politiken",
+      "link": "https://politiken.dk/ibyen/art11070822/Unge-st%C3%A5r-i-k%C3%B8-til-popul%C3%A6r-besk%C3%A6ftigelse-%C2%BBJeg-tror-faktisk-at-jeg-havde-undervurderet-behovet%C2%AB"
+    }
+  ],
+  "kildestatus": {
+    "nyheder/DR Nyheder": "ok (20)",
+    "nyheder/DR Indland": "ok (20)",
+    "nyheder/DR Udland": "ok (20)",
+    "nyheder/TV 2 Nyheder": "ok (0)",
+    "nyheder/Politiken": "ok (20)",
+    "nyheder/Google News DK": "ok (30)",
+    "nyheder/Google News Tech": "ok (40)",
+    "nyheder/Google News Økonomi": "ok (40)",
+    "nyheder/Google News AI & marketing": "ok (40)",
+    "lokalt/TV 2 Østjylland": "ok (0)",
+    "lokalt/Google News Aarhus": "ok (2)",
+    "lokalt/Århus Stiftstidende": "ok (0)",
+    "sport/DR Sporten": "ok (20)",
+    "sport/TV 2 Sport": "ok (0)",
+    "sport/Bold.dk": "ok (0)",
+    "sport/Google News Fodbold": "ok (3)",
+    "sport/Google News Sport": "ok (40)",
+    "musik/GAFFA": "ok (0)",
+    "musik/Soundvenue": "ok (10)",
+    "musik/Pitchfork News": "ok (29)",
+    "musik/NME": "ok (10)",
+    "musik/Google News Musik": "ok (12)"
+  },
+  "test": false
+}

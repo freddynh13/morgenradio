@@ -1,0 +1,818 @@
+{
+  "date": "2026-12-12",
+  "dato_tekst": "lørdag den 12. december 2026",
+  "title": "VM-gruppe med England, dansk Europa-aften og milliardregning på krigsskibe",
+  "station": "Morgenradio",
+  "slogan": "Frederiks personlige morgen",
+  "generated_at": "2026-12-12T00:25:06+01:00",
+  "tema": "Dansk europæisk fodboldfest og VM-lodtrækningen fylder, mens Rigshospitalets sæddonor-fejl og milliardregningen på nye krigsskibe tynger nyhedsbilledet.",
+  "items": [
+    {
+      "type": "clip",
+      "src": "clip_00.mp3",
+      "duration": 276.6,
+      "label": "God morgen + vejret · Nyhederne",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "God morgen, Frederik! Du lytter til Morgenradio, og det er lørdag den 12. december 2026.",
+          "segment": "intro",
+          "start": 8.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og det er sådan en morgen, hvor mørket stadig har fat.",
+          "segment": "intro",
+          "start": 16.23
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi har en alvorlig sag fra Rigshospitalet om fejl i registrering af sæddonorer.",
+          "segment": "intro",
+          "start": 19.66
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og en ekstraregning på tyve milliarder kroner til nye krigsskibe.",
+          "segment": "intro",
+          "start": 26.05
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Men også fodbold. Fire danske hold i Europa og en VM-lodtrækning, der har det med at sætte pulsen op.",
+          "segment": "intro",
+          "start": 31.04
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "England. Jeg siger ikke mere lige nu.",
+          "segment": "intro",
+          "start": 38.99
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nå, vejret i Aarhus. Lige nu nul grader og overskyet, og sådan bliver det stort set hele dagen.",
+          "segment": "intro",
+          "start": 41.78
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Mellem minus to og to grader, næsten vindstille, og kun tyve procent risiko for nedbør.",
+          "segment": "intro",
+          "start": 50.25
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Solen står op 08:42 og er nede igen 15:43. Så det er en kort en i dag.",
+          "segment": "intro",
+          "start": 56.86
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Cyklen kan sagtens bruges, Frederik. Bare tag vanter på.",
+          "segment": "intro",
+          "start": 64.51
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi starter med en sag, der ramte sent i går aftes. Rigshospitalets fertilitetsklinik.",
+          "segment": "nyheder",
+          "start": 71.35
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja. Styrelsen for Patientsikkerhed har orienteret sundhedsminister Ida Auken om en fejl i registreringen af donoroplysninger.",
+          "segment": "nyheder",
+          "start": 78.04
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det betyder, at kvinder, der var i fertilitetsbehandling før 2017, kan være registreret med en forkert sæddonor.",
+          "segment": "nyheder",
+          "start": 86.56
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og årsagen er teknisk. Hospitalet flyttede data fra én database til en anden i marts 2017.",
+          "segment": "nyheder",
+          "start": 95.1
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvad er konsekvensen helt konkret?",
+          "segment": "nyheder",
+          "start": 103.11
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "At nogle familier måske ikke har fået besked, hvis deres donor senere er blevet blokeret.",
+          "segment": "nyheder",
+          "start": 106.14
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og en blokering betyder ikke, at donor eller børnene har en arvelig sygdom. Men at der er risiko for det.",
+          "segment": "nyheder",
+          "start": 111.7
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hospitalet opdagede fejlen i september. Indtil videre har man været i kontakt med tyve familier.",
+          "segment": "nyheder",
+          "start": 120.06
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "De berørte bliver kontaktet via e-Boks, og både forældre og børn får tilbudt samtale på klinikken.",
+          "segment": "nyheder",
+          "start": 125.76
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Rigshospitalet beklager dybt, og ministeren siger, hun ser på sagen med stor alvor. Det er DR og Politiken, der skriver det.",
+          "segment": "nyheder",
+          "start": 132.37
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så er der forsvaret. Fem nye arktiske krigsskibe bliver mere end dobbelt så dyre.",
+          "segment": "nyheder",
+          "start": 140.75
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Prisen lød oprindeligt på omkring femten milliarder kroner. Nu er tallet seksogtredive.",
+          "segment": "nyheder",
+          "start": 146.83
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Tyve milliarder mere.",
+          "segment": "nyheder",
+          "start": 152.71
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Forsvarsminister Jeppe Bruus har fremlagt det for forligspartierne. Han siger selv, han ikke kan være tilfreds.",
+          "segment": "nyheder",
+          "start": 154.88
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Skibene skal afløse de gamle Thetis-skibe, som DR tidligere har beskrevet som så nedslidte, at det er svært at skaffe reservedele.",
+          "segment": "nyheder",
+          "start": 162.39
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nu skal hele byggestrategien gennemgås igen, og andre firmaer får lov at byde ind.",
+          "segment": "nyheder",
+          "start": 170.8
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Noget lysere: danske forskere har udviklet en blodprøve, der kan opdage tarmkræft mere præcist.",
+          "segment": "nyheder",
+          "start": 176.6
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Københavns Universitet og Nordsjællands Hospital står bag. I dag bruger man en afføringsprøve og så en kikkertundersøgelse.",
+          "segment": "nyheder",
+          "start": 183.21
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og den metode overser cirka hvert fjerde tilfælde.",
+          "segment": "nyheder",
+          "start": 192.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Den nye test fandt 89 procent af patienterne med tarmkræft og frikendte 98 procent af de raske i forsøget.",
+          "segment": "nyheder",
+          "start": 195.88
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvor mange var med?",
+          "segment": "nyheder",
+          "start": 205.05
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "240 i alt. Så det skal bekræftes i større studier, før det bliver noget, du får hos egen læge.",
+          "segment": "nyheder",
+          "start": 206.53
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så en til dig, Frederik. OpenAI har lanceret GPT-6.3 Astra.",
+          "segment": "nyheder",
+          "start": 213.33
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Med indbygget lyd- og videoforståelse, skriver Unite.AI.",
+          "segment": "nyheder",
+          "start": 219.55
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er jo lige præcis sådan noget, der ender på et bureaumøde mandag morgen.",
+          "segment": "nyheder",
+          "start": 225.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og apropos marketing. Youtube-tvillingerne Emil og Mikkel Trier har fået deres firma dømt.",
+          "segment": "nyheder",
+          "start": 230.67
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "For skjult reklame?",
+          "segment": "nyheder",
+          "start": 237.54
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, blandt andet. Retten i Sønderborg dømte TrendTube i tretten ud af fjorten tiltalepunkter.",
+          "segment": "nyheder",
+          "start": 239.99
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Men de havde jo skrevet reklame.",
+          "segment": "nyheder",
+          "start": 246.79
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det var ikke tydeligt nok. Og så opfordrede de til køb, og det må man ikke over for børn og unge.",
+          "segment": "nyheder",
+          "start": 249.25
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Bøden lyder på 130.000 kroner. Og Mikkel Trier siger, de er dybt rystede.",
+          "segment": "nyheder",
+          "start": 257.12
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Fire videoer ud af over tre tusinde. Der er en lærestreg der for alle, der laver influencer-kampagner.",
+          "segment": "nyheder",
+          "start": 263.97
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi skruer op for lyset. Her er Dua Lipa med \"Houdini\".",
+          "segment": "nyheder",
+          "start": 271.5
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:6D8y7Bck8h11byRY88Pt2z",
+      "name": "Houdini",
+      "artist": "Dua Lipa",
+      "album": "Radical Optimism",
+      "image": "https://i.scdn.co/image/ab67616d0000b2732f8790ed72296c2614607575",
+      "duration_ms": 185917,
+      "url": "https://open.spotify.com/track/6D8y7Bck8h11byRY88Pt2z",
+      "kobling": "Energisk vækker til en mørk aarhusiansk lørdag, hvor solen først står op 08:42."
+    },
+    {
+      "type": "clip",
+      "src": "clip_01.mp3",
+      "duration": 169.16,
+      "label": "Nyt fra Aarhus · Sporten",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Og så lokalt. Nogen har gået målrettet efter trafikkameraerne i Viby.",
+          "segment": "aarhus",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "I Viby? Hvad er der sket?",
+          "segment": "aarhus",
+          "start": 8.36
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ukendte gerningsmænd har klippet kabler over i to store lyskryds. Og natten til fredag brændte de et teknikskab ned.",
+          "segment": "aarhus",
+          "start": 10.73
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så krydset ved Ringvej Syd og Søndervangs Allé var mørklagt hele fredagen.",
+          "segment": "aarhus",
+          "start": 18.82
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Projektleder Asbjørn Halskov fra Aarhus Kommune siger, at han ikke har oplevet noget i nærheden på elleve år.",
+          "segment": "aarhus",
+          "start": 25.03
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og kameraerne optager jo ikke engang noget, gør de?",
+          "segment": "aarhus",
+          "start": 32.88
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nej. Det er ren realtidsstreaming, der styrer lyskrydsene, så trafikken glider lettere.",
+          "segment": "aarhus",
+          "start": 36.66
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så de har måske troet, der lå optagelser.",
+          "segment": "aarhus",
+          "start": 42.82
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er hans vurdering. Og regningen bliver mellem to hundrede og to hundrede og halvtreds tusinde kroner.",
+          "segment": "aarhus",
+          "start": 46.61
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Østjyllands Politi så flere personer bryde skabet op via tryghedskameraerne.",
+          "segment": "aarhus",
+          "start": 53.23
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Så Frederik, hvis du skal den vej i dag. Kig dig ekstra godt for.",
+          "segment": "aarhus",
+          "start": 59.06
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nå, Mads. Nu må du godt få lov.",
+          "segment": "sport",
+          "start": 65.93
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Torsdag var en stor dansk aften i Europa. Fire danske hold i Conference League.",
+          "segment": "sport",
+          "start": 69.2
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og hvordan gik det?",
+          "segment": "sport",
+          "start": 74.39
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "AGF, FC Nordsjælland og FC Midtjylland vandt alle tre. FC København spillede uafgjort i Parken.",
+          "segment": "sport",
+          "start": 75.8
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så point til alle fire.",
+          "segment": "sport",
+          "start": 83.1
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Præcis. Og AGF, Nordsjælland og Midtjylland er som minimum sikret playoff-runderne.",
+          "segment": "sport",
+          "start": 85.09
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er jo ikke det værste at være AGF-sympatisør i Aarhus lige nu.",
+          "segment": "sport",
+          "start": 91.07
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nej. Og DR skriver, at Emmery tryllede, mens Nordsjælland uddelte klø. Femte runde ud af seks.",
+          "segment": "sport",
+          "start": 96.01
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så lodtrækningen til VM.",
+          "segment": "sport",
+          "start": 103.69
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Danmark er i gruppe B. Med England, Colombia og Marokko.",
+          "segment": "sport",
+          "start": 106.03
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hold da op.",
+          "segment": "sport",
+          "start": 110.71
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja. De forsvarende europamestre fra England. Det er en hård lodtrækning, som DR skriver.",
+          "segment": "sport",
+          "start": 112.21
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Men Danmark gik jo direkte videre som nummer et i kvalifikationspuljen tilbage i juni.",
+          "segment": "sport",
+          "start": 118.44
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det gjorde de. Og slutrunden er i Brasilien til sommer. Danmark skal spille på et af de mytiske stadions.",
+          "segment": "sport",
+          "start": 124.84
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og nordmændene?",
+          "segment": "sport",
+          "start": 132.54
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "NRK skriver, at Norges kvinder skal møde Tyskland. Så der er også lagt op til noget der.",
+          "segment": "sport",
+          "start": 134.07
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så var der boksning i nat.",
+          "segment": "sport",
+          "start": 140.64
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Tyson Fury mod Anthony Joshua. Ti års irritation, der endelig fik lov at komme ud.",
+          "segment": "sport",
+          "start": 142.99
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Du har glædet dig, ikke?",
+          "segment": "sport",
+          "start": 149.69
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Altså, DR beskriver det som maskinen mod den ultimative farkrop. Det siger vist det meste.",
+          "segment": "sport",
+          "start": 151.98
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi har ikke resultatet her, så det må du selv tjekke senere, Frederik.",
+          "segment": "sport",
+          "start": 159.39
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og nu noget, der lyder som sommer i december. Calvin Harris, \"Summer\".",
+          "segment": "sport",
+          "start": 164.26
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:6YUTL4dYpB9xZO5qExPf05",
+      "name": "Summer",
+      "artist": "Calvin Harris",
+      "album": "Motion",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738fba5806a323efd272677c4d",
+      "duration_ms": 222533,
+      "url": "https://open.spotify.com/track/6YUTL4dYpB9xZO5qExPf05",
+      "kobling": "Lys og varm puls som modvægt til nul grader og overskyet."
+    },
+    {
+      "type": "clip",
+      "src": "clip_02.mp3",
+      "duration": 75.58,
+      "label": "Musiknyt",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "Nul grader udenfor og Calvin Harris i højttaleren. Det virker faktisk.",
+          "segment": "musik",
+          "start": 2.63
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Men vi starter musiknyt et alvorligt sted. Don McLean er død, 81 år gammel.",
+          "segment": "musik",
+          "start": 6.57
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Manden bag \"American Pie\".",
+          "segment": "musik",
+          "start": 13.61
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja. Pitchfork skriver, at han fik et hjerteanfald som følge af komplikationer ved hjertesygdom.",
+          "segment": "musik",
+          "start": 15.68
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Der er ikke mange sange, der har fået den status.",
+          "segment": "musik",
+          "start": 22.41
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nej. Han blev en slags kroniker for tresserne.",
+          "segment": "musik",
+          "start": 25.86
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så er der noget helt andet. The Weeknd og Justice har præsenteret en ny sang.",
+          "segment": "musik",
+          "start": 29.49
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og det skete inde i GTA VI-universet, til The Game Awards.",
+          "segment": "musik",
+          "start": 34.79
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvordan foregår det?",
+          "segment": "musik",
+          "start": 39.91
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "En animeret Abel Tesfaye dukker op i virkeligheden og synger duet med Michael McDonald.",
+          "segment": "musik",
+          "start": 41.43
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Okay, det er sådan en, man lige skal se.",
+          "segment": "musik",
+          "start": 48.23
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er i hvert fald et stykke markedsføring, der er svært at ignorere.",
+          "segment": "musik",
+          "start": 50.5
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så en retssag. Gotye sagsøger Doechii for ti millioner dollar.",
+          "segment": "musik",
+          "start": 54.61
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det handler om samplet i hendes hit \"Anxiety\". Han siger, han ikke har modtaget en eneste dollar.",
+          "segment": "musik",
+          "start": 59.69
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvad siger Pitchfork ellers?",
+          "segment": "musik",
+          "start": 65.99
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ikke så meget mere endnu. Det er en helt frisk sag.",
+          "segment": "musik",
+          "start": 68.7
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og når vi nu nævner Justice. Her er \"Genesis\".",
+          "segment": "musik",
+          "start": 71.82
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:4wSmqFg31t6LsQWtzYAJob",
+      "name": "Genesis",
+      "artist": "Justice",
+      "album": "Justice",
+      "image": "https://i.scdn.co/image/ab67616d0000b2731c0bcf8b536295438d26c70d",
+      "duration_ms": 234960,
+      "url": "https://open.spotify.com/track/4wSmqFg31t6LsQWtzYAJob",
+      "kobling": "Kobler direkte til musiknyt: The Weeknd og Justice præsenterede nyt nummer i GTA VI-universet, og Doechii er i retssag med Gotye over sample i 'Anxiety'."
+    },
+    {
+      "type": "clip",
+      "src": "clip_03.mp3",
+      "duration": 62.51,
+      "label": "Dagens lette historie · Tak for i dag",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Og så noget, der er lidt mere december end franske synthesizere.",
+          "segment": "let",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja! Birkerød er blevet indtaget af syngende Santa Lucia-børn, skriver DR.",
+          "segment": "let",
+          "start": 7.05
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Indtaget. Det lyder næsten som en belejring.",
+          "segment": "let",
+          "start": 11.85
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Med levende lys og hvide kjoler. Den mest fredelige invasion, man kan forestille sig.",
+          "segment": "let",
+          "start": 14.87
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og der er noget ved det. Mørket udenfor, og så et optog af børn med lys.",
+          "segment": "let",
+          "start": 21.31
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er jo hele pointen med luciadagen. Lys i den mørkeste tid.",
+          "segment": "let",
+          "start": 27.37
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og med solnedgang klokken kvart i fire kan vi godt bruge det.",
+          "segment": "let",
+          "start": 32.86
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og det var Morgenradio for i dag. Tak fordi du var med, Frederik.",
+          "segment": "outro",
+          "start": 39.45
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nyd lørdagen. Og få lige set den VM-gruppe efter i sømmene.",
+          "segment": "outro",
+          "start": 44.61
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi slutter dansk og med godt humør. Lukas Graham, \"Take The World By Storm\".",
+          "segment": "outro",
+          "start": 49.42
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:7B8SfUWT3a9W3cBrW4DAWb",
+      "name": "Take The World By Storm",
+      "artist": "Lukas Graham",
+      "album": "Lukas Graham (Blue Album)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739c2ba50154a64c3c898ec7e2",
+      "duration_ms": 191784,
+      "url": "https://open.spotify.com/track/7B8SfUWT3a9W3cBrW4DAWb",
+      "kobling": "Dansk afrunding med godt humør efter Lucia-historien og den danske fodboldfest i Europa."
+    }
+  ],
+  "podcast": "podcast.mp3",
+  "podcast_duration": 596.23,
+  "sources": [
+    {
+      "segment": "nyheder",
+      "titel": "Minister: Fejl fundet i registrering af sæddonorer på Rigshospitalet",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/minister-fejl-fundet-i-registrering-af-saeddonorer-paa-rigshospitalet"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Tocifret milliardregning på vej: Fem krigsskibe bliver mere end dobbelt så dyre, bekræfter minister",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/tocifret-milliardregning-paa-vej-fem-krigsskibe-bliver-mere-end-dobbelt-saa-dyre-bekraefter-minister"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Danske forskere vil gøre op med diffus kræft-test. Nu har de udviklet blodprøve",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/danske-forskere-vil-goere-op-med-diffus-kraeft-test-nu-har-de-udviklet-blodproeve"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "OpenAI lanserer GPT-6.3 Astra med innebygd lyd- og videooppfattelse",
+      "kilde": "Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOWtLX0lyTGVYZE1pZkRUa1UxeW9heFVjWlVLNnR6Y2pEZVhnOXY5eDNWaGo3UWJfQktab3RlMjBnaXhncWdDWFlibFZRSE1uUXNQTnFfRk9zYUhtU2VmZnByalVXRkZhN1RSX3NuUXdjN3dDQVJPQVotNkhUNVRQOEpuQzdnLU0wNEdzWWtYWnVjeU9HSUk5bg?oc=5"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Kendte Youtube-tvillinger skrev 'reklame,' men nu er deres firma dømt",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/kendte-youtube-tvillinger-skrev-reklame-men-nu-er-deres-firma-doemt"
+    },
+    {
+      "segment": "aarhus",
+      "titel": "Målrettet hærværk mørklægger lyssignal i stort vejkryds",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/maalrettet-haervaerk-moerklaegger-lyssignal-i-stort-vejkryds"
+    },
+    {
+      "segment": "sport",
+      "titel": "Emmery tryllede og Nordsjælland uddelte klø på stor dansk aften",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/fodbold/conference-league/fcm-og-fck-jagter-vigtige-point-i-europa"
+    },
+    {
+      "segment": "sport",
+      "titel": "Danmark skal spille på mytisk VM-stadion",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/fodbold/kvindelandsholdet/nu-skal-danmarks-vm-modstandere-findes"
+    },
+    {
+      "segment": "sport",
+      "titel": "Fotball-VM 2027: Disse lagene kan Norge møte i fotball-VM i Brasil 2027 for kvinner",
+      "kilde": "NRK",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT2piaFRsb2lMZnhZVC1yRmoyX010bFgxU1FlVGctMzJXR1oyTHc3cFlJMkpybThaY19jd1NEYWhqb0VhVHFBRGRtdmYwMWd2UWpMZm81Ul8zengyd09aTlVka09HTHRBQ0NSaE9mTmVXdXZDUVVuVE50WGNHTVRFSTdKTy02dnVOSWVDMlc0VU1HS0tEalhBb1RMWE1ZbEdpUFVkNmt1LVZaZTVxWGhBbUhMOVVCM2NKbU84?oc=5"
+    },
+    {
+      "segment": "sport",
+      "titel": "Hvad sker der, når en maskine møder den ultimative farkrop? I nat får vi endelig svaret",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/boksning/hvad-sker-der-naar-en-maskine-moeder-den-ultimative-farkrop-i-nat-faar-vi-endelig-svaret"
+    },
+    {
+      "segment": "musik",
+      "titel": "Don McLean, Chronicler of the ’60s With “American Pie,” Dies at 81",
+      "kilde": "Pitchfork News",
+      "link": "https://pitchfork.com/story/don-mclean-chronicler-of-the-60s-with-american-pie-dies-at-81/"
+    },
+    {
+      "segment": "musik",
+      "titel": "The Weeknd and Justice Premiere New Song in GTA VI Universe",
+      "kilde": "Pitchfork News",
+      "link": "https://pitchfork.com/story/the-weeknd-and-justice-premiere-new-song-in-gta-vi-universe/"
+    },
+    {
+      "segment": "musik",
+      "titel": "Gotye Sues Doechii for $10 Million Over “Anxiety” Sample",
+      "kilde": "Pitchfork News",
+      "link": "https://pitchfork.com/story/gotye-seeks-dollar10-million-from-doechii-over-anxiety-sample/"
+    },
+    {
+      "segment": "let",
+      "titel": "Birkerød indtaget af syngende Santa Lucia-børn",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/reels/birkeroed-indtaget-af-syngende-santa-lucia-boern"
+    }
+  ],
+  "kildestatus": {
+    "nyheder/DR Nyheder": "ok (20)",
+    "nyheder/DR Indland": "ok (20)",
+    "nyheder/DR Udland": "ok (20)",
+    "nyheder/TV 2 Nyheder": "ok (0)",
+    "nyheder/Politiken": "ok (20)",
+    "nyheder/Google News DK": "ok (30)",
+    "nyheder/Google News Tech": "ok (40)",
+    "nyheder/Google News Økonomi": "ok (40)",
+    "nyheder/Google News AI & marketing": "ok (40)",
+    "lokalt/TV 2 Østjylland": "ok (0)",
+    "lokalt/Google News Aarhus": "ok (10)",
+    "lokalt/Århus Stiftstidende": "ok (0)",
+    "sport/DR Sporten": "ok (20)",
+    "sport/TV 2 Sport": "ok (0)",
+    "sport/Bold.dk": "ok (0)",
+    "sport/Google News Fodbold": "ok (0)",
+    "sport/Google News Sport": "ok (40)",
+    "musik/GAFFA": "ok (0)",
+    "musik/Soundvenue": "ok (10)",
+    "musik/Pitchfork News": "ok (29)",
+    "musik/NME": "ok (10)",
+    "musik/Google News Musik": "ok (15)"
+  },
+  "test": false
+}

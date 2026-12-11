@@ -1,0 +1,896 @@
+{
+  "date": "2026-12-06",
+  "dato_tekst": "søndag den 6. december 2026",
+  "title": "EM-lodtrækning, AGF-comeback og dansk håndboldsucces",
+  "station": "Morgenradio",
+  "slogan": "Frederiks personlige morgen",
+  "generated_at": "2026-12-06T12:57:00+01:00",
+  "tema": "EM-lodtrækning for fodboldlandsholdet, dansk EM-succes i håndbold og AGF-drama i Superligaen — på en kold, grå søndag i Aarhus.",
+  "items": [
+    {
+      "type": "clip",
+      "src": "clip_00.mp3",
+      "duration": 293.39,
+      "label": "God morgen + vejret · Nyhederne",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "Godmorgen, Frederik. Det er søndag den sjette december, og du er vågnet op til Morgenradio.",
+          "segment": "intro",
+          "start": 8.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Godmorgen. Og det er stadig mørkt derude, bare lige for at sætte stemningen.",
+          "segment": "intro",
+          "start": 15.61
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Solen står først op halv ni, ja. Men vi har masser med i dag.",
+          "segment": "intro",
+          "start": 21.85
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Der bliver trukket lod til EM-kvalifikationen i dag. Danmark er øverst seedet.",
+          "segment": "intro",
+          "start": 26.85
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og håndboldkvinderne buldrer videre ved EM. Plus et vildt AGF-comeback.",
+          "segment": "intro",
+          "start": 33.25
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Vi har også tech, hvor AI har fundet huller i kryptering. Det er faktisk ret stort.",
+          "segment": "intro",
+          "start": 39.08
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Men først vejret i Aarhus. Lige nu seks grader og skyfri himmel.",
+          "segment": "intro",
+          "start": 45.89
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nyd den himmel, mens den er der. Det bliver gråt senere.",
+          "segment": "intro",
+          "start": 51.15
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Mellem to og seks grader i løbet af dagen, og kun fjorten procent risiko for nedbør.",
+          "segment": "intro",
+          "start": 55.74
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og vinden er mild, op til fem meter i sekundet. Cyklen kan sagtens komme ud.",
+          "segment": "intro",
+          "start": 62.64
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Solnedgang allerede 15:45. Så dagen er kort. Vi starter med nyhederne.",
+          "segment": "intro",
+          "start": 68.87
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Israels militær oplyser, at de i nat har udført et målrettet angreb mod lederen af Hamas' væbnede fløj i Gaza.",
+          "segment": "nyheder",
+          "start": 77.35
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det kommer i en fælles udtalelse fra premierminister Netanyahu og forsvarsminister Katz.",
+          "segment": "nyheder",
+          "start": 85.42
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Der er tale om Nafez Sabih, som ifølge Israel er den seneste leder af al-Qassem-brigaderne.",
+          "segment": "nyheder",
+          "start": 91.87
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Flere ledere før ham er blevet dræbt siden krigen begyndte i oktober 2023.",
+          "segment": "nyheder",
+          "start": 98.55
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Israels militær skriver på det sociale medie X, at han er elimineret i angrebet. Det skriver DR Nyheder.",
+          "segment": "nyheder",
+          "start": 103.98
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så til Ukraine. CIA-direktør John Ratcliffe siger, at Putin næppe overvejer diplomati før til foråret.",
+          "segment": "nyheder",
+          "start": 111.6
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Han talte på en forsvarskonference i Californien. Rusland er indstillet på at kæmpe vinteren igennem.",
+          "segment": "nyheder",
+          "start": 119.31
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ratcliffe kalder det stort set et strategisk dødvande lige nu. Og han siger, det ikke går godt for Rusland.",
+          "segment": "nyheder",
+          "start": 126.72
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Han peger på, at ukrainske langtrækkende angreb nu rammer mål i Moskva og Sankt Petersborg.",
+          "segment": "nyheder",
+          "start": 134.56
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og at det kan presse Putin til forhandlingsbordet. Amerikansk efterretning tror, Ukraine kan holde stand de kommende måneder.",
+          "segment": "nyheder",
+          "start": 141.24
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Herhjemme vil regeringen flytte knap 225 millioner kroner fra fængselsvæsenet til Ukraine.",
+          "segment": "nyheder",
+          "start": 150.41
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Pengene var afsat i år, men er ikke blevet brugt. Det fremgår af en orientering fra justitsminister Nicolai Wammen.",
+          "segment": "nyheder",
+          "start": 157.01
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og det falder flere partier for brystet. Fængslerne er jo historisk pressede.",
+          "segment": "nyheder",
+          "start": 165.45
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Dansk Folkepartis Anders Vistisen siger, det ikke giver mening at fjerne næsten en kvart milliard, når det hele er slidt ned.",
+          "segment": "nyheder",
+          "start": 171.1
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Han vil have undersøgt alternativer først. Højt sygefravær og problemer med at rekruttere betjente, ifølge DR.",
+          "segment": "nyheder",
+          "start": 180.26
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Så har jeg en, der ligger lige i dit felt, Frederik.",
+          "segment": "nyheder",
+          "start": 188.33
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Åh, AI igen?",
+          "segment": "nyheder",
+          "start": 192.15
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja. Nogle endnu ikke offentliggjorte modeller hos Anthropic og OpenAI har fundet svagheder i kryptering.",
+          "segment": "nyheder",
+          "start": 193.36
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Altså den kryptering, der beskytter netbank, private beskeder og hospitalsjournaler?",
+          "segment": "nyheder",
+          "start": 201.57
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Præcis den. De to firmaer siger dog ikke, det er en umiddelbar trussel mod offentligheden.",
+          "segment": "nyheder",
+          "start": 208.2
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Men de vil altså skrue op for sikkerhedstiltagene i både interne og offentlige modeller.",
+          "segment": "nyheder",
+          "start": 215.3
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og otte af verdens største tech-selskaber vil over på noget, der hedder post-kvantekryptografi.",
+          "segment": "nyheder",
+          "start": 222.25
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Mundret.",
+          "segment": "nyheder",
+          "start": 229.75
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ikke? Amerikanske myndigheder har sat 2031 som mål for overgangen, skriver Reuters.",
+          "segment": "nyheder",
+          "start": 230.38
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Herhjemme siger Christine Christensen fra Styrelsen for Samfundssikkerhed, at man skal gå i gang nu.",
+          "segment": "nyheder",
+          "start": 236.93
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og i samme boldgade: flere forsikringsselskaber lancerer nu en digital forsikring.",
+          "segment": "nyheder",
+          "start": 244.82
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Mod hvad helt præcist?",
+          "segment": "nyheder",
+          "start": 251.3
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Phishing, identitetstyveri, den slags. Over 260.000 kunder hos Alm. Brand og Codan får dækningen i foreløbig to år.",
+          "segment": "nyheder",
+          "start": 253.03
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Tryg har også lanceret noget lignende, skriver Ritzau. Det siger vist lidt om, hvor vi er henne.",
+          "segment": "nyheder",
+          "start": 262.11
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og lige en kuriøs én: 3,2 milliarder kroner i gamle tusindkronesedler er nu officielt værdiløse.",
+          "segment": "nyheder",
+          "start": 269.69
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nej, seriøst?",
+          "segment": "nyheder",
+          "start": 277.26
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Fristen udløb 31. maj. Det fremgår af Nationalbankens regnskab, skriver Børsen.",
+          "segment": "nyheder",
+          "start": 278.29
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så er det måske tid til at tømme den gamle jakkelomme. Vi skruer op for Tobias Rahim og \"Elsker når du smiler\".",
+          "segment": "nyheder",
+          "start": 284.53
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:7Bq88PREKyoAZDuPeqTWbM",
+      "name": "Elsker når du smiler",
+      "artist": "Tobias Rahim",
+      "album": "VULKANØ",
+      "image": "https://i.scdn.co/image/ab67616d0000b27367da192c69a9eae21b86aaa0",
+      "duration_ms": 221740,
+      "url": "https://open.spotify.com/track/7Bq88PREKyoAZDuPeqTWbM",
+      "kobling": "Energisk dansk åbner der vækker på en mørk decembermorgen, hvor solen først står op 08:34."
+    },
+    {
+      "type": "clip",
+      "src": "clip_01.mp3",
+      "duration": 232.18,
+      "label": "Nyt fra Aarhus · Sporten",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Den der vækker bedre end kaffe.",
+          "segment": "aarhus",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og vi bliver i byen. Østjyllands Politi advarer mod pirattaxaer efter julefrokosten.",
+          "segment": "aarhus",
+          "start": 5.25
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "En 28-årig mand var til julefrokost i Aarhus i aftes og blev udsat for røveri på vej hjem.",
+          "segment": "aarhus",
+          "start": 12.34
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Der sad allerede flere mænd i bilen, da han satte sig ind. Han forsøgte at komme ud igen.",
+          "segment": "aarhus",
+          "start": 19.94
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Men blev truet med kniv og tvunget til at hæve og overføre et sted mellem 20.000 og 30.000 kroner.",
+          "segment": "aarhus",
+          "start": 27.45
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det står i politiets døgnrapport. Og de efterforsker flere lignende sager lige nu.",
+          "segment": "aarhus",
+          "start": 35.73
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Så: bestil en rigtig taxa. Eller gå. Det er den eneste anbefaling her.",
+          "segment": "aarhus",
+          "start": 42.65
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så er det jo december, og alle spørger om hvid jul.",
+          "segment": "aarhus",
+          "start": 48.56
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Lad mig gætte.",
+          "segment": "aarhus",
+          "start": 53.12
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Chancen for en landsdækkende hvid jul er på sølle syv procent.",
+          "segment": "aarhus",
+          "start": 54.31
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Syv. Så det er mere et ønske end en prognose.",
+          "segment": "aarhus",
+          "start": 59.54
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så, Mads. I dag er dagen.",
+          "segment": "sport",
+          "start": 66.06
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Lodtrækning til EM-kvalifikationen. Slutrunden spilles i Storbritannien og Irland i 2028.",
+          "segment": "sport",
+          "start": 68.28
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og Danmark er i øverste seedningslag, ikke?",
+          "segment": "sport",
+          "start": 76.17
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Jo, takket være tredjepladsen i Nations League-gruppen bag Portugal og Norge.",
+          "segment": "sport",
+          "start": 79.99
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvad betyder det konkret?",
+          "segment": "sport",
+          "start": 86.82
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "At vi undgår Spanien, Frankrig, England, Tyskland og Portugal. Det er ikke det værste.",
+          "segment": "sport",
+          "start": 89.03
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "DR Sportens Andreas Kraul har leget med en virtuel bowle og trukket et drømmescenarie.",
+          "segment": "sport",
+          "start": 96.66
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nordirland, Montenegro, San Marino og Gibraltar. Han kalder det vejen til EM uden GPS.",
+          "segment": "sport",
+          "start": 104.29
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ha! Men Danmark har jo tabt til Nordirland før.",
+          "segment": "sport",
+          "start": 111.92
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og haft store problemer mod San Marino. Kraul siger, Belfast ikke er noget superfedt sted at spille.",
+          "segment": "sport",
+          "start": 116.08
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Men Danmark ville være klare favoritter i alle otte kampe.",
+          "segment": "sport",
+          "start": 124.95
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Vi havner i en gruppe med enten fire eller fem hold. Og det afgør, hvornår vi går i gang.",
+          "segment": "sport",
+          "start": 130.1
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvordan det?",
+          "segment": "sport",
+          "start": 137.99
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Fem hold betyder start i marts. Fire hold betyder først september næste år.",
+          "segment": "sport",
+          "start": 139.05
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og mest sandsynligt bliver det fem?",
+          "segment": "sport",
+          "start": 145.71
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, fordi fire af de seks mindre grupper er reserveret til vinderne af Nations League-kvartfinalerne.",
+          "segment": "sport",
+          "start": 148.81
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så Højlund og Højbjerg kan altså være i gang allerede til foråret. Og så håndbolden.",
+          "segment": "sport",
+          "start": 157.77
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "De danske kvinder er suveræne ved EM. Storsejr, og de er klar til mellemrunden.",
+          "segment": "sport",
+          "start": 165.22
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "De har jo sølv fra de seneste to slutrunder.",
+          "segment": "sport",
+          "start": 172.22
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det har de. EM spilles i fem lande i år, og Danmark har spillet indledende runde i Tyrkiet.",
+          "segment": "sport",
+          "start": 176.13
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og i Superligaen var der AGF-drama i går.",
+          "segment": "sport",
+          "start": 184.2
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Vildt comeback. Og det var en kultfigur, der reddede pointet, skriver DR Sporten.",
+          "segment": "sport",
+          "start": 187.83
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvor sent?",
+          "segment": "sport",
+          "start": 195.02
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Sent nok til, at folk på Ceres Park har mistet stemmen. Den slags point smager altid bedst.",
+          "segment": "sport",
+          "start": 196.27
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og ude i Europa fik Liverpool tæsk.",
+          "segment": "sport",
+          "start": 203.94
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Chelsea rystede dem, ja. Norske aviser skriver direkte om klasseforskel.",
+          "segment": "sport",
+          "start": 206.89
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hold da op.",
+          "segment": "sport",
+          "start": 212.96
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og Manchester City smed sejren i de døende minutter. Haaland scorede på straffe, men Brentford udlignede.",
+          "segment": "sport",
+          "start": 213.88
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Efter en klodset episode i City-forsvaret, ifølge DR.",
+          "segment": "sport",
+          "start": 222.73
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Som de siger: it was. Her er Harry Styles med \"As It Was\".",
+          "segment": "sport",
+          "start": 227.2
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:4Dvkj6JhhA12EX05fT7y2e",
+      "name": "As It Was",
+      "artist": "Harry Styles",
+      "album": "Harry's House",
+      "image": "https://i.scdn.co/image/ab67616d0000b27382ce362511fb3d9dda6578ee",
+      "duration_ms": 167303,
+      "url": "https://open.spotify.com/track/4Dvkj6JhhA12EX05fT7y2e",
+      "kobling": "Internationalt hit med drive efter nyhedsblokken."
+    },
+    {
+      "type": "clip",
+      "src": "clip_02.mp3",
+      "duration": 82.73,
+      "label": "Musiknyt",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "Den overgang tilgiver jeg dig aldrig.",
+          "segment": "musik",
+          "start": 2.63
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Jeg har levet med værre.",
+          "segment": "musik",
+          "start": 5.88
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Spotify Wrapped er landet igen. Og i år er der et nyt element.",
+          "segment": "musik",
+          "start": 7.99
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nå, hvad så nu?",
+          "segment": "musik",
+          "start": 13.43
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Du får en musiktvilling i et andet land. En der lytter ligesom dig.",
+          "segment": "musik",
+          "start": 14.75
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Så et sted derude sidder der en, der har samme forhold til dansk pop som mig.",
+          "segment": "musik",
+          "start": 20.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Jeg håber for ham, han ved det.",
+          "segment": "musik",
+          "start": 27.39
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så spiller Drake koncert i aften. Inde i Fortnite.",
+          "segment": "musik",
+          "start": 30.12
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "I spillet?",
+          "segment": "musik",
+          "start": 34.77
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, klokken otte dansk tid. Han kalder det selv sit første show i tre år.",
+          "segment": "musik",
+          "start": 35.65
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Men han var da på turné sidste år?",
+          "segment": "musik",
+          "start": 42.06
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Med PartyNextDoor, ja. Det tæller åbenbart ikke. Men virtuelle optrædener gør.",
+          "segment": "musik",
+          "start": 45.04
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det skriver Soundvenue. Og det er hans første koncert siden albumtrilogien i år.",
+          "segment": "musik",
+          "start": 51.89
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Tre album. Trap, r and b og dance. Han keder sig tydeligvis ikke.",
+          "segment": "musik",
+          "start": 58.92
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så Don Toliver, som lige har debuteret på Saturday Night Live.",
+          "segment": "musik",
+          "start": 64.63
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Dagen efter hans sjette album udkom. Han spillede tre numre, skriver NME.",
+          "segment": "musik",
+          "start": 70.34
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi tager en lidt ældre én med ham. Det er Don Toliver og \"No Idea\".",
+          "segment": "musik",
+          "start": 76.75
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:7AzlLxHn24DxjgQX73F9fU",
+      "name": "No Idea",
+      "artist": "Don Toliver",
+      "album": "Heaven Or Hell",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739d04d25e732c593fb94e7193",
+      "duration_ms": 154424,
+      "url": "https://open.spotify.com/track/7AzlLxHn24DxjgQX73F9fU",
+      "kobling": "Kobler direkte til musiknyt: Don Toliver debuterede på SNL efter nyt album, og Drake spiller virtuel koncert i Fortnite."
+    },
+    {
+      "type": "clip",
+      "src": "clip_03.mp3",
+      "duration": 76.68,
+      "label": "Dagens lette historie · Tak for i dag",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Sofie, hvad gør du, når du er pissesur?",
+          "segment": "let",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Går en tur. Hvorfor?",
+          "segment": "let",
+          "start": 5.61
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Fordi der popper såkaldte ragerooms op flere steder i landet.",
+          "segment": "let",
+          "start": 7.14
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er dem, hvor man betaler for at smadre ting, ikke?",
+          "segment": "let",
+          "start": 11.81
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Jo. Beskyttelsesbriller på, og så er det bare baseballbat og hammer.",
+          "segment": "let",
+          "start": 15.94
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er et internationalt fænomen, skriver DR. Og de har været forbi for at prøve det.",
+          "segment": "let",
+          "start": 21.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Spørgsmålet er jo, om man faktisk får det bedre.",
+          "segment": "let",
+          "start": 27.64
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Eller om man bare står tilbage med en bunke glasskår og en kvittering.",
+          "segment": "let",
+          "start": 31.31
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Jeg siger bare: billigere end at skifte køkken.",
+          "segment": "let",
+          "start": 36.67
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og dermed er vi ved vejs ende, Frederik.",
+          "segment": "outro",
+          "start": 42.99
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Husk lodtrækningen i dag. Det er hele grundlaget for mandagens snak på kontoret.",
+          "segment": "outro",
+          "start": 45.79
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Overskyet og mellem to og seks grader i Aarhus, men næsten ingen regn. Få luft.",
+          "segment": "outro",
+          "start": 51.38
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og solen går ned kvart i fire, så det er nu, man skal ud.",
+          "segment": "outro",
+          "start": 56.9
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Tak fordi du lyttede med. Hav en rigtig god søndag.",
+          "segment": "outro",
+          "start": 60.89
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Vi slutter dansk og godt humør. Lukas Graham, \"Drunk In The Morning\".",
+          "segment": "outro",
+          "start": 64.45
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:7IiIVORBnoCqpq59upc67R",
+      "name": "Drunk In The Morning",
+      "artist": "Lukas Graham",
+      "album": "Lukas Graham (International Version)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2730c59b2c077c9b6bdb3653c95",
+      "duration_ms": 206040,
+      "url": "https://open.spotify.com/track/7IiIVORBnoCqpq59upc67R",
+      "kobling": "Dansk afslutning med godt humør — og en fodboldsøndag med EM-lodtrækning forude."
+    }
+  ],
+  "podcast": "podcast.mp3",
+  "podcast_duration": 697.35,
+  "sources": [
+    {
+      "segment": "nyheder",
+      "titel": "Israel har udført målrettet angreb mod Hamas-leder",
+      "kilde": "DR Nyheder",
+      "link": "https://www.dr.dk/nyheder/seneste/israel-har-udfoert-maalrettet-angreb-mod-hamas-leder"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "CIA-direktør: Putin vil næppe overveje diplomati før foråret",
+      "kilde": "DR Udland",
+      "link": "https://www.dr.dk/nyheder/udland/cia-direktoer-putin-vil-naeppe-overveje-diplomati-foer-foraaret"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Kan AI snart få adgang til følsomme oplysninger? Tech-giganter fremskynder tiltag",
+      "kilde": "DR Udland",
+      "link": "https://www.dr.dk/nyheder/udland/kan-ai-snart-faa-adgang-til-foelsomme-oplysninger-tech-giganter-fremskynder-tiltag"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "225 millioner kroner til presset fængselsvæsen er ikke blevet brugt: Nu vil regeringen sende pengene til Ukraine",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/225-millioner-kroner-til-presset-faengselsvaesen-er-ikke-blevet-brugt-nu-vil-regeringen-sende"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Digital svindel får selskaber til at tilbyde ny forsikring",
+      "kilde": "DR Nyheder",
+      "link": "https://www.dr.dk/nyheder/seneste/digital-svindel-faar-selskaber-til-tilbyde-ny-forsikring"
+    },
+    {
+      "segment": "sport",
+      "titel": "Den gode, den onde og den herlige: Sådan kommer Danmark til EM",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/fodbold/landsholdet/den-gode-den-onde-og-den-herlige-saadan-kommer-danmark-til-em"
+    },
+    {
+      "segment": "sport",
+      "titel": "Chelsea rystet Liverpool: – Klasseforskjell",
+      "kilde": "Aftenposten",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOEdleXJsMnR1bmRFRkVJbDhaZFp5TllzaGxXUGt5VWZUZXNHQURmcHF2c0RzWFpQZHVPQzNUT2pBOG5aZkhRcUhTa0EwVUFhWFM3U3NZNm9wZjlpbVdTMjVhaEN3bGpaX1dIZ2xMUEg5MXY1LUJDR1R5TWV6b3FsY3czQ0tUZDdqSVNEY0g4TEtRaVhy?oc=5"
+    },
+    {
+      "segment": "sport",
+      "titel": "Kultfigur redder point til AGF i vildt comeback",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12984126#liveblog-embed"
+    },
+    {
+      "segment": "sport",
+      "titel": "Storsejr sender suveræne Danmark i mellemrunden",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/haandbold/em/danmarks-em-lejr-ramt-af-sygdom?focusId=12985870#liveblog-embed"
+    },
+    {
+      "segment": "musik",
+      "titel": "Spotify Wrapped 2026 er her: Nå får du en musikktvilling i et annet land",
+      "kilde": "Teknokratiet",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Na0lEQWNkcmJqZGlkdzZBVzB5Tk0xbUhFa2k2c3Vrakp3U0FCSEZiTDRBdF9qTFg4bHhoVnI1d0tXd3dPUE1hZFp6c21HYzhQdENOR0dicmV6LWhGR0g4d25Tdw?oc=5"
+    },
+    {
+      "segment": "musik",
+      "titel": "Drake spiller koncert i ‘Fortnite’ i aften",
+      "kilde": "Soundvenue",
+      "link": "https://soundvenue.com/musik/2026/12/drake-spiller-koncert-i-fortnite-i-aften-708151"
+    },
+    {
+      "segment": "musik",
+      "titel": "Watch Don Toliver make ‘Saturday Night Live’ debut with ‘Vogue’, ‘Are You In Love?’ and ‘E85’",
+      "kilde": "NME",
+      "link": "https://www.nme.com/news/music/don-toliver-saturday-night-live-debut-vogue-are-you-in-love-e85-3977899"
+    },
+    {
+      "segment": "let",
+      "titel": "Her må du gå amok med baseballbat og hammer",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/reels/her-maa-du-gaa-amok-med-baseballbat-og-hammer"
+    }
+  ],
+  "kildestatus": {
+    "nyheder/DR Nyheder": "ok (20)",
+    "nyheder/DR Indland": "ok (20)",
+    "nyheder/DR Udland": "ok (20)",
+    "nyheder/TV 2 Nyheder": "ok (0)",
+    "nyheder/Politiken": "ok (20)",
+    "nyheder/Google News DK": "ok (30)",
+    "nyheder/Google News Tech": "ok (40)",
+    "nyheder/Google News Økonomi": "ok (40)",
+    "nyheder/Google News AI & marketing": "FEJL (HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?)",
+    "lokalt/TV 2 Østjylland": "ok (0)",
+    "lokalt/Google News Aarhus": "FEJL (HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?)",
+    "lokalt/Århus Stiftstidende": "ok (0)",
+    "sport/DR Sporten": "ok (20)",
+    "sport/TV 2 Sport": "FEJL (HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?)",
+    "sport/Bold.dk": "ok (0)",
+    "sport/Google News Fodbold": "ok (3)",
+    "sport/Google News Sport": "ok (40)",
+    "musik/GAFFA": "ok (0)",
+    "musik/Soundvenue": "ok (10)",
+    "musik/Pitchfork News": "ok (29)",
+    "musik/NME": "ok (10)",
+    "musik/Google News Musik": "ok (14)"
+  },
+  "test": false
+}
