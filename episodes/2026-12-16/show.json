@@ -1,0 +1,794 @@
+{
+  "date": "2026-12-16",
+  "dato_tekst": "onsdag den 16. december 2026",
+  "title": "Gråvejr i Aarhus, AI-politik og håndboldhåb",
+  "station": "Morgenradio",
+  "slogan": "Frederiks personlige morgen",
+  "generated_at": "2026-12-16T00:09:25+01:00",
+  "tema": "Gråvejr i Aarhus, AI-politik og vaklende tech-aktier fylder internationalt — og håndboldkvinderne holder liv i EM-håbet.",
+  "items": [
+    {
+      "type": "clip",
+      "src": "clip_00.mp3",
+      "duration": 319.6,
+      "label": "God morgen + vejret · Nyhederne",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "Godmorgen, Frederik! Det er onsdag den 16. december, og du har fat i Morgenradio.",
+          "segment": "intro",
+          "start": 8.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Godmorgen. Og ja, det er stadig mørkt udenfor. Meget mørkt.",
+          "segment": "intro",
+          "start": 14.44
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi har en time foran os med strakspåbud i Københavns Lufthavn, en historisk stor fangeudveksling, og Trump der siger nej til globalt AI-samarbejde.",
+          "segment": "intro",
+          "start": 18.91
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Plus Nvidia, der er faldet til årets bundpunkt. Og håndboldkvinderne, der holder liv i EM-håbet.",
+          "segment": "intro",
+          "start": 29.91
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Men først: vejret i Aarhus. Otte grader lige nu og let støvregn.",
+          "segment": "intro",
+          "start": 36.62
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Støvregn. Altså den dér type regn, hvor man ikke gider tage regntøj på, og så fortryder man.",
+          "segment": "intro",
+          "start": 42.33
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Præcis. Og den bliver hængende hele dagen. Mellem otte og ti grader, 84 procent risiko for nedbør.",
+          "segment": "intro",
+          "start": 49.29
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Vind op til ni meter i sekundet. Så cykelturen ind til bureauet bliver ikke tørrest.",
+          "segment": "intro",
+          "start": 57.21
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og solen? Den står først op 08:46 og går ned 15:43.",
+          "segment": "intro",
+          "start": 64.05
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Syv timer. Det er jo nærmest en frokostpause.",
+          "segment": "intro",
+          "start": 70.52
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi starter i Københavns Lufthavn. Arbejdstilsynet har givet et strakspåbud til lufthavnen.",
+          "segment": "nyheder",
+          "start": 76.28
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hvad går det konkret ud på?",
+          "segment": "nyheder",
+          "start": 83.13
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "At lufthavnen skal planlægge arbejdet, så risikoen for vold mod sikkerhedspersonalet bliver effektivt forebygget. Det skete efter et tilsynsbesøg den 3. december.",
+          "segment": "nyheder",
+          "start": 85.53
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og baggrunden er køerne, forstår jeg.",
+          "segment": "nyheder",
+          "start": 97.39
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja. Lufthavnen kæder det selv sammen med de lange køer, der har præget stedet i over to måneder. Pressechef Lise Agerley Kürstein siger til DR, at frustrerede passagerer kan blive ubehagelige og til tider voldsomme over for personalet.",
+          "segment": "nyheder",
+          "start": 100.76
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Fagforeningen VSL kalder det en katastrofal stor belastning. Formand Peter Jørgensen siger, at der ikke er nogen, der kan holde til at arbejde sådan her i længden.",
+          "segment": "nyheder",
+          "start": 117.28
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Han kendte ikke selv til påbuddet, men siger, at medlemmerne føler sig pressede hver eneste dag.",
+          "segment": "nyheder",
+          "start": 126.95
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er jo ikke dem, der har fundet på reglerne.",
+          "segment": "nyheder",
+          "start": 133.98
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nej. Og så til Ukraine og Rusland, hvor der i går og i dag gennemføres en af de største fangeudvekslinger siden invasionen i 2022.",
+          "segment": "nyheder",
+          "start": 136.75
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "1702 krigsfanger fra hver side, efter aftalen fra forhandlingerne i Abu Dhabi i november.",
+          "segment": "nyheder",
+          "start": 147.18
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Omkring 500 fra hver side blev løsladt i går, resten ventes i dag. Det foregår i Homel-regionen i Belarus.",
+          "segment": "nyheder",
+          "start": 153.64
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "DR beskriver, at mange kommer hjem med dybe ar på krop og sjæl. FN's menneskerettighedsmission har dokumenteret tortur, udsultning og mishandling i fangenskab.",
+          "segment": "nyheder",
+          "start": 162.31
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "En af de løsladte, Vasyl Dymtr, stod svøbt i det ukrainske flag og sagde tak, fordi I ikke glemmer os.",
+          "segment": "nyheder",
+          "start": 174.49
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og det er værd at huske: udvekslingen af fanger er stort set det eneste, de to parter har kunnet blive enige om.",
+          "segment": "nyheder",
+          "start": 182.31
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Videre til USA. En 44-årig grænsebetjent er nu tiltalt for drabet på demonstranten Alex Pretti.",
+          "segment": "nyheder",
+          "start": 190.28
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det var i januar, under protesterne mod immigrationsmyndighedernes indsats i Minneapolis.",
+          "segment": "nyheder",
+          "start": 198.45
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "En obduktion viser, at Pretti blev ramt af ti skud inden for fem sekunder. Betjenten affyrede ifølge anklagen de otte.",
+          "segment": "nyheder",
+          "start": 203.92
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og ifølge anklageskriftet var Pretti allerede afvæbnet af en anden betjent, inden skuddene faldt.",
+          "segment": "nyheder",
+          "start": 211.98
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Der er udstedt en landsdækkende arrestordre. Hans opholdssted er ukendt. Han risikerer op mod 40 års fængsel, skriver CNN.",
+          "segment": "nyheder",
+          "start": 218.7
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Pretti var sygeplejerske, amerikansk statsborger og ikke tidligere straffet.",
+          "segment": "nyheder",
+          "start": 228.6
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så skifter vi gear. Der er AI-politik på dagsordenen internationalt, og det er noget rod lige nu.",
+          "segment": "nyheder",
+          "start": 233.69
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Trump afviser et globalt samarbejde om kunstig intelligens. Det skriver blandt andre ABC Nyheter og Finansavisen.",
+          "segment": "nyheder",
+          "start": 240.67
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og i Norge kaldes det et nyt slag for statsminister Støre, som havde håbet på den fælles linje.",
+          "segment": "nyheder",
+          "start": 249.09
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Samtidig foreslår OpenAI selv noget, der bliver beskrevet som et nyt AI-politi.",
+          "segment": "nyheder",
+          "start": 256.81
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nej, seriøst? Altså branchen beder om tilsyn, mens Det Hvide Hus siger nej tak til internationale regler?",
+          "segment": "nyheder",
+          "start": 263.54
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Sådan ser det ud. Dagbladet citerer kilder, der frygter en katastrofe og kalder det farligt.",
+          "segment": "nyheder",
+          "start": 273.66
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Frederik, det her er nok værd at have med på arbejdet. Spillereglerne for AI i marketing bliver ikke globale lige foreløbig.",
+          "segment": "nyheder",
+          "start": 280.95
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så er der aktierne. Nvidia faldt i går til årets bundpunkt.",
+          "segment": "nyheder",
+          "start": 289.22
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvor slemt er det?",
+          "segment": "nyheder",
+          "start": 293.51
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Finansavisen skriver, at aktien er halveret, og peger på et gigantisk indtægtsgab. Så det er ikke bare en dårlig dag.",
+          "segment": "nyheder",
+          "start": 295.19
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og toppchefen Jensen Huang får ifølge Dagens Næringsliv skåret lønnen ned til én dollar.",
+          "segment": "nyheder",
+          "start": 303.01
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Én dollar. Det er jo mest et signal.",
+          "segment": "nyheder",
+          "start": 310.23
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi lukker den dér, og vi lukker mørket ud. Her er Mark Ronson og Bruno Mars med Uptown Funk.",
+          "segment": "nyheder",
+          "start": 312.57
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:32OlwWuMpZ6b0aN2RZOeMS",
+      "name": "Uptown Funk (feat. Bruno Mars)",
+      "artist": "Mark Ronson, Bruno Mars",
+      "album": "Uptown Special",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739860171ddfee17f77a570cf6",
+      "duration_ms": 269658,
+      "url": "https://open.spotify.com/track/32OlwWuMpZ6b0aN2RZOeMS",
+      "kobling": "Åbner med maksimal energi på en mørk decembermorgen, hvor solen først står op 08:46 og det støvregner i Aarhus."
+    },
+    {
+      "type": "clip",
+      "src": "clip_01.mp3",
+      "duration": 139.27,
+      "label": "Nyt fra Aarhus · Sporten",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Den dér sang kan altså få en til at gå lidt hurtigere ned ad Ryesgade.",
+          "segment": "aarhus",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Også i støvregn?",
+          "segment": "aarhus",
+          "start": 7.62
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Især i støvregn. Og vi skal jo lige en tur omkring Aarhus.",
+          "segment": "aarhus",
+          "start": 8.97
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja, og vejret er egentlig dagens Aarhus-historie i dag. Otte til ti grader, gråt fra morgen til aften.",
+          "segment": "aarhus",
+          "start": 13.58
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og med solopgang 08:46 er det jo mørkt, når man møder ind, og mørkt igen klokken halv fire.",
+          "segment": "aarhus",
+          "start": 22.57
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Mit bedste råd: lys på cyklen og et ekstra lag. Vinden kan nå ni meter i sekundet.",
+          "segment": "aarhus",
+          "start": 30.32
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og hvis du skal ud at julehandle, så gør det tidligt. Der er noget med den sidste uge før jul.",
+          "segment": "aarhus",
+          "start": 36.64
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Altså panik og parkeringspladser.",
+          "segment": "aarhus",
+          "start": 42.78
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nemlig. Cyklen vinder hver gang. Selv i regn.",
+          "segment": "aarhus",
+          "start": 45.31
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Sporten. Og der er godt nyt til håndboldkvinderne.",
+          "segment": "sport",
+          "start": 52.25
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, DR Sporten skriver, at Danmark rejser sig efter skuffelsen og sikrer sig en ekstra EM-kamp.",
+          "segment": "sport",
+          "start": 56.14
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så håbet lever.",
+          "segment": "sport",
+          "start": 62.77
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det lever. Holdet har taget sølv ved de to seneste EM-slutrunder, så der er noget at leve op til.",
+          "segment": "sport",
+          "start": 64.79
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og turneringen spilles i Tyrkiet først, og så mellemrunde i Rumænien.",
+          "segment": "sport",
+          "start": 70.72
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Over til fodbold. Lionel Messi er kåret som den mest værdifulde spiller i MLS.",
+          "segment": "sport",
+          "start": 76.24
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvem slog han?",
+          "segment": "sport",
+          "start": 82.57
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "To gamle Superliga-bekendte, faktisk. Hany Mukhtar med fortid i Brøndby, og Evander fra FC Midtjylland.",
+          "segment": "sport",
+          "start": 83.75
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hold da op. Det er jo sjovt at tænke på, at de har spillet herhjemme.",
+          "segment": "sport",
+          "start": 91.76
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og i England gik Manchester City nemt videre uden Erling Haaland, skriver VG. Han blev hvilet efter et hektisk program.",
+          "segment": "sport",
+          "start": 96.65
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Der var vist en del tilrejsende fans?",
+          "segment": "sport",
+          "start": 105.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Over 7.600 supportere, ja. Bradford City får ifølge Sportsbibelen en pæn bid penge ud af den kamp.",
+          "segment": "sport",
+          "start": 107.67
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så er Nadia Nadim klar til et afgørende Champions League-brag. Hun har meldt sig selv klar.",
+          "segment": "sport",
+          "start": 115.03
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hun er altså svær at holde nede.",
+          "segment": "sport",
+          "start": 122.27
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Sidste sportsnyhed: Mads Pedersen kører både Tour de France og Giro d'Italia næste år.",
+          "segment": "sport",
+          "start": 124.41
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Begge dele. Det er altså et ordentligt program.",
+          "segment": "sport",
+          "start": 131.1
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi holder tempoet. Her er Medina med For Altid.",
+          "segment": "sport",
+          "start": 135.05
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:3HacpsYAx4tttBq17TD7aW",
+      "name": "For Altid",
+      "artist": "Medina",
+      "album": "For Altid",
+      "image": "https://i.scdn.co/image/ab67616d0000b2732218ec531cfcf7606c158e69",
+      "duration_ms": 211480,
+      "url": "https://open.spotify.com/track/3HacpsYAx4tttBq17TD7aW",
+      "kobling": "Dansk pop med drive efter nyhederne — holder tempoet oppe uden at blive melankolsk."
+    },
+    {
+      "type": "clip",
+      "src": "clip_02.mp3",
+      "duration": 110.66,
+      "label": "Musiknyt",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Medina holder bare. Den der er fra en anden tid, og den fungerer stadig.",
+          "segment": "musik",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og apropos dansk musik: Danish Music Awards vender tilbage.",
+          "segment": "musik",
+          "start": 8.01
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nå? Jeg troede faktisk, den var død.",
+          "segment": "musik",
+          "start": 12.67
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Den har været på pause i 2025 og 2026, fordi formatet skulle udvikles. Nu kommer den igen 1. maj 2027 i Royal Arena.",
+          "segment": "musik",
+          "start": 15.4
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og på tv?",
+          "segment": "musik",
+          "start": 27.57
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "På DR, ja. Det er første gang i fem år, showet bliver vist på tv. Senest var i 2021.",
+          "segment": "musik",
+          "start": 28.96
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Redaktionschef Gustav Lützhøft siger, at dansk musik står i en ny guldalder, og at det fortjener at blive fejret.",
+          "segment": "musik",
+          "start": 37.74
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så er der dagens billetnyhed. Ukendt Kunstner udsolgte Refshaleøen på en halv time.",
+          "segment": "musik",
+          "start": 44.63
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "26.000 billetter. På tredive minutter.",
+          "segment": "musik",
+          "start": 50.9
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så nu er der en ekstrakoncert dagen før, altså 20. august 2027. Og billetsalget starter i dag klokken 10.",
+          "segment": "musik",
+          "start": 54.52
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "595 kroner. Sæt en alarm, Frederik.",
+          "segment": "musik",
+          "start": 63.54
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det vilde er, at der ifølge en kilde tæt på duoen ikke er konkrete planer om at udgive musikken.",
+          "segment": "musik",
+          "start": 67.72
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Så man kan ikke streame den. Man skal simpelthen møde op.",
+          "segment": "musik",
+          "start": 75.13
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det hele kommer i kølvandet på biograffilmen Sort, der solgte lidt over 43.000 billetter i åbningsweekenden.",
+          "segment": "musik",
+          "start": 79.23
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Kun slået af Klassefesten 4. Selvfølgelig.",
+          "segment": "musik",
+          "start": 86.96
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og en sidste: Charli XCX er på Oscar-shortlisten for 2027, i kategorien bedste originale sang.",
+          "segment": "musik",
+          "start": 91.62
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Mod blandt andre Damon Albarn og Taylor Swift. Det bliver et interessant opløb.",
+          "segment": "musik",
+          "start": 100.84
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi bliver i det danske. Her er Ukendt Kunstner med Neonlys.",
+          "segment": "musik",
+          "start": 106.18
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:1fYNJKlLilEEBAKWDKD2vC",
+      "name": "Neonlys",
+      "artist": "Ukendt Kunstner",
+      "album": "Neonlys",
+      "image": "https://i.scdn.co/image/ab67616d0000b273bbc9eaa6cc7c1cc94c8a065c",
+      "duration_ms": 187013,
+      "url": "https://open.spotify.com/track/1fYNJKlLilEEBAKWDKD2vC",
+      "kobling": "Direkte kobling til musiknyt: Ukendt Kunstner udsolgte Refshaleøen på 30 minutter og lægger en ekstrakoncert til. Alternativt Charli XCX, der netop er på Oscar-shortlisten."
+    },
+    {
+      "type": "clip",
+      "src": "clip_03.mp3",
+      "duration": 77.4,
+      "label": "Dagens lette historie · Tak for i dag",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Okay, dagens mærkeligste historie. 120 mennesker har løbet et maraton inde i et Ikea.",
+          "segment": "let",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvad? Inde i butikken?",
+          "segment": "let",
+          "start": 9.13
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Inde i butikken. I London. 34 runder gennem butikken, så var distancen i hus.",
+          "segment": "let",
+          "start": 11.1
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "34 gange forbi reolerne. Jeg bliver træt bare af at gå én runde.",
+          "segment": "let",
+          "start": 17.84
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Omkring 20 medarbejdere holdt styr på tropperne, og der var cirka 100 tilskuere, der heppede.",
+          "segment": "let",
+          "start": 24.05
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og der blev samlet ind til velgørenhed, ikke?",
+          "segment": "let",
+          "start": 30.72
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Jo, omkring 10.700 kroner. Og det regnes for verdens første Ikea-maraton.",
+          "segment": "let",
+          "start": 34.64
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Jeg håber bare, der var kødboller ved målstregen.",
+          "segment": "let",
+          "start": 41.18
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er jo den eneste rigtige energigel.",
+          "segment": "let",
+          "start": 44.37
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og det var Morgenradio for i dag. Tak fordi du var med, Frederik.",
+          "segment": "outro",
+          "start": 50.23
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Husk lyset på cyklen. Og regnjakken, selvom du ikke gider.",
+          "segment": "outro",
+          "start": 55.91
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ha! Ja. Ha' en rigtig god onsdag derude i det grå.",
+          "segment": "outro",
+          "start": 61.56
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Vi sender dig afsted med The Weeknd og Can't Feel My Face.",
+          "segment": "outro",
+          "start": 66.17
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:22VdIZQfgXJea34mQxlt81",
+      "name": "Can't Feel My Face",
+      "artist": "The Weeknd",
+      "album": "Beauty Behind The Madness",
+      "image": "https://i.scdn.co/image/ab67616d0000b2737fcead687e99583072cc217b",
+      "duration_ms": 213520,
+      "url": "https://open.spotify.com/track/22VdIZQfgXJea34mQxlt81",
+      "kobling": "Afslutter med international hiphop/R&B i lytterens smag — god energi ud af døren i gråvejret."
+    }
+  ],
+  "podcast": "podcast.mp3",
+  "podcast_duration": 659.3,
+  "sources": [
+    {
+      "segment": "nyheder",
+      "titel": "Strakspåbud i Københavns Lufthavn efter 'ubehagelige' passagerer",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/strakspaabud-i-koebenhavns-lufthavn-efter-ubehagelige-passagerer"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Historisk stor fangeudveksling: 'De kommer hjem med dybe ar på krop og sjæl'",
+      "kilde": "DR Udland",
+      "link": "https://www.dr.dk/nyheder/udland/historisk-stor-fangeudveksling-de-kommer-hjem-med-dybe-ar-paa-krop-og-sjael"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Grænsebetjent tiltales for drabet på Alex Pretti",
+      "kilde": "DR Udland",
+      "link": "https://www.dr.dk/nyheder/udland/graensebetjent-sigtes-drabet-paa-alex-pretti"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Frykter katastrofe: - Det er farlig",
+      "kilde": "Dagbladet",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxODJRSjZSQlZOandUcnIzcFNOYnRDN2dzV3FiRGZQaExZcjYxaVo5LVlRWF9LR2VURVNQbHBkWjhjZmpMZTFZYUVfT1o5d0tNajNkZ3RNZ2RGVDk1b3FadXFCdlo5eHRxdV9OQnFpaDBNUC15YXo1RlVxQU11SDA?oc=5"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Nvidia falt til årets bunnpunkt",
+      "kilde": "E24",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRFdMTm51dUJ5Z2RvUml4ZGlyb09KM01aYnFmSjZoYnlrMFJrMDhjaU1TY2NKeGEyRlBFRXlidGpacEZDQXJHM2pKMW9JRnYyNngtTFlnbDFXTlJKcl8yclNoMXFFNUVlVkx3RksxR25JanlBOHl3cmlNTUswVTBnaXlDMVRlOVYxTnlmRXEyZ0dTUQ?oc=5"
+    },
+    {
+      "segment": "sport",
+      "titel": "Danmark rejser sig efter skuffelse og sikrer ekstra EM-kamp",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/haandbold/em/danmarks-em-lejr-ramt-af-sygdom?focusId=13049995#liveblog-embed"
+    },
+    {
+      "segment": "sport",
+      "titel": "Messi vinder pris foran to tidligere Superliga-stjerner",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold"
+    },
+    {
+      "segment": "sport",
+      "titel": "Manchester City enkelt videre uten Haaland",
+      "kilde": "VG",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNFQzNElHdVVRNk5CMFdqNk1fM0FCQWlzLXg3M1pOd0dfM05CUklFblF0QkNSWUhHRVZuY2xGcEtVMzM3U1pTUU54QlNoRVctTUhYN3l6VTJlcFhrcE9wOHE0dnB2MGNzaS05VnZBcVAwSjliSFg2SDEwZTNrZjRfOA?oc=5"
+    },
+    {
+      "segment": "sport",
+      "titel": "Nadia Nadim klarmelder sig selv til afgørende Champions League-brag",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13047955#liveblog-embed"
+    },
+    {
+      "segment": "musik",
+      "titel": "Udsolgt på 30 minutter: Ukendt Kunstner annoncerer ekstrakoncert på Refshaleøen",
+      "kilde": "Soundvenue",
+      "link": "https://soundvenue.com/musik/2026/12/udsolgt-paa-30-minutter-ukendt-kunstner-annoncerer-ekstrakoncert-paa-refshaleoeen-709628"
+    },
+    {
+      "segment": "musik",
+      "titel": "Danish Music Awards vender tilbage",
+      "kilde": "Soundvenue",
+      "link": "https://soundvenue.com/musik/2026/12/danish-music-awards-vender-tilbage-709577"
+    },
+    {
+      "segment": "musik",
+      "titel": "Charli XCX Shortlisted for 2027 Oscars",
+      "kilde": "Pitchfork News",
+      "link": "https://pitchfork.com/story/charli-xcx-shortlisted-for-2027-oscars/"
+    },
+    {
+      "segment": "let",
+      "titel": "120 personer løb et maraton i Ikea",
+      "kilde": "DR Udland",
+      "link": "https://www.dr.dk/nyheder/udland/reels/120-personer-loeb-et-maraton-i-ikea"
+    }
+  ],
+  "kildestatus": {
+    "nyheder/DR Nyheder": "ok (20)",
+    "nyheder/DR Indland": "ok (20)",
+    "nyheder/DR Udland": "ok (20)",
+    "nyheder/TV 2 Nyheder": "ok (0)",
+    "nyheder/Politiken": "ok (20)",
+    "nyheder/Google News DK": "ok (30)",
+    "nyheder/Google News Tech": "ok (40)",
+    "nyheder/Google News Økonomi": "ok (40)",
+    "nyheder/Google News AI & marketing": "ok (40)",
+    "lokalt/TV 2 Østjylland": "ok (0)",
+    "lokalt/Google News Aarhus": "ok (2)",
+    "lokalt/Århus Stiftstidende": "ok (0)",
+    "sport/DR Sporten": "ok (20)",
+    "sport/TV 2 Sport": "ok (0)",
+    "sport/Bold.dk": "ok (0)",
+    "sport/Google News Fodbold": "ok (1)",
+    "sport/Google News Sport": "ok (40)",
+    "musik/GAFFA": "ok (0)",
+    "musik/Soundvenue": "ok (10)",
+    "musik/Pitchfork News": "ok (30)",
+    "musik/NME": "ok (10)",
+    "musik/Google News Musik": "ok (8)"
+  },
+  "test": false
+}

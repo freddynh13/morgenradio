@@ -1,0 +1,849 @@
+{
+  "date": "2026-12-10",
+  "dato_tekst": "torsdag den 10. december 2026",
+  "title": "TV 2's opgør med Rasmus-sagen, Nvidia-nedtur og uro i Aarhus",
+  "station": "Morgenradio",
+  "slogan": "Frederiks personlige morgen",
+  "generated_at": "2026-12-10T19:14:46+01:00",
+  "tema": "TV 2's opgør med 'Alle elsker Rasmus'-sagen og en AI-dag med Nvidia-nedtur og Anthropic-chefen som årets person — mens AGF-aftenen i Aarhus endte i uro.",
+  "items": [
+    {
+      "type": "clip",
+      "src": "clip_00.mp3",
+      "duration": 331.34,
+      "label": "God morgen + vejret · Nyhederne",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "Godmorgen, Frederik. Det er torsdag den tiende december, og du har fat i Morgenradio.",
+          "segment": "intro",
+          "start": 8.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Godmorgen. Og vi har en dag, hvor både TV 2 og Nvidia skal stå skoleret.",
+          "segment": "intro",
+          "start": 14.09
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja, TV 2 har offentliggjort undersøgelsen af Alle elsker Rasmus. Den er hård læsning.",
+          "segment": "intro",
+          "start": 20.44
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så er chefen for Anthropic kåret som årets person af Time. Det kan vi jo ikke lade ligge.",
+          "segment": "intro",
+          "start": 26.7
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Plus uro i Aarhus midtby i forbindelse med AGF og Twente. Vi tager det hele.",
+          "segment": "intro",
+          "start": 32.39
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Men først: hvordan ser det ud ude over byen?",
+          "segment": "intro",
+          "start": 37.39
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "To grader lige nu og mest klart. Men der kommer let støvregn i løbet af dagen.",
+          "segment": "intro",
+          "start": 40.73
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Mellem nul og syv grader, vind op til ni meter i sekundet. Cykelvejr, men med forbehold.",
+          "segment": "intro",
+          "start": 47.16
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Solen står op otte niogtredive og går ned kvart i fire. Så nyd lyset mens det er der.",
+          "segment": "intro",
+          "start": 54.3
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "TV 2 skriver selv, at der er sket et grundlæggende svigt i den etiske dømmekraft.",
+          "segment": "nyheder",
+          "start": 60.91
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er deres egne ord om deres eget program. Det er ikke småting.",
+          "segment": "nyheder",
+          "start": 67.37
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ifølge DR konkluderer undersøgelsen, at TV 2 på forhånd burde have indset, hvad det ville gøre ved Rasmus Wallbridge.",
+          "segment": "nyheder",
+          "start": 72.89
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Altså et langvarigt setup med omfattende vildledning og skjult kamera.",
+          "segment": "nyheder",
+          "start": 80.86
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og en urimelig psykisk belastning. Programmet blev vist den seksogtyvende oktober og fjernet igen fem dage efter.",
+          "segment": "nyheder",
+          "start": 85.96
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Han har selv udtalt sig for første gang i Genstart. Hvad siger han?",
+          "segment": "nyheder",
+          "start": 94.56
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "At han følte sig økonomisk presset til at sige ja. Han fortæller om tre hundrede tusind kroner for et ja og femogtyve tusind for et nej.",
+          "segment": "nyheder",
+          "start": 99.98
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hold da op.",
+          "segment": "nyheder",
+          "start": 110.11
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Produktionsselskabet Drive Studios siger, de er kede af, at han har fået det indtryk.",
+          "segment": "nyheder",
+          "start": 111.18
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "De forklarer, at de femogtyve tusind var for udvikling af en spillefilm, der tidligere var på bordet.",
+          "segment": "nyheder",
+          "start": 117.06
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og at der i budgettet lå et sekscifret beløb til ham, uanset om serien kom ud eller ej.",
+          "segment": "nyheder",
+          "start": 123.7
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Direktøren erkender så, at det ikke har været tydeligt nok. Det fremgår også af TV 2's undersøgelse.",
+          "segment": "nyheder",
+          "start": 130.39
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi lader den stå et øjeblik. Og så videre til noget helt andet.",
+          "segment": "nyheder",
+          "start": 137.44
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nvidia. Og her er det næsten til at få ondt i maven af tal.",
+          "segment": "nyheder",
+          "start": 141.93
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "DR beskriver det sådan, at aktieværdien steg omkring sekstusindfemhundrede milliarder kroner på dagen for Jensen Huangs comeback som topdirektør.",
+          "segment": "nyheder",
+          "start": 146.35
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "På én dag. På én mand.",
+          "segment": "nyheder",
+          "start": 156.85
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og efter to uger er den gevinst næsten væk igen. Aktien er faldet dag for dag.",
+          "segment": "nyheder",
+          "start": 159.04
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hvad er det, der trækker ned?",
+          "segment": "nyheder",
+          "start": 167.29
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Krydsforhør i den amerikanske kongres, og nye oplysninger om Nvidia-chips, der er smuglet til Kina.",
+          "segment": "nyheder",
+          "start": 169.19
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "USA har jo strenge eksportregler, fordi regnekraften ses som afgørende i kapløbet om kunstig intelligens.",
+          "segment": "nyheder",
+          "start": 175.75
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og han bliver beskyldt for at have sat den nationale sikkerhed på spil. Der er også en sag om en affære med en storkunde i Singapore.",
+          "segment": "nyheder",
+          "start": 182.98
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "DR skriver, at hukommelsen svigtede ham cirka hvert tredje minut i vidneskranken.",
+          "segment": "nyheder",
+          "start": 191.9
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "I dag skal han til endnu et krydsforhør i Washington. Denne gang bag lukkede døre i efterretningsudvalget.",
+          "segment": "nyheder",
+          "start": 197.23
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og norske medier skriver så, at Nvidia skærer i hans løn oven i det hele.",
+          "segment": "nyheder",
+          "start": 204.05
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Frederik, hvis nogen på bureauet spørger, hvorfor AI-aktierne vakler lige nu — så er det den historie.",
+          "segment": "nyheder",
+          "start": 209.6
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så er der den anden ende af AI-verdenen. Time har kåret årets person.",
+          "segment": "nyheder",
+          "start": 216.34
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Dario Amodei, direktør for Anthropic. Ham bag Claude.",
+          "segment": "nyheder",
+          "start": 222.54
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og han er kåret for at advare mod sin egen branche. Det er lidt af et paradoks.",
+          "segment": "nyheder",
+          "start": 227.21
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Han skrev i september, at vi er nødt til at sænke tempoet for, hvor hurtigt vi forbedrer AI-modellernes evner.",
+          "segment": "nyheder",
+          "start": 232.96
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Chefredaktøren skriver, at årets største historier igen og igen endte hos kunstig intelligens. Og bemærkelsesværdigt ofte hos Amodei selv.",
+          "segment": "nyheder",
+          "start": 240.32
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Tidligere år har det været Trump, Taylor Swift, Zelenskyj og Elon Musk.",
+          "segment": "nyheder",
+          "start": 251.39
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ha! Så er selskabet i hvert fald blandet.",
+          "segment": "nyheder",
+          "start": 256.56
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så noget, der også rammer tæt på skærmen. Cybertruslen mod Danmark er den mest alvorlige nogensinde.",
+          "segment": "nyheder",
+          "start": 259.82
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det siger minister for samfundssikkerhed Lisbeth Bech-Nielsen efter den årlige vurdering.",
+          "segment": "nyheder",
+          "start": 267.65
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ét niveau er ændret: truslen fra cyberterror er hævet fra ingen til minimal.",
+          "segment": "nyheder",
+          "start": 273.64
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Men cyberkriminalitet og cyberspionage ligger stadig på det højeste niveau.",
+          "segment": "nyheder",
+          "start": 279.9
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Danmark er ramt flere gange i år. Hackere har blandt andet fået adgang til CPR-oplysninger fra Københavns Universitet.",
+          "segment": "nyheder",
+          "start": 285.41
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og vurderingen peger på kunstig intelligens, kvantecomputere og angreb gennem digitale forsyningskæder.",
+          "segment": "nyheder",
+          "start": 293.4
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Regeringen vil fremlægge nye initiativer i den kommende tid.",
+          "segment": "nyheder",
+          "start": 300.2
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så en lille en til slut: Mette Frederiksen falder på Politicos magtliste.",
+          "segment": "nyheder",
+          "start": 304.51
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Sidste år var hun nummer to i Europa. I år er hun nummer ti.",
+          "segment": "nyheder",
+          "start": 310.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hvem ligger øverst?",
+          "segment": "nyheder",
+          "start": 315.28
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Zelenskyj er nummer et, så Pave Leo, og derefter Marine Le Pen.",
+          "segment": "nyheder",
+          "start": 316.75
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og begrundelsen for tiendepladsen?",
+          "segment": "nyheder",
+          "start": 322.52
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "At hun er en af få EU-ledere, der har stået imod Trump. Med henvisning til Grønland-sagen.",
+          "segment": "nyheder",
+          "start": 325.05
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "src": "clip_01.mp3",
+      "duration": 128.75,
+      "label": "Nyt fra Aarhus · Sporten",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Nå, Aarhus. Og her handler det jo om én ting lige nu.",
+          "segment": "aarhus",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "AGF mod Twente. To hold i god form, ifølge optakten.",
+          "segment": "aarhus",
+          "start": 7.79
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, og en europæisk aften i byen. Det er stadig lidt stort, det der.",
+          "segment": "aarhus",
+          "start": 12.49
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er det. Men aftenen op til endte altså ikke, som nogen havde håbet.",
+          "segment": "aarhus",
+          "start": 17.62
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nej. Og den tager vi ordentligt i sporten om lidt.",
+          "segment": "aarhus",
+          "start": 22.71
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Bor du i nærheden af Vesterbro Torv, Frederik, har du nok hørt noget af det.",
+          "segment": "aarhus",
+          "start": 27.08
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så til det, der skete i Aarhus i aftes.",
+          "segment": "sport",
+          "start": 34.73
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Østjyllands Politi oplyser, at syvogtredive er anholdt efter et sammenstød mellem AGF-fans og Twente-fans.",
+          "segment": "sport",
+          "start": 38.15
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det skete ved Hjortensgade og Vesterbro Torv. Anmeldelsen kom klokken halv elleve om aftenen.",
+          "segment": "sport",
+          "start": 45.47
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Der blev skudt med fyrværkeri og kastet med genstande. Det gik blandt andet hårdt ud over værtshuset Hjorten.",
+          "segment": "sport",
+          "start": 52.6
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "En hollandsk statsborger er sigtet for at have slået en betjent. Ingen kom umiddelbart alvorligt til skade.",
+          "segment": "sport",
+          "start": 60.07
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "En beboer fortæller til DR, at han hørte råb og så sortklædte mennesker komme løbende.",
+          "segment": "sport",
+          "start": 67.34
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Politiet fik hurtigt mange betjente derned og splittede grupperne.",
+          "segment": "sport",
+          "start": 73.28
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og AGF har fordømt det. Der vil være ekstra politi til stede omkring kampen.",
+          "segment": "sport",
+          "start": 77.48
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Okay. Og så til det, der foregik på banen.",
+          "segment": "sport",
+          "start": 83.49
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Mbappé slog Messis rekord i en vanvidshalvleg mod Arsenal. DR kalder det ligefrem det.",
+          "segment": "sport",
+          "start": 87.35
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er vildt.",
+          "segment": "sport",
+          "start": 94.04
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så Porto, der kommer tilbage og vinder stort mod Liverpool. Med Froholdt på banen.",
+          "segment": "sport",
+          "start": 95.02
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "En dansker i en comebacksejr mod Liverpool. Den tager vi gerne.",
+          "segment": "sport",
+          "start": 101.83
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og håndboldkvinderne fik perfekt start på mellemrunden ved EM.",
+          "segment": "sport",
+          "start": 106.67
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Femogtredive-niogtredive over Rumænien. Mie Højlund strålede ifølge DR's ekspert.",
+          "segment": "sport",
+          "start": 110.76
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hun og Julie Scaglione fik begge topkarakteren. Det siger lidt.",
+          "segment": "sport",
+          "start": 118.06
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi skruer ned for tempoet. Her er Kendrick Lamar og SZA med luther.",
+          "segment": "sport",
+          "start": 122.59
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:45J4avUb9Ni0bnETYaYFVJ",
+      "name": "luther (with sza)",
+      "artist": "Kendrick Lamar, SZA",
+      "album": "GNX",
+      "image": "https://i.scdn.co/image/ab67616d0000b273e2a0a166493a2bde5480a420",
+      "duration_ms": 177598,
+      "url": "https://open.spotify.com/track/45J4avUb9Ni0bnETYaYFVJ",
+      "kobling": "R&B-groove til den lune del af morgenen, og 'Snooze' passer til en torsdag, hvor sengen trækker."
+    },
+    {
+      "type": "clip",
+      "src": "clip_02.mp3",
+      "duration": 94.53,
+      "label": "Musiknyt",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Den der groove klokken halv syv om morgenen. Perfekt.",
+          "segment": "musik",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og vi bliver i musikken. Distortion har løftet sløret for de første syv navne.",
+          "segment": "musik",
+          "start": 6.32
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Allerede nu? Det er jo i juni toogtyve-syv.",
+          "segment": "musik",
+          "start": 11.52
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Fjerde og femte juni på Refshaleøen. Billetsalget er i gang.",
+          "segment": "musik",
+          "start": 14.89
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hvem er på listen?",
+          "segment": "musik",
+          "start": 19.43
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Blandt andre polske VTSS og tyske DJ Gigola. Begge kendt for højenergisk, genrebrydende techno, skriver Soundvenue.",
+          "segment": "musik",
+          "start": 21.01
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og house-produceren Chris Stassy, som mange har hørt på det nye GTA-album.",
+          "segment": "musik",
+          "start": 31.16
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Plus Silva Bumpa og Skin On Skin fra den britiske klublyd.",
+          "segment": "musik",
+          "start": 36.87
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så en AI-historie mere, men fra musikbranchen.",
+          "segment": "musik",
+          "start": 42.0
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja, technolegenden Carl Craig går med i et gruppesøgsmål mod AI-tjenesten Suno.",
+          "segment": "musik",
+          "start": 46.01
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Han er ikke alene. Jason Isbell og The Chicks er også med.",
+          "segment": "musik",
+          "start": 52.19
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Påstanden er, at platformen lader brugere kopiere kunstneres identitet og stil uden samtykke.",
+          "segment": "musik",
+          "start": 56.73
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og det er jo den diskussion, mange sidder med på arbejdet lige nu.",
+          "segment": "musik",
+          "start": 64.12
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Til sidst noget mere muntert. Taylor Swift dukkede op til en hemmelig Randy Newman-koncert i Los Angeles.",
+          "segment": "musik",
+          "start": 68.91
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og han spillede en helt ny sang. Om hende.",
+          "segment": "musik",
+          "start": 75.88
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Med en linje om, at han hørte, hun blev gift med en tight end. Og at han burde have nævnt, han selv spillede tailback.",
+          "segment": "musik",
+          "start": 78.45
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ha! Han er firs-noget og stadig helt umulig.",
+          "segment": "musik",
+          "start": 85.38
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så lad os bare tage den. Taylor Swift, Shake It Off.",
+          "segment": "musik",
+          "start": 90.26
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:0cqRj7pUJDkTCEsJkx8snD",
+      "name": "Shake It Off",
+      "artist": "Taylor Swift",
+      "album": "1989 (Deluxe)",
+      "image": "https://i.scdn.co/image/ab67616d0000b27352b2a3824413eefe9e33817a",
+      "duration_ms": 219200,
+      "url": "https://open.spotify.com/track/0cqRj7pUJDkTCEsJkx8snD",
+      "kobling": "Taylor Swift er i musiknyt, efter Randy Newman spillede en ny sang om hende til en hemmelig koncert i LA."
+    },
+    {
+      "type": "clip",
+      "src": "clip_03.mp3",
+      "duration": 77.36,
+      "label": "Dagens lette historie · Tak for i dag",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Nå. Dagens lille lyspunkt kommer fra et tårn i København.",
+          "segment": "let",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Uret på Københavns Rådhus går igen. Det har stået stille siden mandag eftermiddag.",
+          "segment": "let",
+          "start": 6.62
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så var der én mand, der klatrede op og fiksede det.",
+          "segment": "let",
+          "start": 12.02
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Finmekanikeren Lars Niemi. Noget var blevet skævt i gangværket, siger han til DR.",
+          "segment": "let",
+          "start": 16.69
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hvor lang tid tog det?",
+          "segment": "let",
+          "start": 23.69
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Tre timer. På et urværk fra nittenhundredeogtre.",
+          "segment": "let",
+          "start": 25.74
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og der findes kun to mennesker i landet med den ekspertise.",
+          "segment": "let",
+          "start": 29.81
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er lidt vildt, ikke? Hele nytårsaften hænger på to finmekanikere.",
+          "segment": "let",
+          "start": 33.82
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og han lover at kigge forbi nytårsaften og tjekke, at det kører.",
+          "segment": "let",
+          "start": 39.22
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så er den klaret. Vi kan hoppe trygt ind i det nye år.",
+          "segment": "let",
+          "start": 44.26
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og det var Morgenradio for i dag, Frederik.",
+          "segment": "outro",
+          "start": 51.38
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Husk regnjakken. Det bliver let støvregn og vind senere.",
+          "segment": "outro",
+          "start": 54.62
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og nyd de syv timers dagslys, vi får. Vi er tilbage i morgen.",
+          "segment": "outro",
+          "start": 59.42
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ha en god torsdag derude.",
+          "segment": "outro",
+          "start": 63.74
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi slutter dansk. Her er Andreas Odbjerg med ude af mine hænder.",
+          "segment": "outro",
+          "start": 65.37
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:44YfYkyZ83Ct1P75g0W84w",
+      "name": "ude af mine hænder",
+      "artist": "andreas odbjerg",
+      "album": "un hommage",
+      "image": "https://i.scdn.co/image/ab67616d0000b273bc7b4458188016423b7bef8d",
+      "duration_ms": 155290,
+      "url": "https://open.spotify.com/track/44YfYkyZ83Ct1P75g0W84w",
+      "kobling": "Dansk afslutning med energi, inden Frederik skal ud i støvregnen og på arbejde."
+    }
+  ],
+  "podcast": "podcast.mp3",
+  "podcast_duration": 644.36,
+  "sources": [
+    {
+      "segment": "nyheder",
+      "titel": "Aflønning og genbrug af lydklip: TV 2 erkender store fejl i sagen om 'Alle elsker Rasmus'",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/afloenning-og-genbrug-af-lydklip-tv-2-erkender-store-fejl-i-sagen-om-alle-elsker-rasmus"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Nvidia-aktiens vilde comeback er væk - forstå hvorfor",
+      "kilde": "DR Udland",
+      "link": "https://www.dr.dk/nyheder/penge/nvidia-aktiens-vilde-comeback-er-vaek-forstaa-hvorfor"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Magasin kårer Anthropic-direktør som årets person",
+      "kilde": "DR Nyheder",
+      "link": "https://www.dr.dk/nyheder/seneste/magasin-kaarer-anthropic-direktoer-som-aarets-person"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Minister: Cybertruslen mod Danmark er den mest alvorlige nogensinde",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/minister-cybertruslen-mod-danmark-er-den-mest-alvorlige-nogensinde"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Mette Frederiksen falder på magtliste fra internationalt medie",
+      "kilde": "DR Udland",
+      "link": "https://www.dr.dk/nyheder/udland/eu/mette-frederiksen-falder-paa-magtliste-fra-internationalt-medie"
+    },
+    {
+      "segment": "aarhus",
+      "titel": "Aarhus vs Twente-tips: Et oppgjør mellom to lag i god form.",
+      "kilde": "Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaDRBZWt0YzBLLVd3TWpLTXRsUDNtMTBoWnZCUnJZVzBGcFFGalJfRTRtTXNiSVVjLUhRb1lOX0ppbkhrWEpybHpvQjJPeHd5dmVhT2J3VC1IUWFZYVNWMjBtZ2h1dDFaNW90XzRmS1FQSG5fYmd2a3g4Vkd2djF1ZnptN0ZXQmtZaGxvUw?oc=5"
+    },
+    {
+      "segment": "sport",
+      "titel": "Mbappé slår Messis rekord i vanvidshalvleg mod Arsenal",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13011017#liveblog-embed"
+    },
+    {
+      "segment": "sport",
+      "titel": "Froholdt og Porto i stor comebacksejr mod Liverpool",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13010972#liveblog-embed"
+    },
+    {
+      "segment": "sport",
+      "titel": "37 anholdt efter voldsomt sammenstød mellem fodboldfans i aftes",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/nyheder/indland/fodboldfans-laver-haervaerk-paa-klassisk-aarhus-vaertshus-dagen-foer-opgoer"
+    },
+    {
+      "segment": "sport",
+      "titel": "KARAKTERER Højlund strålede i dansk sejr",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/haandbold/em/karakterer-hoejlund-straalede-i-dansk-sejr"
+    },
+    {
+      "segment": "musik",
+      "titel": "Her er de første syv navne til næste års Distortion",
+      "kilde": "Soundvenue",
+      "link": "https://soundvenue.com/musik/2026/12/her-er-de-foerste-syv-navne-til-naeste-aars-distortion-708697"
+    },
+    {
+      "segment": "musik",
+      "titel": "Carl Craig joins class action lawsuit against AI software Suno",
+      "kilde": "NME",
+      "link": "https://www.nme.com/news/music/carl-craig-joins-class-action-lawsuit-against-ai-software-suno-3978415"
+    },
+    {
+      "segment": "musik",
+      "titel": "Taylor Swift attends secret Randy Newman show in LA – where he debuts new song about her",
+      "kilde": "NME",
+      "link": "https://www.nme.com/news/music/taylor-swift-attends-secret-randy-newman-show-in-la-where-he-debuts-new-song-about-her-3978463"
+    },
+    {
+      "segment": "let",
+      "titel": "Uret på Københavns Rådhus går igen",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/uret-paa-koebenhavns-raadhus-gaar-igen"
+    }
+  ],
+  "kildestatus": {
+    "nyheder/DR Nyheder": "ok (20)",
+    "nyheder/DR Indland": "ok (20)",
+    "nyheder/DR Udland": "ok (20)",
+    "nyheder/TV 2 Nyheder": "ok (0)",
+    "nyheder/Politiken": "ok (20)",
+    "nyheder/Google News DK": "ok (30)",
+    "nyheder/Google News Tech": "ok (40)",
+    "nyheder/Google News Økonomi": "ok (40)",
+    "nyheder/Google News AI & marketing": "ok (40)",
+    "lokalt/TV 2 Østjylland": "ok (0)",
+    "lokalt/Google News Aarhus": "ok (2)",
+    "lokalt/Århus Stiftstidende": "ok (0)",
+    "sport/DR Sporten": "ok (20)",
+    "sport/TV 2 Sport": "ok (0)",
+    "sport/Bold.dk": "ok (0)",
+    "sport/Google News Fodbold": "ok (3)",
+    "sport/Google News Sport": "ok (40)",
+    "musik/GAFFA": "ok (0)",
+    "musik/Soundvenue": "ok (10)",
+    "musik/Pitchfork News": "ok (29)",
+    "musik/NME": "ok (10)",
+    "musik/Google News Musik": "ok (13)"
+  },
+  "test": false
+}

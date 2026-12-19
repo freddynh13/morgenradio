@@ -1,0 +1,950 @@
+{
+  "date": "2026-12-13",
+  "dato_tekst": "søndag den 13. december 2026",
+  "title": "G20 over Zoom, AGF i pokalsemifinale og dansk cross-bronze",
+  "station": "Morgenradio",
+  "slogan": "Frederiks personlige morgen",
+  "generated_at": "2026-12-13T18:46:40+01:00",
+  "tema": "Juleweekend i frostvejr med G20-diplomati om Ukraine, AGF i pokalsemifinale og dansk cross-sensation",
+  "items": [
+    {
+      "type": "clip",
+      "src": "clip_00.mp3",
+      "duration": 236.66,
+      "label": "God morgen + vejret · Nyhederne",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "God morgen, Frederik. Det er søndag den 13. december, og du har sat Morgenradio på.",
+          "segment": "intro",
+          "start": 8.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Tredje søndag i advent. Og koldt. Altså rigtig koldt.",
+          "segment": "intro",
+          "start": 13.93
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi skal tale G20 og Ukraine, Putin der deltager over Zoom.",
+          "segment": "intro",
+          "start": 18.83
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så har AGF spillet sig i pokalsemifinale. Mere om det senere.",
+          "segment": "intro",
+          "start": 24.03
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Plus en dansk cross-sensation, som jeg ærligt talt ikke så komme.",
+          "segment": "intro",
+          "start": 29.65
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ingen gjorde. Men først: vejret i Aarhus.",
+          "segment": "intro",
+          "start": 36.07
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Lige nu minus én grad og skiftende skydække. Senere bliver det overskyet.",
+          "segment": "intro",
+          "start": 39.35
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Mellem minus tre og én grad hele dagen. Så, øh, frost.",
+          "segment": "intro",
+          "start": 44.93
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Men kun fire procent risiko for nedbør, og vinden topper omkring syv meter i sekundet.",
+          "segment": "intro",
+          "start": 50.41
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Solen står først op 08:43 og er nede igen 15:43.",
+          "segment": "intro",
+          "start": 56.64
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Syv timer lys. Så hvis du skal ud på cyklen, Frederik, så tag handskerne med.",
+          "segment": "intro",
+          "start": 62.56
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi starter ved G20-topmødet i USA. Ukraine er ikke inviteret.",
+          "segment": "nyheder",
+          "start": 70.06
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Men Vladimir Putin deltager. Over Zoom, siger Trump.",
+          "segment": "nyheder",
+          "start": 76.28
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja. Og Zelenskyj skriver så på X, at Norge vil tale Ukraines sag på mødet.",
+          "segment": "nyheder",
+          "start": 80.75
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det har han aftalt med den norske statsminister, Jonas Gahr Støre.",
+          "segment": "nyheder",
+          "start": 86.35
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Han skriver, at de koordinerede inden, og at de ukrainske standpunkter bliver fremført med overbevisning.",
+          "segment": "nyheder",
+          "start": 91.26
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og det hele sker, mens de tre præsidenter drøfter mulige våbenhviler omkring jul og nytår.",
+          "segment": "nyheder",
+          "start": 98.54
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "G20 er jo verdens nitten største økonomier plus EU og Den Afrikanske Union. Det er ikke et lille rum.",
+          "segment": "nyheder",
+          "start": 104.78
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nej. Og Ukraine sidder altså udenfor. Det er DR Udland, der har det.",
+          "segment": "nyheder",
+          "start": 111.27
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og i forlængelse af det: Politiken skriver om Danmarks store satsning på luftforsvar.",
+          "segment": "nyheder",
+          "start": 116.2
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Baggrunden er, at USA har stoppet leverancen af missilskjoldet Patriot.",
+          "segment": "nyheder",
+          "start": 122.54
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så Ukraine, Danmark og andre lande er gået i gang med at udvikle deres eget system.",
+          "segment": "nyheder",
+          "start": 127.23
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Men eksperterne siger, det er lettere sagt end gjort. Blandt andet fordi en af producenterne er mistænkt for korruption.",
+          "segment": "nyheder",
+          "start": 133.73
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så det er ikke bare teknik. Det er også tillid.",
+          "segment": "nyheder",
+          "start": 141.17
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Præcis.",
+          "segment": "nyheder",
+          "start": 144.65
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Til Israel, hvor der i weekenden har været voldelige demonstrationer.",
+          "segment": "nyheder",
+          "start": 145.66
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og Benjamin Netanyahu har bakket dem op. Det kommer ikke bag på eksperterne.",
+          "segment": "nyheder",
+          "start": 149.97
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "I Politiken sammenligner en ekspert det med optakten til stormløbet mod Kongressen i USA i 2021.",
+          "segment": "nyheder",
+          "start": 155.35
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Han siger, at folk trækkes mod Netanyahu, som var han en magnet.",
+          "segment": "nyheder",
+          "start": 163.49
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så en sær en fra grænsen mellem Holland og Tyskland.",
+          "segment": "nyheder",
+          "start": 168.58
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, her fredag kørte der tog mellem Coevorden og Bad Bentheim for første gang i 87 år.",
+          "segment": "nyheder",
+          "start": 172.33
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Med pomp og pragt. Og så kom de første passagerer om bord i går.",
+          "segment": "nyheder",
+          "start": 178.98
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og dagen blev alt andet end festlig. Massive forsinkelser.",
+          "segment": "nyheder",
+          "start": 184.78
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Tysk politi mener, at ukendte gerningsmænd har saboteret tekniske installationer langs ruten.",
+          "segment": "nyheder",
+          "start": 189.7
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Tre installationer, ifølge det hollandske medie NOS. Og politiet mener, de havde indsigt i jernbanens sikkerhedssystem.",
+          "segment": "nyheder",
+          "start": 196.94
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så det er ikke tilfældigt hærværk.",
+          "segment": "nyheder",
+          "start": 205.28
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det lyder det ikke som, nej.",
+          "segment": "nyheder",
+          "start": 207.84
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og helt hjem til os: DMI advarer om isslag natten til mandag og mandag formiddag.",
+          "segment": "nyheder",
+          "start": 210.41
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "I Jylland og det vestlige Fyn. Altså isglatte veje.",
+          "segment": "nyheder",
+          "start": 216.48
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så hvis du skal på arbejde i morgen tidlig, så læg ti minutter oveni.",
+          "segment": "nyheder",
+          "start": 220.69
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og lad cyklen stå, hvis det ser spejlblankt ud.",
+          "segment": "nyheder",
+          "start": 226.14
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi skifter gear. Her er noget varme til højttalerne.",
+          "segment": "nyheder",
+          "start": 229.68
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er Gillionaire med \"Ferrari\".",
+          "segment": "nyheder",
+          "start": 233.99
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:4Xxp5lnAFlNxdsLk9oXnln",
+      "name": "Ferrari",
+      "artist": "Gillionaire",
+      "album": "Ferrari",
+      "image": "https://i.scdn.co/image/ab67616d0000b27376c29382c79a8be1f7a1cbec",
+      "duration_ms": 187647,
+      "url": "https://open.spotify.com/track/4Xxp5lnAFlNxdsLk9oXnln",
+      "kobling": "Energisk dansk opvågner til en kold søndag med sen solopgang klokken 08:43 — der skal varme i højttalerne."
+    },
+    {
+      "type": "clip",
+      "src": "clip_01.mp3",
+      "duration": 170.26,
+      "label": "Nyt fra Aarhus · Sporten",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "Den der vækker bedre end kaffe.",
+          "segment": "aarhus",
+          "start": 2.63
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Den gør. Nå, Aarhus.",
+          "segment": "aarhus",
+          "start": 4.93
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er en frostsøndag i byen, og solen kommer altså først op 08:43.",
+          "segment": "aarhus",
+          "start": 7.63
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Så julemarkedsvejr, egentlig. Overskyet, lidt under nul, næsten ingen regn.",
+          "segment": "aarhus",
+          "start": 13.32
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og vi har jo også en aarhusianer i sporten i dag.",
+          "segment": "aarhus",
+          "start": 20.04
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "To, hvis vi tæller en hel fodboldklub med.",
+          "segment": "aarhus",
+          "start": 24.31
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det gør vi. Men det venter lige lidt.",
+          "segment": "aarhus",
+          "start": 27.05
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og husk, at det bliver mørkt igen 15:43. Så hvis du skal en tur ud, Frederik, så er det midt på dagen.",
+          "segment": "aarhus",
+          "start": 30.21
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Okay, så er det nu. Pokalkvartfinaler.",
+          "segment": "sport",
+          "start": 40.09
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "AGF mod Brabrand klokken 15. Og det endte fire-nul til AGF.",
+          "segment": "sport",
+          "start": 43.9
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Samlet?",
+          "segment": "sport",
+          "start": 49.25
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Seks-to. Så Brabrands pokaleventyr stopper der.",
+          "segment": "sport",
+          "start": 50.04
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Men hold da op, hvor har de fået meget ud af den tur.",
+          "segment": "sport",
+          "start": 54.45
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, et lokalopgør i kvartfinalen. Det er jo stort for en klub som Brabrand.",
+          "segment": "sport",
+          "start": 57.84
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og AGF's sidste mål blev scoret af Frederik Emmery.",
+          "segment": "sport",
+          "start": 63.34
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Som siger om sin signaturscoring, at den bliver han aldrig træt af. Det er DR Sporten.",
+          "segment": "sport",
+          "start": 67.66
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og den anden kvartfinale?",
+          "segment": "sport",
+          "start": 74.17
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "FC Midtjylland mod FC København klokken 18. Midtjylland vandt det første opgør to-nul.",
+          "segment": "sport",
+          "start": 76.29
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så de har et forspring med ind.",
+          "segment": "sport",
+          "start": 82.92
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "De moser videre, som DR skriver. Men to-nul er ikke afgjort mod FCK.",
+          "segment": "sport",
+          "start": 85.15
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nej. Og så er der løb. Dansk cross-landshold ved EM.",
+          "segment": "sport",
+          "start": 91.78
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Bronze i mixed stafetten. Første danske seniormedalje ved EM i cross i 29 år.",
+          "segment": "sport",
+          "start": 96.08
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Niogtyve år. Det er vildt.",
+          "segment": "sport",
+          "start": 101.8
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "DR Sporten kalder det simpelthen sensationelt.",
+          "segment": "sport",
+          "start": 104.73
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvem løb?",
+          "segment": "sport",
+          "start": 108.16
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Christoffer Frost Johansen lagde ud. Så udbyggede Juliane Falsig Hvid og Annemarie Nissen føringen.",
+          "segment": "sport",
+          "start": 109.73
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og hvem bragte den hjem?",
+          "segment": "sport",
+          "start": 116.87
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Gustav Bendsen kørte bronzen i hus på sidste tur.",
+          "segment": "sport",
+          "start": 118.72
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er sådan en, man lige deler med nogen i dag.",
+          "segment": "sport",
+          "start": 122.78
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så er der badminton. Anders Antonsen vandt sæsonfinalen i Kina.",
+          "segment": "sport",
+          "start": 126.15
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Aarhusianeren.",
+          "segment": "sport",
+          "start": 131.08
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Niogtyve år gammel. Han slog indoneseren Alwi Farhan enogtyve-ni, enogtyve-ni i finalen.",
+          "segment": "sport",
+          "start": 132.37
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er ikke en finale. Det er en overhaling.",
+          "segment": "sport",
+          "start": 139.15
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og præmien er omkring to millioner kroner. Den største i sportens historie, skriver DR.",
+          "segment": "sport",
+          "start": 142.45
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hold da op.",
+          "segment": "sport",
+          "start": 149.01
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og han rykker op som nummer et på verdensranglisten, når den bliver opdateret. Det har han aldrig været før.",
+          "segment": "sport",
+          "start": 150.2
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og det var tæt på, han slet ikke nåede semifinalen.",
+          "segment": "sport",
+          "start": 156.71
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nærmest mirakuløst, står der. Men han forvaltede sit held ret godt.",
+          "segment": "sport",
+          "start": 161.15
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi holder tempoet. Her er The Weeknd med \"Save Your Tears\".",
+          "segment": "sport",
+          "start": 165.79
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:5QO79kh1waicV47BqGRL3g",
+      "name": "Save Your Tears",
+      "artist": "The Weeknd",
+      "album": "After Hours",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738863bc11d2aa12b54f5aeb36",
+      "duration_ms": 215626,
+      "url": "https://open.spotify.com/track/5QO79kh1waicV47BqGRL3g",
+      "kobling": "International hitpuls efter nyhederne — holder tempoet oppe uden at blive tung."
+    },
+    {
+      "type": "clip",
+      "src": "clip_02.mp3",
+      "duration": 104.36,
+      "label": "Musiknyt",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Den der har jo bare ikke ældes en dag.",
+          "segment": "musik",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nej. Og så til musiknyt, hvor Soundvenue har lavet årets liste.",
+          "segment": "musik",
+          "start": 5.0
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "De tyve bedste internationale album i 2026. Og den er ret bredt skruet sammen.",
+          "segment": "musik",
+          "start": 10.89
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvem ligger i bunden af top tyve?",
+          "segment": "musik",
+          "start": 17.33
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Westside Cowboy som nummer tyve. Britisk indierock, der efter sigende startede som en joke.",
+          "segment": "musik",
+          "start": 19.74
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ha! Og så endte de på listen alligevel.",
+          "segment": "musik",
+          "start": 26.56
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja. Og Mitski er nummer nitten med et album, hun lavede isoleret i et hus med sine katte.",
+          "segment": "musik",
+          "start": 29.48
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det lyder faktisk meget rart lige nu.",
+          "segment": "musik",
+          "start": 36.87
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Raye ligger som nummer atten. Soundvenue kalder det fem kvarter hjertesorg og jazzhænder.",
+          "segment": "musik",
+          "start": 39.66
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så skal man have tid.",
+          "segment": "musik",
+          "start": 46.04
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så Kelela på syttende og Bladee på sekstende. Svenskeren er stadig spændende efter tolv år.",
+          "segment": "musik",
+          "start": 48.0
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Men dagens egentlige nyhed er Charli XCX.",
+          "segment": "musik",
+          "start": 55.37
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hun tager pause. Det skriver norske Nettavisen.",
+          "segment": "musik",
+          "start": 60.17
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvor lang pause?",
+          "segment": "musik",
+          "start": 64.35
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det står der ikke noget nærmere om. Så vi lader være med at gætte.",
+          "segment": "musik",
+          "start": 65.86
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Fair nok. Og så var der Slayyyter i amerikansk tv i nat.",
+          "segment": "musik",
+          "start": 70.44
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Debut på Saturday Night Live. Hun spillede \"Brand New Chanel$\" og \"Crank\".",
+          "segment": "musik",
+          "start": 75.14
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og hun var med i en julesketch, skriver NME. Robert De Niro var vært.",
+          "segment": "musik",
+          "start": 81.39
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og ifølge Pitchfork var Mick Jagger med i samme afsnit. Klædt ud som Jomfru Maria.",
+          "segment": "musik",
+          "start": 86.53
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nej, seriøst?",
+          "segment": "musik",
+          "start": 92.5
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Helt seriøst. Jeg har heller ikke mere at sige til det.",
+          "segment": "musik",
+          "start": 94.84
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så lad os spille lidt Charli, mens vi har hende. Det er \"Boom Clap\".",
+          "segment": "musik",
+          "start": 98.78
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:094RugjgLW6CdPLOJctBZ3",
+      "name": "Boom Clap",
+      "artist": "Charli xcx",
+      "album": "SUCKER",
+      "image": "https://i.scdn.co/image/ab67616d0000b27379e8bc472031b01f90891a1a",
+      "duration_ms": 169866,
+      "url": "https://open.spotify.com/track/094RugjgLW6CdPLOJctBZ3",
+      "kobling": "Kobler direkte til musiknyt om at Charli XCX tager pause — og alternativt Slayyyters SNL-debut."
+    },
+    {
+      "type": "clip",
+      "src": "clip_03.mp3",
+      "duration": 104.67,
+      "label": "Dagens lette historie · Tak for i dag",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Dagens lette historie handler om kampfly.",
+          "segment": "let",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det lyder ikke umiddelbart let.",
+          "segment": "let",
+          "start": 5.4
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nej, men hør her. I morgen flyver svenske kampfly i juletræsformation.",
+          "segment": "let",
+          "start": 7.31
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Juletræsformation?",
+          "segment": "let",
+          "start": 12.31
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja. Og det danske forsvar er med, med F-35-fly, sammen med de svenske Gripen-fly.",
+          "segment": "let",
+          "start": 14.2
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvor kan man se dem?",
+          "segment": "let",
+          "start": 21.79
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ruten starter i Østersøen. Så over Bornholm omkring Rønne klokken 13:26, hvis vejret tillader det.",
+          "segment": "let",
+          "start": 23.27
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og videre?",
+          "segment": "let",
+          "start": 30.26
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Over Sydsverige, forbi Stevns omkring 13:42, en tur rundt om Køge Bugt.",
+          "segment": "let",
+          "start": 31.13
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så København?",
+          "segment": "let",
+          "start": 36.99
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Over Kastellet omkring 13:49, og så ender de ved Helsingør 13:54.",
+          "segment": "let",
+          "start": 38.46
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så Aarhus får ikke noget juletræ i luften i år.",
+          "segment": "let",
+          "start": 44.85
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nej. Vi må nøjes med dem på torvet.",
+          "segment": "let",
+          "start": 48.47
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og det er altså en årlig tradition i det svenske forsvar, skriver Forsvaret på Facebook.",
+          "segment": "let",
+          "start": 51.69
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "De kalder det både en julemarkering og en god øvelse i en kompleks flyoperation.",
+          "segment": "let",
+          "start": 58.04
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Begge dele på én gang. Det er effektivt.",
+          "segment": "let",
+          "start": 63.12
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og dermed er vi ved vejs ende, Frederik.",
+          "segment": "outro",
+          "start": 69.18
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Husk nu frosten. Minus tre til én grad, og isslag i morgen tidlig.",
+          "segment": "outro",
+          "start": 72.16
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og AGF er i pokalsemifinalen. Det er en fin søndag at vågne op til.",
+          "segment": "outro",
+          "start": 77.39
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og en bronzemedalje i cross efter niogtyve år. Det bliver svært at toppe.",
+          "segment": "outro",
+          "start": 82.74
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Tak fordi du lyttede med. Hav en rigtig god tredje søndag i advent.",
+          "segment": "outro",
+          "start": 88.79
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Vi slutter dansk og lidt blødt. Det er Hjalmer med \"Voksen\".",
+          "segment": "outro",
+          "start": 93.25
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:53jXRnb1DFknbia3gyuvnD",
+      "name": "Voksen",
+      "artist": "Hjalmer",
+      "album": "Tændstikmand",
+      "image": "https://i.scdn.co/image/ab67616d0000b273db42504b97d8eb6caf122e74",
+      "duration_ms": 151250,
+      "url": "https://open.spotify.com/track/53jXRnb1DFknbia3gyuvnD",
+      "kobling": "Dansk afrunding der løfter stemningen på en grå frostdag med overskyet himmel og minusgrader i Aarhus."
+    }
+  ],
+  "podcast": "podcast.mp3",
+  "podcast_duration": 628.33,
+  "sources": [
+    {
+      "segment": "nyheder",
+      "titel": "Trump: Putin deltager i G20-topmødet over Zoom",
+      "kilde": "DR Udland",
+      "link": "https://www.dr.dk/nyheder/udland/trump-putin-deltager-i-g20-topmoedet-over-zoom"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "»Folk trækkes mod Netanyahu, som var han en magnet«",
+      "kilde": "Politiken",
+      "link": "https://politiken.dk/internationalt/art11097130/%C2%BBFolk-tr%C3%A6kkes-mod-Netanyahu-som-var-han-en-magnet%C2%AB"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Et lyserødt missil fra en korruptionsmistænkt våbenproducent er en del af Danmarks store satsning",
+      "kilde": "Politiken",
+      "link": "https://politiken.dk/danmark/art11090350/Et-lyser%C3%B8dt-missil-fra-en-korruptionsmist%C3%A6nkt-v%C3%A5benproducent-er-en-del-af-Danmarks-store-satsning"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Efterforsker mulig sabotage mod ny togrute mellem Holland og Tyskland",
+      "kilde": "DR Nyheder",
+      "link": "https://www.dr.dk/nyheder/seneste/efterforsker-mulig-sabotage-mod-ny-togrute-mellem-holland-og-tyskland"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Isslag kan mandag give glatte veje i Jylland og på Vestfyn",
+      "kilde": "Politiken",
+      "link": "https://politiken.dk/danmark/art11097089/Isslag-kan-mandag-give-glatte-veje-i-Jylland-og-p%C3%A5-Vestfyn"
+    },
+    {
+      "segment": "sport",
+      "titel": "Brabrands pokaleventyr slutter med stort nederlag mod AGF",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13036650#liveblog-embed"
+    },
+    {
+      "segment": "sport",
+      "titel": "FC Midtjylland moser videre mod FCK",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/fodbold/pokalturneringen/kan-pokaldraeberne-fra-brabrand-sende-storebror-ud-i-moerket"
+    },
+    {
+      "segment": "sport",
+      "titel": "'Sensationelt': Danmark vinder første medalje i 29 år ved EM i cross",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/atletik/sensationelt-danmark-vinder-foerste-medalje-i-29-aar-i-em-cross"
+    },
+    {
+      "segment": "sport",
+      "titel": "Antonsen vinder sæsonfinalen og rekordstor præmiesum",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/badminton/antonsen-dyster-om-titlen-ved-saesonfinalen"
+    },
+    {
+      "segment": "musik",
+      "titel": "De 20 bedste internationale album i 2026",
+      "kilde": "Soundvenue",
+      "link": "https://soundvenue.com/musik/2026/12/de-20-bedste-internationale-album-i-2026-708020"
+    },
+    {
+      "segment": "musik",
+      "titel": "Charli XCX tar pause",
+      "kilde": "Nettavisen",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3VC1iQmVTVE13RkVYM3BOWFZ2SUsxN2tMcjBmektISVRmNEZMTWw5c1pIX2Fid3BhVGgxdXNwcnF0Zk9sWkRxTGk3RF9DSlQ1NGFadHlRXzQ2dGZ4NWhlNnItR0xRY1NiNUZfdHdkU3kxTUhudVIzNQ?oc=5"
+    },
+    {
+      "segment": "musik",
+      "titel": "Watch Slayyyter play ‘Brand New Chanel$’ and ‘Crank’ on ‘Saturday Night Live’ debut",
+      "kilde": "NME",
+      "link": "https://www.nme.com/news/music/watch-slayyyter-play-brand-new-chanel-and-crank-on-saturday-night-live-debut-3978713"
+    },
+    {
+      "segment": "let",
+      "titel": "I morgen flyver kampfly i juletræsformation",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/i-morgen-flyver-kampfly-i-juletraesformation"
+    }
+  ],
+  "kildestatus": {
+    "nyheder/DR Nyheder": "ok (20)",
+    "nyheder/DR Indland": "ok (20)",
+    "nyheder/DR Udland": "ok (20)",
+    "nyheder/TV 2 Nyheder": "FEJL (HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?)",
+    "nyheder/Politiken": "ok (20)",
+    "nyheder/Google News DK": "ok (30)",
+    "nyheder/Google News Tech": "ok (40)",
+    "nyheder/Google News Økonomi": "ok (40)",
+    "nyheder/Google News AI & marketing": "ok (40)",
+    "lokalt/TV 2 Østjylland": "ok (0)",
+    "lokalt/Google News Aarhus": "ok (0)",
+    "lokalt/Århus Stiftstidende": "ok (0)",
+    "sport/DR Sporten": "ok (20)",
+    "sport/TV 2 Sport": "ok (0)",
+    "sport/Bold.dk": "ok (0)",
+    "sport/Google News Fodbold": "ok (9)",
+    "sport/Google News Sport": "ok (40)",
+    "musik/GAFFA": "ok (0)",
+    "musik/Soundvenue": "ok (10)",
+    "musik/Pitchfork News": "ok (30)",
+    "musik/NME": "ok (10)",
+    "musik/Google News Musik": "ok (11)"
+  },
+  "test": false
+}

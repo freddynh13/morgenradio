@@ -1,0 +1,956 @@
+{
+  "date": "2026-12-14",
+  "dato_tekst": "mandag den 14. december 2026",
+  "title": "Gråvejrsmandag i Aarhus: Meta i modvind, hackerrazzia og EM-nerver",
+  "station": "Morgenradio",
+  "slogan": "Frederiks personlige morgen",
+  "generated_at": "2026-12-14T20:19:34+01:00",
+  "tema": "Gråvejrsmandag i Aarhus med Meta i problemer, russisk hacker-razzia og dansk EM-nervepirring i håndbolden",
+  "items": [
+    {
+      "type": "clip",
+      "src": "clip_00.mp3",
+      "duration": 312.35,
+      "label": "God morgen + vejret · Nyhederne",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "God morgen, Frederik! Det er mandag den fjortende december, og du er landet i Morgenradio.",
+          "segment": "intro",
+          "start": 8.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Godmorgen. Og hvor er det bare mandag udenfor.",
+          "segment": "intro",
+          "start": 14.74
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi skal om lidt tale om en stor international politiaktion mod en russisk hackergruppe.",
+          "segment": "intro",
+          "start": 17.98
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og Meta. Som både er nede og i modvind på samme tid.",
+          "segment": "intro",
+          "start": 24.34
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Plus håndbold-EM, hvor de danske kvinder er på en lidt vild opgave.",
+          "segment": "intro",
+          "start": 29.64
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Men først: vejret. Og nej, det er ikke godt.",
+          "segment": "intro",
+          "start": 34.28
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Tre grader i Aarhus lige nu og kraftig støvregn. Sådan rigtig våd-i-ansigtet-regn.",
+          "segment": "intro",
+          "start": 38.38
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Den slags der ikke ser slem ud fra vinduet.",
+          "segment": "intro",
+          "start": 45.3
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nej, præcis. I løbet af dagen let regn, mellem minus en og fire grader, og hundrede procent risiko for nedbør.",
+          "segment": "intro",
+          "start": 49.13
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hundrede. Ikke nioghalvfems.",
+          "segment": "intro",
+          "start": 57.01
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vind op til syv meter i sekundet. Og solen står først op otteogfyrre… nej, otte fireogfyrre.",
+          "segment": "intro",
+          "start": 59.4
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og ned igen femten treogfyrre. Frederik, tag lyset på cyklen. Begge ender.",
+          "segment": "intro",
+          "start": 66.95
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi starter med en ret stor sag. Interpol har stået i spidsen for en aktion mod den russiske hackergruppe Akira.",
+          "segment": "nyheder",
+          "start": 74.25
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Tretten lande var med. Det skriver Europol i en pressemeddelelse.",
+          "segment": "nyheder",
+          "start": 82.06
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og de har beslaglagt mere end trehundrede og tredive servere og domæner.",
+          "segment": "nyheder",
+          "start": 86.58
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "En person er anholdt i Rumænien. Og så er der taget et større beløb i kryptovaluta.",
+          "segment": "nyheder",
+          "start": 92.77
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Gruppen er mistænkt for at have afpresset virksomheder og myndigheder for mere end to en halv milliard kroner på verdensplan.",
+          "segment": "nyheder",
+          "start": 100.33
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Via ransomware. Altså hvor man låser folks systemer og kræver penge for at låse op igen.",
+          "segment": "nyheder",
+          "start": 107.9
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og det rammer jo ikke bare store koncerner. Det rammer helt almindelige arbejdspladser.",
+          "segment": "nyheder",
+          "start": 114.44
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det gør det. Så det her er en god dag for politiet.",
+          "segment": "nyheder",
+          "start": 120.15
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så til noget der ligger tættere på skærmen foran dig. Metas nye AI-agent, Muse.",
+          "segment": "nyheder",
+          "start": 123.61
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Den der kan planlægge din ferie, handle på nettet og svare på dine mails.",
+          "segment": "nyheder",
+          "start": 129.76
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja, en personlig assistent, der udfører opgaver for dig. Men den skal have adgang til rigtig mange personlige oplysninger.",
+          "segment": "nyheder",
+          "start": 134.97
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og organisationen Digitalt Ansvar vil have den sat på pause. Direktøren Ask Hesby Holm siger til P1 Morgen, at det er lidt som at introducere en bil uden at lave en crashtest.",
+          "segment": "nyheder",
+          "start": 142.45
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "God sammenligning, faktisk.",
+          "segment": "nyheder",
+          "start": 154.61
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Deres pointe er, at det ikke er testet grundigt nok, om den overholder GDPR.",
+          "segment": "nyheder",
+          "start": 157.04
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Men EU-parlamentariker Christel Schaldemose vil ikke gå hele vejen. Adspurgt om den bør sættes på pause siger hun: måske, måske ikke.",
+          "segment": "nyheder",
+          "start": 162.4
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hun peger på, at Meta jo allerede er underlagt EU-lovgivning. Både AI-loven, loven om digitale tjenester og GDPR.",
+          "segment": "nyheder",
+          "start": 171.98
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Men hun bliver spurgt, om hun selv ville hente den. Og der er hun ret klar.",
+          "segment": "nyheder",
+          "start": 180.81
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hvad siger hun?",
+          "segment": "nyheder",
+          "start": 185.92
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Under ingen omstændigheder. Hun har ikke tillid til Meta og deres univers, siger hun.",
+          "segment": "nyheder",
+          "start": 187.36
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hold da op.",
+          "segment": "nyheder",
+          "start": 192.39
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hun vil bede EU-Kommissionen om at kigge nærmere på Muse. DR skriver, at P1 Morgen har kontaktet Meta, men de er ikke vendt tilbage.",
+          "segment": "nyheder",
+          "start": 193.83
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Frederik, det her er nok en du skal have styr på inden første møde i dag.",
+          "segment": "nyheder",
+          "start": 203.04
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og mens vi er ved Meta: Facebook og Instagram var nede i går.",
+          "segment": "nyheder",
+          "start": 207.61
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Tusindvis meldte om problemer, ifølge blandt andre NRK og Dagbladet.",
+          "segment": "nyheder",
+          "start": 212.4
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Men det er løst igen nu.",
+          "segment": "nyheder",
+          "start": 218.12
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Godt. Så kan annoncerne køre videre.",
+          "segment": "nyheder",
+          "start": 220.53
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så noget fra pengepungen. Ny analyse fra Konkurrence- og Forbrugerstyrelsen om fødevarepriserne.",
+          "segment": "nyheder",
+          "start": 223.25
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og konklusionen er, at konkurrencen mellem dagligvarekæderne faktisk fungerer fint.",
+          "segment": "nyheder",
+          "start": 231.07
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er stigende udgifter til energi, råvarer og foder, der forklarer en væsentlig del af prisstigningerne.",
+          "segment": "nyheder",
+          "start": 236.9
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Priserne er steget syvogtyve procent på fem år. Ti procentpoint mere end forbrugerpriserne samlet.",
+          "segment": "nyheder",
+          "start": 244.24
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Men det meste af stigningen skete fra slutningen af enogtyve til midten af treogtyve.",
+          "segment": "nyheder",
+          "start": 252.06
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og det seneste år er priserne faktisk faldet lidt.",
+          "segment": "nyheder",
+          "start": 258.02
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi ligger også lidt under gennemsnittet, når man sammenligner med syv andre EU-lande.",
+          "segment": "nyheder",
+          "start": 262.24
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Erhvervsminister Martin Lidegaard kalder det stof til eftertanke. Og nævner, at momsen på frugt og grønt bliver fjernet.",
+          "segment": "nyheder",
+          "start": 267.91
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Danskerne bruger omkring hundrede og femogtredive milliarder kroner på mad om året. Godt ti procent af husstandens forbrug.",
+          "segment": "nyheder",
+          "start": 277.25
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og til sidst kort: Politiken skriver i en analyse, at afstanden mellem Europa og Trump-regeringen blev endnu tydeligere i går.",
+          "segment": "nyheder",
+          "start": 286.19
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Europa diskuterer, om russere skal nægtes adgang til EU. Imens har Trump lukket Putin ind i den diplomatiske varme.",
+          "segment": "nyheder",
+          "start": 295.5
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "To meget forskellige kurser.",
+          "segment": "nyheder",
+          "start": 303.53
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi skifter gear. Her er noget til at få hul på mandagen — Scarlet Pleasure og Windy.",
+          "segment": "nyheder",
+          "start": 306.01
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:6xraWJ8FdIJ8c8HpwXhNgs",
+      "name": "Windy",
+      "artist": "Scarlet Pleasure",
+      "album": "Mirage",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739445e16ada7f288e50b90dd3",
+      "duration_ms": 205951,
+      "url": "https://open.spotify.com/track/6xraWJ8FdIJ8c8HpwXhNgs",
+      "kobling": "Kraftig støvregn, 3 grader og solopgang først 08:44 — der skal et vågent, uptempo dansk nummer til at sparke mørket væk."
+    },
+    {
+      "type": "clip",
+      "src": "clip_01.mp3",
+      "duration": 162.19,
+      "label": "Nyt fra Aarhus · Sporten",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Den der sang kan altså godt sparke en mørk morgen i gang.",
+          "segment": "aarhus",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Den kan. Og den er lidt nødvendig, når solen først dukker op kvart i ni.",
+          "segment": "aarhus",
+          "start": 6.03
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Altså, vi har reelt syv timer lys i dag. Det er ikke meget.",
+          "segment": "aarhus",
+          "start": 11.05
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og en stor del af dem bliver grå. Så hvis du cykler ind gennem byen i dag, Frederik, så regn med at blive våd.",
+          "segment": "aarhus",
+          "start": 15.17
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Støvregn er den værste slags. Den sniger sig ind.",
+          "segment": "aarhus",
+          "start": 23.05
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Men juleugen er jo i gang i byen. Og der er noget hyggeligt ved mørket, når det er oplyst.",
+          "segment": "aarhus",
+          "start": 27.76
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Der er. Og så er det den sidste rigtige arbejdsuge for mange.",
+          "segment": "aarhus",
+          "start": 35.7
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja, det er nu deadlines bliver rykket til januar.",
+          "segment": "aarhus",
+          "start": 40.45
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er den mest danske tradition vi har.",
+          "segment": "aarhus",
+          "start": 44.24
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Sport. Og der er EM i håndbold for kvinder lige nu.",
+          "segment": "sport",
+          "start": 49.28
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, og Danmark har et skidt resultat med sig fra en gyserkamp. Det betyder, at de er nødt til at hente point mod Ungarn.",
+          "segment": "sport",
+          "start": 54.15
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så det er alvor allerede nu?",
+          "segment": "sport",
+          "start": 61.79
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er det. Og husk, holdet har taget sølv ved de to seneste EM-slutrunder. Forventningerne er høje.",
+          "segment": "sport",
+          "start": 64.13
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Slutrunden foregår i Polen, Rumænien, Slovakiet, Tjekkiet og Tyrkiet. Danmark spiller indledende runde i Tyrkiet.",
+          "segment": "sport",
+          "start": 69.61
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så er der programmet. Som spillerne altså råber op om.",
+          "segment": "sport",
+          "start": 78.69
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Fortæl.",
+          "segment": "sport",
+          "start": 81.82
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "De møder Ungarn i dag klokken halv seks. Og så står de over for Montenegro i morgen klokken otte om aftenen.",
+          "segment": "sport",
+          "start": 82.57
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "To kampe på under et døgn?",
+          "segment": "sport",
+          "start": 90.44
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Præcis. Spillerne kalder det sindssygt hårdt, skriver DR. Og landstræneren havde også gerne set et mere optimalt program.",
+          "segment": "sport",
+          "start": 92.78
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det lyder heller ikke rimeligt på topniveau.",
+          "segment": "sport",
+          "start": 102.17
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nej. Kampen mod Ungarn kan følges på P4 og i DR's liveblog.",
+          "segment": "sport",
+          "start": 105.13
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så er der fodbold. Noget om Antonio Nusa?",
+          "segment": "sport",
+          "start": 111.26
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, norske medier kører den hårdt. TV 2 skriver, at han ligger højt på listen hos en gigantklub.",
+          "segment": "sport",
+          "start": 114.81
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvem taler de om?",
+          "segment": "sport",
+          "start": 122.53
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Sky Sports skriver, at Arsenal trapper jagten op. Og NRK spår, at han kan knuse den norske transferrekord.",
+          "segment": "sport",
+          "start": 124.0
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er vildt.",
+          "segment": "sport",
+          "start": 132.28
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så Manchester United. Der er nogen, der mener, de styrer mod nedrykning.",
+          "segment": "sport",
+          "start": 133.66
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nej, seriøst?",
+          "segment": "sport",
+          "start": 137.95
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nettavisen og VG skriver om det. Og Rooney er nådesløs: mange af dem er simpelthen ikke gode nok, siger han.",
+          "segment": "sport",
+          "start": 140.31
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Av. Det er en hård dom fra en klublegende.",
+          "segment": "sport",
+          "start": 149.74
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er det. Men det er også december, og så bliver alting lidt større.",
+          "segment": "sport",
+          "start": 153.03
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi lader lige nerverne falde. Her er Rasmus Seebach med Natteravn.",
+          "segment": "sport",
+          "start": 157.3
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:2539KcLV6WkgGdNkkrpGMi",
+      "name": "Natteravn",
+      "artist": "Rasmus Seebach",
+      "album": "Rasmus Seebach",
+      "image": "https://i.scdn.co/image/ab67616d0000b273eb04813d22da3c9a31763c21",
+      "duration_ms": 239346,
+      "url": "https://open.spotify.com/track/2539KcLV6WkgGdNkkrpGMi",
+      "kobling": "Internationalt hit med glimt i øjet efter en tung nyhedsblok om hackere og Meta-nedbrud."
+    },
+    {
+      "type": "clip",
+      "src": "clip_02.mp3",
+      "duration": 107.3,
+      "label": "Musiknyt",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Seebach klokken halv otte. Det er sådan en blød landing.",
+          "segment": "musik",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og nu musiknyt. Chance the Rapper kommer til København.",
+          "segment": "musik",
+          "start": 7.16
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja! Det er en jubilæumsturné, der fejrer ti år med mixtapet Coloring Book.",
+          "segment": "musik",
+          "start": 11.39
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Han spiller i K.B. Hallen den syvende maj næste år. Det skriver Soundvenue.",
+          "segment": "musik",
+          "start": 17.42
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og det er hans første headliner-turné i Europa i ti år. Første gang i Danmark siden toogtyve.",
+          "segment": "musik",
+          "start": 22.84
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Billetter koster firehundrede og tyve kroner, og salget starter den attende december klokken ti.",
+          "segment": "musik",
+          "start": 29.46
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Sæt en kalenderpåmindelse, Frederik.",
+          "segment": "musik",
+          "start": 36.01
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Han har ellers haft nogle turbulente år, ikke?",
+          "segment": "musik",
+          "start": 38.75
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Jo. Debutalbummet The Big Day blev kørt grundigt over. Men comebacket sidste år med Star Line var overbevisende, skriver de.",
+          "segment": "musik",
+          "start": 41.96
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så respekten er genoprettet.",
+          "segment": "musik",
+          "start": 50.44
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det mener Soundvenues anmelder i hvert fald.",
+          "segment": "musik",
+          "start": 53.15
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så en anden: Charli XCX holder pause fra solomusikken næste år.",
+          "segment": "musik",
+          "start": 56.03
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Efter to album på ét år. Hun skriver på sin Substack, at hun i stedet vil skrive og producere for andre.",
+          "segment": "musik",
+          "start": 60.91
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hun nævner samarbejdet med Troye Sivan og en remix med Madonna som inspiration.",
+          "segment": "musik",
+          "start": 68.52
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og hun siger, at hun er forelsket i musik igen. Og at det ikke er løgn denne gang.",
+          "segment": "musik",
+          "start": 74.3
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ha! Den har vi hørt før.",
+          "segment": "musik",
+          "start": 79.18
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Soundvenue har i øvrigt kåret de tyve bedste danske sange i tooghalvtreds… undskyld, i toogtyvehundrede og seksogtyve.",
+          "segment": "musik",
+          "start": 81.57
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "I år, ja.",
+          "segment": "musik",
+          "start": 90.53
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Der er Jada, Iceage, Annika og Jonas Bjerre fra Mew med en dansk-koreansk duet. God liste til cykelturen.",
+          "segment": "musik",
+          "start": 91.78
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Men nu tager vi lige Chance. Her er No Problem med Lil Wayne og 2 Chainz.",
+          "segment": "musik",
+          "start": 100.88
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:0v9Wz8o0BT8DU38R4ddjeH",
+      "name": "No Problem (feat. Lil Wayne & 2 Chainz)",
+      "artist": "Chance the Rapper, Lil Wayne, 2 Chainz",
+      "album": "Coloring Book",
+      "image": "https://i.scdn.co/image/ab67616d0000b2731e4ed4162e520e33be0bf3b0",
+      "duration_ms": 304606,
+      "url": "https://open.spotify.com/track/0v9Wz8o0BT8DU38R4ddjeH",
+      "kobling": "Direkte kobling til musiknyt: Chance the Rapper har netop annonceret stor jubilæumskoncert i København."
+    },
+    {
+      "type": "clip",
+      "src": "clip_03.mp3",
+      "duration": 105.52,
+      "label": "Dagens lette historie · Tak for i dag",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så har vi en historie fra Aalborg, som jeg synes er ret skøn.",
+          "segment": "let",
+          "start": 2.63
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Lad høre.",
+          "segment": "let",
+          "start": 8.04
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Byens julemand, som i virkeligheden hedder Peter Gislev, mistede sin julering.",
+          "segment": "let",
+          "start": 8.76
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "En julering?",
+          "segment": "let",
+          "start": 13.79
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja, en tung guldfarvet ring, han har fået på en julemandsskole i USA for mange år siden.",
+          "segment": "let",
+          "start": 15.05
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Der findes julemandsskoler. Selvfølgelig gør der det.",
+          "segment": "let",
+          "start": 21.27
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Han siger til DR, at når børnene ser ringen, så ved de, at det er den rigtige julemand.",
+          "segment": "let",
+          "start": 24.89
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Okay, så den var væk i to døgn?",
+          "segment": "let",
+          "start": 30.92
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Forsvandt lørdag eftermiddag på julemarkedet. Og han søgte hjælp fra nær og fjern.",
+          "segment": "let",
+          "start": 33.45
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og hvor lå den så?",
+          "segment": "let",
+          "start": 39.79
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Under hans egen stol. I hans egen hytte.",
+          "segment": "let",
+          "start": 41.44
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ha! Selvfølgelig.",
+          "segment": "let",
+          "start": 44.54
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det var Ole fra churrosboden, der fik øje på den. Ole Park hedder han.",
+          "segment": "let",
+          "start": 46.18
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og hvad siger Ole?",
+          "segment": "let",
+          "start": 49.74
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "At han havde været meget opmærksom på det. For han havde hørt, at julen var i fare for alle Aalborgs børn.",
+          "segment": "let",
+          "start": 51.29
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er jo et pres at gå rundt med.",
+          "segment": "let",
+          "start": 59.28
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Julemanden siger selv: julen er reddet, og humøret er i top igen.",
+          "segment": "let",
+          "start": 61.87
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ole fortjener en stor julegave. Og gerne churros til hele byen.",
+          "segment": "let",
+          "start": 67.03
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og det var Morgenradio for i dag, Frederik.",
+          "segment": "outro",
+          "start": 74.93
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Tag regnjakken på. Og lys på cyklen, både for og bag.",
+          "segment": "outro",
+          "start": 78.3
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Håndbold klokken halv seks, hvis du vil have noget at kigge frem til.",
+          "segment": "outro",
+          "start": 83.24
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og hold øje med Muse-sagen. Den bliver ikke mindre i løbet af ugen.",
+          "segment": "outro",
+          "start": 87.33
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ha det godt derude, og god mandag.",
+          "segment": "outro",
+          "start": 91.91
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Vi slutter dansk. Her er Burhan G med Søvnløs.",
+          "segment": "outro",
+          "start": 94.57
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:1I6yXkxYZC1s2CwuF7en3V",
+      "name": "Søvnløs",
+      "artist": "Burhan G",
+      "album": "Burhan G (Special Edition)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738a2ed822326d85a4f4a12110",
+      "duration_ms": 242853,
+      "url": "https://open.spotify.com/track/1I6yXkxYZC1s2CwuF7en3V",
+      "kobling": "Dansk afslutning med energi, så andelen af dansk musik lander omkring halvdelen af udsendelsen."
+    }
+  ],
+  "podcast": "podcast.mp3",
+  "podcast_duration": 699.74,
+  "sources": [
+    {
+      "segment": "nyheder",
+      "titel": "International politiaktion mod russisk hackergruppe",
+      "kilde": "DR Nyheder",
+      "link": "https://www.dr.dk/nyheder/seneste/international-politiaktion-mod-russisk-hackergruppe"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Schaldemose vil 'under ingen omstændigheder' bruge Metas AI-agent, men tøver med at sætte den på pause",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/schaldemose-vil-under-ingen-omstaendigheder-bruge-metas-ai-agent-men-toever-med-saette-den-paa-pause"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Facebook, Instagram | Trøbbel for Facebook og Instagram: Tusenvis melder om problemer",
+      "kilde": "Rana Blad",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLVZYVnhUanVVS0ZtendveldBY0V5N2RKMVpkQWhaRlZRTjBWdVlRbFNOX29EanQzUDhLbjJseHF0N3lWMDUyQVZOQ3lUU1RaeW1feXBzWGQtaEtWVmUyWDVNOURVZkNNbV9vVmEwY2tZWmQwWkRoRWlyeGdoNkpMc3JLSGZjUW1ITGVyQTVWdG5TaEF5X2ZRLUxZS3pxN1VVZXc?oc=5"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Stigende udgifter har drevet prisstigninger på fødevarer",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/stigende-udgifter-har-drevet-prisstigninger-paa-foedevarer"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Mandag blev endnu et bevis på, hvor langt Europa og Trump-regeringen står fra hinanden",
+      "kilde": "Politiken",
+      "link": "https://politiken.dk/internationalt/art11097777/Mandag-blev-endnu-et-bevis-p%C3%A5-hvor-langt-Europa-og-Trump-regeringen-st%C3%A5r-fra-hinanden"
+    },
+    {
+      "segment": "sport",
+      "titel": "Skidt resultat i gyserkamp tvinger Danmark til point mod Ungarn",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/haandbold/em/danmarks-em-lejr-ramt-af-sygdom?focusId=13042652#liveblog-embed"
+    },
+    {
+      "segment": "sport",
+      "titel": "To kampe på et døgn får danskere til at råbe op",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/haandbold/danmark-skal-spille-vitale-kampe-paa-21-timer-det-er-kritisk"
+    },
+    {
+      "segment": "sport",
+      "titel": "Storavis: Høyt på listen til gigantklubb",
+      "kilde": "TV 2",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QZUluQXVLRmVqblNfMzBZZEhEZU95N1lOYWVCNWlhN1ZMbm5ZRHpNaXR0Tm5vSjhHMVQ3ODVFUWE4dDB2RGJmZUotNmMyS0ZlYjE1T3pBcFVIZWpzbmtMdE9fU19TbFI5T2VVWnE5UkVxUV9aZTlzOHppMkpwTUE?oc=5"
+    },
+    {
+      "segment": "sport",
+      "titel": "Mener United styrer mot nedrykk: – Virker ikke som de skjønner det",
+      "kilde": "Nettavisen",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOFRIQ0ZtOXFHRkVBbWxTck91djI0NU82V1k4eVRiWXNzYV9wa3JGSTBJc0c2V3Yta0cweVlKbmFTQVpIUUtaZVFLZHItc05WaHhUT1lFOHgybEJXcTV2OElub0U3dzhYZ0hKcHVFdkY5aWxCRG5nWDRINjRpaTJjbnFMRk9kaGlXZFdiUA?oc=5"
+    },
+    {
+      "segment": "musik",
+      "titel": "Chance the Rapper annoncerer stor jubilæumskoncert i København",
+      "kilde": "Soundvenue",
+      "link": "https://soundvenue.com/musik/2026/12/chance-the-rapper-annoncerer-stor-jubilaeumskoncert-i-koebenhavn-709424"
+    },
+    {
+      "segment": "musik",
+      "titel": "De 20 bedste danske sange i 2026",
+      "kilde": "Soundvenue",
+      "link": "https://soundvenue.com/musik/2026/12/de-20-bedste-danske-sange-i-2026-708014"
+    },
+    {
+      "segment": "musik",
+      "titel": "Charli XCX tager en pause fra solomusikken",
+      "kilde": "Soundvenue",
+      "link": "https://soundvenue.com/musik/2026/12/charli-xcx-tager-en-pause-fra-solomusikken-709312"
+    },
+    {
+      "segment": "let",
+      "titel": "I to døgn var julen i fare – så kom Ole fra churrosboden til undsætning",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/i-doegn-var-julen-i-fare-saa-kom-ole-fra-churrosboden-til-undsaetning"
+    }
+  ],
+  "kildestatus": {
+    "nyheder/DR Nyheder": "ok (20)",
+    "nyheder/DR Indland": "ok (20)",
+    "nyheder/DR Udland": "ok (20)",
+    "nyheder/TV 2 Nyheder": "ok (0)",
+    "nyheder/Politiken": "ok (20)",
+    "nyheder/Google News DK": "ok (30)",
+    "nyheder/Google News Tech": "ok (40)",
+    "nyheder/Google News Økonomi": "ok (40)",
+    "nyheder/Google News AI & marketing": "ok (40)",
+    "lokalt/TV 2 Østjylland": "ok (0)",
+    "lokalt/Google News Aarhus": "ok (1)",
+    "lokalt/Århus Stiftstidende": "ok (0)",
+    "sport/DR Sporten": "ok (20)",
+    "sport/TV 2 Sport": "ok (0)",
+    "sport/Bold.dk": "ok (0)",
+    "sport/Google News Fodbold": "ok (4)",
+    "sport/Google News Sport": "ok (40)",
+    "musik/GAFFA": "ok (0)",
+    "musik/Soundvenue": "ok (10)",
+    "musik/Pitchfork News": "ok (30)",
+    "musik/NME": "ok (10)",
+    "musik/Google News Musik": "ok (6)"
+  },
+  "test": false
+}

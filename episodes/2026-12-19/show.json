@@ -1,0 +1,908 @@
+{
+  "date": "2026-12-19",
+  "dato_tekst": "lørdag den 19. december 2026",
+  "title": "Trump presser Sydkorea, dom i Mangione-sagen og Liverpool-Tottenham",
+  "station": "Morgenradio",
+  "slogan": "Frederiks personlige morgen",
+  "generated_at": "2026-12-19T10:15:22+01:00",
+  "tema": "Juleweekend i gråvejr: Trump ryster Sydkorea-alliancen, dansk drabssag, dom i Mangione-sagen og Premier League-lørdag med Liverpool-Tottenham.",
+  "items": [
+    {
+      "type": "clip",
+      "src": "clip_00.mp3",
+      "duration": 279.25,
+      "label": "God morgen + vejret · Nyhederne",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "God morgen, Frederik. Det er lørdag den nittende december, og du er vågnet op til Morgenradio.",
+          "segment": "intro",
+          "start": 8.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Godmorgen. Sidste lørdag før jul, hvis nogen havde glemt det.",
+          "segment": "intro",
+          "start": 14.4
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi har en del med i dag. Trump truer med at trække amerikanske soldater ud af Sydkorea.",
+          "segment": "intro",
+          "start": 18.48
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og der er faldet dom i den meget omtalte sag mod Luigi Mangione i New York.",
+          "segment": "intro",
+          "start": 24.2
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Plus Premier League-lørdag. Liverpool mod Tottenham på Anfield.",
+          "segment": "intro",
+          "start": 31.34
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Den glæder jeg mig lidt uanstændigt meget til.",
+          "segment": "intro",
+          "start": 35.86
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Men først vejret i Aarhus. Og det er, øh, ikke postkortvejr.",
+          "segment": "intro",
+          "start": 39.85
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Fem grader og overskyet lige nu. I løbet af dagen støvregn.",
+          "segment": "intro",
+          "start": 45.24
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Treogfirs procent risiko for nedbør, og vinden op til otte meter i sekundet.",
+          "segment": "intro",
+          "start": 50.56
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Så skal du på cyklen efter de sidste julegaver, Frederik, så tag regnjakken.",
+          "segment": "intro",
+          "start": 56.12
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og solen står op otteogfyrre minutter over otte og er nede igen kvart i fire.",
+          "segment": "intro",
+          "start": 62.03
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Syv timers dagslys. Vi skal nok klare den.",
+          "segment": "intro",
+          "start": 67.98
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi starter i Florida. Donald Trump truer med at trække amerikanske soldater ud af Sydkorea.",
+          "segment": "nyheder",
+          "start": 74.43
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hvis sydkoreanerne altså ikke betaler mere for at have dem der.",
+          "segment": "nyheder",
+          "start": 81.03
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Præcis. Det sagde han til journalister fredag, under et besøg fra den sydkoreanske præsident Lee Jae-myung.",
+          "segment": "nyheder",
+          "start": 85.18
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og han sagde noget i retning af, at der jo står femogfyrre tusind soldater, uden at USA får noget igen.",
+          "segment": "nyheder",
+          "start": 91.9
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja, men det tal holder ikke helt. Ifølge de officielle opgørelser er det otteogtyve tusind fem hundrede.",
+          "segment": "nyheder",
+          "start": 99.37
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hm, okay. Så næsten det dobbelte af virkeligheden.",
+          "segment": "nyheder",
+          "start": 106.77
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og han kobler det direkte til handel. Der er et amerikansk handelsunderskud med Sydkorea på halvfems milliarder dollar.",
+          "segment": "nyheder",
+          "start": 111.29
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er omkring sekshundredetredive milliarder kroner. Det er Reuters, som DR refererer.",
+          "segment": "nyheder",
+          "start": 119.12
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Lee siger til gengæld, at Sydkorea hæver forsvarsbudgettet. Et langsigtet mål på tre en halv procent af bnp.",
+          "segment": "nyheder",
+          "start": 125.76
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og at de på sigt selv vil stå for deres forsvar. Det er jo præcis den samtale, Europa også har haft.",
+          "segment": "nyheder",
+          "start": 133.89
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja. Sikkerhed gjort op i kroner og øre.",
+          "segment": "nyheder",
+          "start": 141.18
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Så en trist sag herhjemme. En pige under atten år er sigtet for drab.",
+          "segment": "nyheder",
+          "start": 144.61
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det handler om en niogtresårig kvinde, der blev dræbt i en opgang i Hvidovre fredag.",
+          "segment": "nyheder",
+          "start": 150.06
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Anklager Christa Ledertoug fra Københavns Vestegns Politi siger, at der er en familiær relation mellem de to.",
+          "segment": "nyheder",
+          "start": 155.53
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Pigen fremstilles i grundlovsforhør i formiddag, hvor anklagemyndigheden vil kræve hende varetægtsfængslet.",
+          "segment": "nyheder",
+          "start": 162.78
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og der bliver bedt om lukkede døre af hensyn til hendes unge alder.",
+          "segment": "nyheder",
+          "start": 169.35
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så vi får formentlig kun at vide, hvordan hun forholder sig til sigtelsen, og om hun bliver fængslet. De pårørende er underrettet.",
+          "segment": "nyheder",
+          "start": 173.47
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så til New York, hvor der er faldet dom i Mangione-sagen.",
+          "segment": "nyheder",
+          "start": 179.72
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Otteogtyveårige Luigi Mangione er idømt femogtredive år og fem måneders fængsel ved en føderal domstol.",
+          "segment": "nyheder",
+          "start": 184.56
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "For drabet på forsikringschefen Brian Thompson i New York i december toogtyvehundredeogfireogtyve.",
+          "segment": "nyheder",
+          "start": 193.24
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Han tilstod i august. Og det her er kun den ene af to sager.",
+          "segment": "nyheder",
+          "start": 200.09
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, den anden kører i delstaten New York. Den ventes for retten i februar.",
+          "segment": "nyheder",
+          "start": 205.18
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Der risikerer han fængsel på livstid. Det skriver både DR og Politiken.",
+          "segment": "nyheder",
+          "start": 209.62
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Så lige et par ting fra en lettere hylde. OpenAI har travlt igen.",
+          "segment": "nyheder",
+          "start": 214.62
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja, de lancerer noget, der hedder Skydive til Windows. Med gratis adgang i en periode.",
+          "segment": "nyheder",
+          "start": 219.83
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og idéen er groft sagt, at modellen kan styre din computer. Et nyt lag oven på din pc.",
+          "segment": "nyheder",
+          "start": 225.61
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Frederik, det er nok en af dem, du skal prøve af på arbejdet, inden chefen spørger.",
+          "segment": "nyheder",
+          "start": 232.88
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ha! Og de har også sendt en ny live-model ud med fulddupleks video.",
+          "segment": "nyheder",
+          "start": 237.98
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Altså hvor man kan tale og se samtidig, uden at vente på tur.",
+          "segment": "nyheder",
+          "start": 242.96
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Præcis. Hvor hurtigt det virker i praksis, må vi se.",
+          "segment": "nyheder",
+          "start": 246.84
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så en analyse, der nok giver debat. Atomkraft er langt dyrere end vind og sol.",
+          "segment": "nyheder",
+          "start": 250.41
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er brancheorganisationen Green Power Denmark, der står bag. Og det skriver Politiken.",
+          "segment": "nyheder",
+          "start": 257.23
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Fortalerne for atomkraft herhjemme mener til gengæld, at analysen har en blind vinkel.",
+          "segment": "nyheder",
+          "start": 263.26
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Som altid når brancher regner på hinandens forretning.",
+          "segment": "nyheder",
+          "start": 268.7
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi skifter gear. Gilli spillede Royal Arena i går, og her er Vinden Blæser.",
+          "segment": "nyheder",
+          "start": 272.85
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:54a4KNL27zQgM2dljamEsn",
+      "name": "Vinden Blæser",
+      "artist": "Gilli",
+      "album": "Verden Er Din",
+      "image": "https://i.scdn.co/image/ab67616d0000b27368149cf4243d48664ad2f514",
+      "duration_ms": 190925,
+      "url": "https://open.spotify.com/track/54a4KNL27zQgM2dljamEsn",
+      "kobling": ""
+    },
+    {
+      "type": "clip",
+      "src": "clip_01.mp3",
+      "duration": 157.77,
+      "label": "Nyt fra Aarhus · Sporten",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Nå, Aarhus. Hvordan ser byen ud en lørdag som den her?",
+          "segment": "aarhus",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Grå. Og våd. Men det er jo sidste weekend før juleaften, så der er run på midtbyen.",
+          "segment": "aarhus",
+          "start": 7.0
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Strøget, Bruuns Galleri, og alle der ikke har købt gaver endnu.",
+          "segment": "aarhus",
+          "start": 13.86
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Mit bedste råd er at komme tidligt. Solen er oppe kvart i ni, og mørket falder på klokken kvart i fire.",
+          "segment": "aarhus",
+          "start": 17.85
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Så det er egentlig bare en lang eftermiddagsskumring.",
+          "segment": "aarhus",
+          "start": 25.95
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og med støvregn og otte sekundmeter er paraplyen en dårlig ven i dag.",
+          "segment": "aarhus",
+          "start": 29.52
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hætte. Altid hætte.",
+          "segment": "aarhus",
+          "start": 35.01
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Frederik, hvis du alligevel skal ind i byen, så gør det til en kaffetur frem for en hasteindkøbstur.",
+          "segment": "aarhus",
+          "start": 37.06
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, og så kan du være hjemme til kampstart i stedet.",
+          "segment": "aarhus",
+          "start": 42.86
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så er det jo Premier League-lørdag.",
+          "segment": "sport",
+          "start": 49.48
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Dagens helt store er Liverpool mod Tottenham på Anfield.",
+          "segment": "sport",
+          "start": 53.36
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og der er en lidt sjov statistik i den, ikke?",
+          "segment": "sport",
+          "start": 57.82
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Jo. Ifølge TVkampen jagter Spurs deres første sejr på Anfield i femten år.",
+          "segment": "sport",
+          "start": 61.0
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Femten år. Hold da op.",
+          "segment": "sport",
+          "start": 66.86
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Der er altså nogle Tottenham-fans, der ikke kan huske, hvordan det føles.",
+          "segment": "sport",
+          "start": 69.42
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så er der Manchester City mod Hull.",
+          "segment": "sport",
+          "start": 74.0
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, og Hull er faktisk i god form, skriver de. Så det er ikke helt givet.",
+          "segment": "sport",
+          "start": 77.87
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "City bliver omtalt som guldkandidat, kan jeg se.",
+          "segment": "sport",
+          "start": 83.98
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og Haaland kan ifølge TVkampen passere fire Premier League-legender i kampen her.",
+          "segment": "sport",
+          "start": 87.58
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvem taler vi om?",
+          "segment": "sport",
+          "start": 93.45
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det står der ikke noget om, og jeg gætter ikke. Men det siger lidt om hans tempo.",
+          "segment": "sport",
+          "start": 95.0
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Der er også Leeds mod Fulham, hvor Leeds jagter en europacupplads.",
+          "segment": "sport",
+          "start": 100.7
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Leeds i Europa. Det lyder sgu som en god historie.",
+          "segment": "sport",
+          "start": 106.47
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så håndbold, hvor der er EM-finale forude.",
+          "segment": "sport",
+          "start": 110.97
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Tyskland er klar til deres første EM-finale i toogtredive år.",
+          "segment": "sport",
+          "start": 115.78
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Toogtredive år. Det er en hel generation.",
+          "segment": "sport",
+          "start": 119.81
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og det betød, at Norge misser en slutrundefinale for første gang siden nittenhundredeogsytten… nej, siden toogtyvehundredeognitten.",
+          "segment": "sport",
+          "start": 123.52
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ha! Lige der mistede jeg dig.",
+          "segment": "sport",
+          "start": 133.17
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Siden nitten, ja. Nora Mørk sagde bagefter, at de ikke er maskiner.",
+          "segment": "sport",
+          "start": 136.03
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og de danske kvinder endte som nummer fem ved EM.",
+          "segment": "sport",
+          "start": 141.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, sejr over Holland i kampen om femtepladsen. DR skriver, at det var langt fra kønt.",
+          "segment": "sport",
+          "start": 144.74
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Men det tæller stadig.",
+          "segment": "sport",
+          "start": 150.4
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det gør det altid.",
+          "segment": "sport",
+          "start": 152.0
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi holder tempoet oppe med Drake og Passionfruit.",
+          "segment": "sport",
+          "start": 153.37
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:5mCPDVBb16L4XQwDdbRUpz",
+      "name": "Passionfruit",
+      "artist": "Drake",
+      "album": "More Life",
+      "image": "https://i.scdn.co/image/ab67616d0000b2734f0fd9dad63977146e685700",
+      "duration_ms": 298940,
+      "url": "https://open.spotify.com/track/5mCPDVBb16L4XQwDdbRUpz",
+      "kobling": "Internationalt hiphop/R&B-gear efter nyhedsblokken — holder energien uden at blive tung."
+    },
+    {
+      "type": "clip",
+      "src": "clip_02.mp3",
+      "duration": 86.69,
+      "label": "Musiknyt",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Den sang er fra en anden årstid. Palmer og tyve grader.",
+          "segment": "musik",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi må nøjes med støvregn. Men musiknyt, og den første er vild.",
+          "segment": "musik",
+          "start": 6.96
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Elton John og CMAT er nummer et i Storbritannien med Step Into Christmas.",
+          "segment": "musik",
+          "start": 13.37
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Den sang er treoghalvtreds år gammel.",
+          "segment": "musik",
+          "start": 19.75
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, og det er rekord. Ifølge NME slår den Kate Bushs rekord for den længste vej til førstepladsen.",
+          "segment": "musik",
+          "start": 22.48
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Altså tålmodighed. Rent tålmodighedsarbejde.",
+          "segment": "musik",
+          "start": 29.31
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og julemusik er jo blevet en hel forretningsmodel efterhånden.",
+          "segment": "musik",
+          "start": 33.56
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så Coldplay. Chris Martin spillede et lillebitte show i London.",
+          "segment": "musik",
+          "start": 39.26
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og han spillede en helt ny sang, som hedder Every Day I Fall In Love With You.",
+          "segment": "musik",
+          "start": 43.75
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvordan lyder den?",
+          "segment": "musik",
+          "start": 49.73
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Den beskrives som en klaverballade med meget personlige tekster. Jeg har ikke hørt den.",
+          "segment": "musik",
+          "start": 51.14
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og han teasede også de sidste albums.",
+          "segment": "musik",
+          "start": 55.47
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja. Han har jo snakket om det før, så lad os se, om det holder.",
+          "segment": "musik",
+          "start": 59.28
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og en til festivalsommeren. Two Door Cinema Club er klar til Over Oslo.",
+          "segment": "musik",
+          "start": 63.17
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Dem har jeg et svagt punkt for. De er bare gode live.",
+          "segment": "musik",
+          "start": 68.65
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er lidt rart at tænke på festival, når det er mørkt klokken fire.",
+          "segment": "musik",
+          "start": 73.57
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Juni findes. Det lover jeg.",
+          "segment": "musik",
+          "start": 78.61
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og når vi nu taler Coldplay, så tager vi Viva La Vida.",
+          "segment": "musik",
+          "start": 82.0
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:1mea3bSkSGXuIRvnydlB5b",
+      "name": "Viva La Vida",
+      "artist": "Coldplay",
+      "album": "Viva La Vida or Death and All His Friends",
+      "image": "https://i.scdn.co/image/ab67616d0000b273e21cc1db05580b6f2d2a3b6e",
+      "duration_ms": 242373,
+      "url": "https://open.spotify.com/track/1mea3bSkSGXuIRvnydlB5b",
+      "kobling": "Direkte kobling til musiknyt: Chris Martin teasede nye Coldplay-udgivelser, Two Door Cinema Club er klar til festivalsommeren, og Elton John ramte UK-førstepladsen efter 53 år."
+    },
+    {
+      "type": "clip",
+      "src": "clip_03.mp3",
+      "duration": 112.68,
+      "label": "Dagens lette historie · Tak for i dag",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Og så har jeg dagens mindste nyhed. Bogstaveligt talt.",
+          "segment": "let",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvor lille?",
+          "segment": "let",
+          "start": 6.67
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Under fem gram. Og seksoghalvfjerds millimeter lang.",
+          "segment": "let",
+          "start": 7.73
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Okay, det er jo ingenting.",
+          "segment": "let",
+          "start": 11.62
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Amerikanske forskere har fundet en ny art af spidsmus i bjergene i San Juan, sydvest i Colorado.",
+          "segment": "let",
+          "start": 13.8
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og det er første gang siden nittenhundredeogotteogtredive, at der findes et nyt landpattedyr i naturen i USA.",
+          "segment": "let",
+          "start": 20.36
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Otteogfirs år. Sidst var det en kindposemus i Texas.",
+          "segment": "let",
+          "start": 28.35
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og det sjove er jo, hvorfor den ikke er fundet før.",
+          "segment": "let",
+          "start": 33.63
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja! Professor Christy McCain fortæller, at musen var for let til hendes almindelige fælder.",
+          "segment": "let",
+          "start": 36.96
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Den var for let til at udløse fælden?",
+          "segment": "let",
+          "start": 43.43
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Præcis. Hun måtte finde en anden type fælde, og så fangede hun to stykker i sommeren toogtyvehundredeogfireogtyve.",
+          "segment": "let",
+          "start": 46.4
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så to år med at kortlægge genetikken, for at være sikker på, den var ny.",
+          "segment": "let",
+          "start": 53.75
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Den hedder sorex miipuvuchi. Miipuvuchi betyder lille på ute-sproget.",
+          "segment": "let",
+          "start": 58.25
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og den har efter alt at dømme levet her i over hundrede tusind år. Helt tilbage til istiden.",
+          "segment": "let",
+          "start": 65.22
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hundrede tusind år uden at blive opdaget. Det er altså godt gemt.",
+          "segment": "let",
+          "start": 71.99
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og dermed er vi ved vejs ende, Frederik. Tak fordi du lyttede med.",
+          "segment": "outro",
+          "start": 79.6
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Rigtig god lørdag. Nyd den sidste weekend før jul, selv i støvregnen.",
+          "segment": "outro",
+          "start": 84.72
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og husk Anfield senere. Liverpool mod Tottenham.",
+          "segment": "outro",
+          "start": 91.28
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Jeg sidder klar. Det gør jeg altid.",
+          "segment": "outro",
+          "start": 96.1
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi slutter dansk og varmt. Her er Hjalmer med Kongespil, fra Tinka og Kongespillet.",
+          "segment": "outro",
+          "start": 98.6
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:0Oj8evoHtCd9w6Cwu6jWYV",
+      "name": "Kongespil - Tinka og Kongespillet",
+      "artist": "Hjalmer",
+      "album": "Julemusik 2026",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738c9faedfd8052c9261e2fbdd",
+      "duration_ms": 170986,
+      "url": "https://open.spotify.com/track/0Oj8evoHtCd9w6Cwu6jWYV",
+      "kobling": "Dansk afslutning med varme — passer til juleweekenden og til Gillis roste Royal Arena-koncert fredag aften."
+    }
+  ],
+  "podcast": "podcast.mp3",
+  "podcast_duration": 648.78,
+  "sources": [
+    {
+      "segment": "nyheder",
+      "titel": "Trump truer med at trække soldater ud af Sydkorea",
+      "kilde": "DR Nyheder",
+      "link": "https://www.dr.dk/nyheder/seneste/trump-truer-med-traekke-soldater-ud-af-sydkorea"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Ung pige sigtet for at dræbte 69-årig kvinde",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/ung-pige-sigtet-draebte-69-aarig-kvinde"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Så faldt dommen for omstridt direktørdrab: 35 års fængsel til Luigi Mangione",
+      "kilde": "DR Udland",
+      "link": "https://www.dr.dk/nyheder/seneste/saa-faldt-dommen-omstridt-direktoerdrab-35-aars-faengsel-til-luigi-mangione"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "OpenAI lanserer Skydive for Windows med midlertidig gratis tilgang",
+      "kilde": "Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQa0JOT01mY1ZWNWVLeGl5Vi03LTVKTHVhY0FmYm1Kdk1LdGVUMGM5cmw1ZjZxbkhRNnhITUNXcDhZZThVTmdMYzk0T2pyN3RDX0hoYTVDY19pYXZhczEyNk5oUWFfNERCMGF4OHlBQmNiS2hUWk9TUEN4NENoVDRXN29LXzFhRG8tM2RHdg?oc=5"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Ny analyse er klokkeklar: Atomkraft er langt dyrere end vind og sol",
+      "kilde": "Politiken",
+      "link": "https://politiken.dk/danmark/art11104850/Atomkraft-er-langt-dyrere-end-vind-og-sol"
+    },
+    {
+      "segment": "sport",
+      "titel": "Manchester City – Hull på TV: Formsterke Hull utfordrer gullkandidaten",
+      "kilde": "TVkampen.com",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zRXpMU0JwdXVSZ3JtaDY0cDd6ZWMtNHlSSzR0QU1FQm5jVXhEdzlNM3ZHamFEeHpfd0hwVjM1ZjlrN2lyelJ6MUUya01nZUFBRkYtY1ZHNkt0aU9XcHBxbUV4dmRuMVMxUEJWZGNvTWo0amo5dFJWNVNMaFFPZ0E?oc=5"
+    },
+    {
+      "segment": "sport",
+      "titel": "Liverpool – Tottenham på TV: Spurs jakter første seier på Anfield på 15 år",
+      "kilde": "TVkampen.com",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41U1d5Tl9hekFiSUsxeU53UDdabGdYaWxYMGxLZ3ZEcXlVZnJ2RGxXZnhGQmc0MU5sSTlIcGNPSnRZbzhLSTFVdVF1N3RqUHJHLUxTNTBscFhteUUwVnBRay1GeFIzbmk3NEZaWFVpNUFsQlhUUi1fZUVxc3ZNZw?oc=5"
+    },
+    {
+      "segment": "sport",
+      "titel": "Tyskland klar til første EM-finale i 32 år",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/haandbold/em/danmarks-em-lejr-ramt-af-sygdom?focusId=13069008#liveblog-embed"
+    },
+    {
+      "segment": "sport",
+      "titel": "Danmark bliver nummer fem ved EM",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/haandbold/em/danmark-kaemper-om-femtepladsen-ved-em?focusId=13067975#liveblog-embed"
+    },
+    {
+      "segment": "musik",
+      "titel": "Elton John and CMAT make history with ‘Step Into Christmas’ scoring Number One after 53 years",
+      "kilde": "NME",
+      "link": "https://www.nme.com/news/music/elton-john-cmat-history-step-into-christmas-number-one-53-years-3979381"
+    },
+    {
+      "segment": "musik",
+      "titel": "Coldplay’s Chris Martin debuts unreleased song ‘Every Day I Fall In Love With You’ and teases final albums at tiny London show",
+      "kilde": "NME",
+      "link": "https://www.nme.com/news/music/chris-martin-debuts-unreleased-coldplay-song-every-day-i-fall-in-love-with-you-teases-new-albums-3979309"
+    },
+    {
+      "segment": "musik",
+      "titel": "Two Door Cinema Club klare for festivalsommeren",
+      "kilde": "Musikknyheter.no",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUHZGSU5SQTJsbTQxOXM0VVl1MEdVTmo3Wm1fVTRyRzl5SGU0blVyaDIxSlRNUU9TVENyOEYtS05WT1lGdnROc2tMZDJzUkFoczJJM1JmejZ6Y3B3UjhVQ25tZkFfcWxPbDczbXNVbkxZaDM1UDd6SFhwOTU2bDFnTG14UDcyeDJVYWNVc0VOdkVrYXZTb3J4c3RvU0M?oc=5"
+    },
+    {
+      "segment": "let",
+      "titel": "Forskere opdager nyt landpattedyr i USA - for første gang i 88 år",
+      "kilde": "DR Udland",
+      "link": "https://www.dr.dk/nyheder/udland/forskere-opdager-nyt-landpattedyr-i-usa-foerste-gang-i-88-aar"
+    }
+  ],
+  "kildestatus": {
+    "nyheder/DR Nyheder": "ok (20)",
+    "nyheder/DR Indland": "ok (20)",
+    "nyheder/DR Udland": "ok (20)",
+    "nyheder/TV 2 Nyheder": "ok (0)",
+    "nyheder/Politiken": "ok (20)",
+    "nyheder/Google News DK": "ok (30)",
+    "nyheder/Google News Tech": "ok (40)",
+    "nyheder/Google News Økonomi": "ok (40)",
+    "nyheder/Google News AI & marketing": "ok (40)",
+    "lokalt/TV 2 Østjylland": "ok (0)",
+    "lokalt/Google News Aarhus": "ok (8)",
+    "lokalt/Århus Stiftstidende": "ok (0)",
+    "sport/DR Sporten": "ok (20)",
+    "sport/TV 2 Sport": "ok (0)",
+    "sport/Bold.dk": "ok (0)",
+    "sport/Google News Fodbold": "ok (8)",
+    "sport/Google News Sport": "ok (40)",
+    "musik/GAFFA": "ok (0)",
+    "musik/Soundvenue": "ok (10)",
+    "musik/Pitchfork News": "ok (30)",
+    "musik/NME": "ok (10)",
+    "musik/Google News Musik": "ok (12)"
+  },
+  "test": false
+}
