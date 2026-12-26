@@ -1,0 +1,914 @@
+{
+  "date": "2026-12-17",
+  "dato_tekst": "torsdag den 17. december 2026",
+  "title": "AI-bøde til Google, nye gymnasieregler og regnvåde Aarhus",
+  "station": "Morgenradio",
+  "slogan": "Frederiks personlige morgen",
+  "generated_at": "2026-12-17T10:53:07+01:00",
+  "tema": "AI fylder dagsordenen: milliardbøde til Google og nye AI-regler i det danske gymnasium — mens Aarhus får en grå dag med regn.",
+  "items": [
+    {
+      "type": "clip",
+      "src": "clip_00.mp3",
+      "duration": 298.89,
+      "label": "God morgen + vejret · Nyhederne",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "God morgen, Frederik! Du lytter til Morgenradio, og det er torsdag den 17. december.",
+          "segment": "intro",
+          "start": 8.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Godmorgen. Otte dage til jul, hvis nogen tæller.",
+          "segment": "intro",
+          "start": 13.9
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nogen tæller altid. I dag har vi Google, der skal betale en milliardbøde.",
+          "segment": "intro",
+          "start": 17.43
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og nye AI-regler i gymnasiet. Eksamen bliver ikke helt, som vi husker den.",
+          "segment": "intro",
+          "start": 23.11
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi skal også forbi håndboldtruppen til VM og en dansk skuespiller, der er nomineret i Sverige.",
+          "segment": "intro",
+          "start": 28.39
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Men først: vejret. Og altså, Sofie, det er ikke en festdag udenfor.",
+          "segment": "intro",
+          "start": 34.15
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nej. Seks grader og overskyet i Aarhus lige nu. Og så kommer der let regn i løbet af dagen.",
+          "segment": "intro",
+          "start": 39.29
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hundrede procent risiko for nedbør. Det er jo ikke en risiko, det er en plan.",
+          "segment": "intro",
+          "start": 46.1
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ha! Mellem fire og otte grader, og vind op til otte meter i sekundet.",
+          "segment": "intro",
+          "start": 51.66
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Så cykler du til bureauet i dag, Frederik, så tag regnjakken. Ikke hættetrøjen.",
+          "segment": "intro",
+          "start": 57.11
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og solen står først op 08:47. Den går ned igen 15:43.",
+          "segment": "intro",
+          "start": 63.83
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Knap syv timers lys. Vi er tæt på bunden nu.",
+          "segment": "intro",
+          "start": 69.94
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det går kun fremad herfra. Nyheder om lidt.",
+          "segment": "intro",
+          "start": 73.62
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi starter i Google. De skal betale en milliardbøde.",
+          "segment": "nyheder",
+          "start": 80.05
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "En milliard dollar. Det er altså ikke bøden, man betaler med MobilePay.",
+          "segment": "nyheder",
+          "start": 84.2
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er norske medier, blandt andre VG og Aftenposten, der skriver om det. Det handler om AI.",
+          "segment": "nyheder",
+          "start": 88.61
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og den anden del er næsten mere interessant. Skoler og forældre skal kunne slå AI fra i Google-søgninger.",
+          "segment": "nyheder",
+          "start": 96.46
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Altså de der AI-svar, der ligger øverst, før du overhovedet når ned til resultaterne?",
+          "segment": "nyheder",
+          "start": 105.06
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Præcis dem. Ifølge Tek.no skal man kunne slukke for dem.",
+          "segment": "nyheder",
+          "start": 110.8
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er jo en ret stor ting, hvis man lever af at blive fundet i Google.",
+          "segment": "nyheder",
+          "start": 114.97
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det kan du roligt sige. Frederik, det her kan du nok tage med til bureauet i dag.",
+          "segment": "nyheder",
+          "start": 119.08
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "For hvis nogle brugergrupper slår AI-svarene fra, så ændrer trafikken sig jo.",
+          "segment": "nyheder",
+          "start": 123.98
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja. Og ingen ved rigtig endnu, hvor mange der faktisk gør det.",
+          "segment": "nyheder",
+          "start": 128.81
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi holder øje. Og vi bliver i AI, for der sker også noget i de danske gymnasier.",
+          "segment": "nyheder",
+          "start": 133.03
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, undervisningsminister Magnus Heunicke offentliggør i dag en AI-strakspakke.",
+          "segment": "nyheder",
+          "start": 138.64
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det skriver DR og Politiken. Og det handler om, at eleverne jo bruger ChatGPT i forvejen.",
+          "segment": "nyheder",
+          "start": 144.43
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Både til de skriftlige opgaver og som forberedelse til de mundtlige.",
+          "segment": "nyheder",
+          "start": 151.26
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så nu laver man prøverne om. Fra vinteren 2027 og 2028 bliver oplæggene kortere.",
+          "segment": "nyheder",
+          "start": 155.75
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og samtalen bliver længere. Så eksaminator og censor kan teste, om du selv kan det.",
+          "segment": "nyheder",
+          "start": 163.73
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hm. Det er faktisk ret logisk. Du kan jo ikke lade en sprogmodel svare for dig i en dialog.",
+          "segment": "nyheder",
+          "start": 170.03
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ikke endnu, i hvert fald.",
+          "segment": "nyheder",
+          "start": 176.86
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ha! Og så bliver AI faktisk tilladt som hjælpemiddel ved de store skriftlige prøver.",
+          "segment": "nyheder",
+          "start": 178.34
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Fra skoleåret 2027 og 2028. Men kun i arbejdsprocessen.",
+          "segment": "nyheder",
+          "start": 184.12
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ikke til at generere selve teksten, nej. Så lærerne kan vejlede i, hvordan man bruger det fornuftigt.",
+          "segment": "nyheder",
+          "start": 190.25
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og en af ændringerne kommer allerede til sommerens eksamen. Den med det kortere oplæg.",
+          "segment": "nyheder",
+          "start": 197.95
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ministeriet siger, det bygger på et forsøg, hvor 2.g-elever måtte bruge AI til studieretningsopgaven.",
+          "segment": "nyheder",
+          "start": 203.72
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og erfaringerne var gode, lyder det. Så nu bliver det rullet ud.",
+          "segment": "nyheder",
+          "start": 210.03
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så er der det her, som rammer rigtig mange: Skat skærper identitetstjekket.",
+          "segment": "nyheder",
+          "start": 214.61
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Fra i formiddag kan du blive bedt om at bekræfte dig selv med MitID, når du ringer ind.",
+          "segment": "nyheder",
+          "start": 220.26
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er efter det store CPR-læk i efteråret. Et CPR-nummer er simpelthen ikke bevis nok længere.",
+          "segment": "nyheder",
+          "start": 226.02
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Fagdirektør Peter Thorgaard siger, at de skal kunne være sikre på, at de taler med den rigtige person.",
+          "segment": "nyheder",
+          "start": 233.7
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er Politiken og DR, der skriver om det. Så hav MitID klar, hvis du skal ringe.",
+          "segment": "nyheder",
+          "start": 240.52
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og udenrigs: Europa slår ring om Zelenskyj efter kritik fra Trump.",
+          "segment": "nyheder",
+          "start": 245.99
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det skriver NRK. Flere europæiske ledere kalder signalerne farlige.",
+          "segment": "nyheder",
+          "start": 252.15
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og Aftenposten skriver, at Rusland og Ukraine skal gennemføre en stor fangeudveksling.",
+          "segment": "nyheder",
+          "start": 257.42
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi følger det. Og så en sidste ting, Mads, som du nok har set.",
+          "segment": "nyheder",
+          "start": 263.78
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Boligmarkedet?",
+          "segment": "nyheder",
+          "start": 268.64
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja. Politiken skriver, at boligsalget er på vej mod det fjerdebedste år nogensinde.",
+          "segment": "nyheder",
+          "start": 270.01
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Selvom tempoet ellers er gået af markedet?",
+          "segment": "nyheder",
+          "start": 276.0
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Netop. Der er stadig solgt rigtig mange boliger i 2026. Det er lidt af en modsætning.",
+          "segment": "nyheder",
+          "start": 278.96
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det føles langsomt, men tallene siger noget andet. Klassisk.",
+          "segment": "nyheder",
+          "start": 285.95
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og nu skal vi have vækket Aarhus, for solen gider først dukke op i 08:47.",
+          "segment": "nyheder",
+          "start": 289.67
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Så er der kun én ting at gøre. Daft Punk, \"One More Time\".",
+          "segment": "nyheder",
+          "start": 295.06
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:0DiWol3AO6WpXZgp0goxAV",
+      "name": "One More Time",
+      "artist": "Daft Punk",
+      "album": "Discovery",
+      "image": "https://i.scdn.co/image/ab67616d0000b2731e81bff9807a9e629fce5ade",
+      "duration_ms": 320357,
+      "url": "https://open.spotify.com/track/0DiWol3AO6WpXZgp0goxAV",
+      "kobling": "Solen står først op 08:47 og det er gråt og regnfuldt — der skal fuld energi og dansegulv til for at vække Aarhus."
+    },
+    {
+      "type": "clip",
+      "src": "clip_01.mp3",
+      "duration": 140.81,
+      "label": "Nyt fra Aarhus · Sporten",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "Der er altså ingen sang, der flytter en mørk torsdag morgen som den der.",
+          "segment": "aarhus",
+          "start": 2.63
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nej. Og den holder stadig, selvom den er gammel nok til at gå i gymnasiet.",
+          "segment": "aarhus",
+          "start": 7.65
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ha! Nå, Aarhus. Det bliver en grå dag med let regn hele vejen igennem.",
+          "segment": "aarhus",
+          "start": 11.95
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Fire til otte grader. Og mørkt klokken kvart i fire.",
+          "segment": "aarhus",
+          "start": 17.89
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så hvis du har tænkt dig at komme ud i dagslys, Frederik, skal det ske til frokost.",
+          "segment": "aarhus",
+          "start": 22.64
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "En tur ned ad Åboulevarden med kaffe. Det er jo en helt reel plan.",
+          "segment": "aarhus",
+          "start": 27.67
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Med paraply. Vinden kan nå otte meter i sekundet, så hold godt fast.",
+          "segment": "aarhus",
+          "start": 31.81
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Paraplyer i Aarhus er mest et statement, synes jeg.",
+          "segment": "aarhus",
+          "start": 37.07
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Sport. Og vi starter et alvorligt sted, for Christian Eriksen har talt ud.",
+          "segment": "sport",
+          "start": 43.6
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja. Til TV 2 fortæller han om øjeblikket, hvor han rejste sig. Og vidste, at det var slut.",
+          "segment": "sport",
+          "start": 49.13
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er stadig stort at høre ham fortælle om det med sine egne ord.",
+          "segment": "sport",
+          "start": 55.5
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er det. Og så til i går aftes, hvor HB Køge var tæt på noget stort.",
+          "segment": "sport",
+          "start": 60.46
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Champions League mod Benfica. Fortæl.",
+          "segment": "sport",
+          "start": 67.08
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "De kom bagud nul-to. Og så vendte de det til tre-to.",
+          "segment": "sport",
+          "start": 70.26
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hold da op.",
+          "segment": "sport",
+          "start": 74.74
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så udligner Benfica i overtiden. Og så er HB Køge færdige i turneringen.",
+          "segment": "sport",
+          "start": 76.8
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Åh nej. Det er næsten værre end at tabe stort.",
+          "segment": "sport",
+          "start": 82.68
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nadia Nadim var tydeligt skuffet bagefter. Men hun havde stadig overskud til en kvik replik, skriver DR.",
+          "segment": "sport",
+          "start": 86.76
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er hende i en nøddeskal.",
+          "segment": "sport",
+          "start": 95.07
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og i dag er der håndbold på programmet. Nikolaj Jacobsen udtager VM-truppen.",
+          "segment": "sport",
+          "start": 97.53
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Til slutrunden i Tyskland i januar. Er der spænding om det?",
+          "segment": "sport",
+          "start": 103.43
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Der er flere spørgsmål, skriver DR Sporten. Blandt andet: hvad med Lauge?",
+          "segment": "sport",
+          "start": 105.94
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hm. Så det bliver en af dem, man lige tjekker i løbet af dagen.",
+          "segment": "sport",
+          "start": 110.97
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja. Og så lige en transferrygte til dig, Frederik, fra TV 2 i Norge.",
+          "segment": "sport",
+          "start": 115.18
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Lad mig gætte. Manchester United?",
+          "segment": "sport",
+          "start": 120.18
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Selvfølgelig. De skulle være klar til at punge ud med 800 millioner for en forsvarsstjerne.",
+          "segment": "sport",
+          "start": 123.82
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Kroner, altså?",
+          "segment": "sport",
+          "start": 128.77
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Norske kroner, ja. Men det er en rygte-spalte, så tag den med et gran salt.",
+          "segment": "sport",
+          "start": 130.22
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det gør vi. Vi holder tempoet oppe med noget dansk pop. Christopher, \"Bad\".",
+          "segment": "sport",
+          "start": 135.35
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:66zdGutAO6NJmMjH8ejBIq",
+      "name": "Bad",
+      "artist": "Christopher",
+      "album": "Under the Surface",
+      "image": "https://i.scdn.co/image/ab67616d0000b273b6e30c013b8d18616160d6f4",
+      "duration_ms": 191570,
+      "url": "https://open.spotify.com/track/66zdGutAO6NJmMjH8ejBIq",
+      "kobling": "Dansk pop med drive efter nyhedsblokken, så tempoet holdes oppe uden at blive for tungt."
+    },
+    {
+      "type": "clip",
+      "src": "clip_02.mp3",
+      "duration": 120.99,
+      "label": "Musiknyt",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Christopher der. Og nu skal vi tale om en sang, der har fået en regning.",
+          "segment": "musik",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Doechii og \"Anxiety\", ikke? Den med Gotye-samplet.",
+          "segment": "musik",
+          "start": 6.97
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Jo. Og det var ingen hemmelighed, at den låner fra \"Somebody That I Used To Know\".",
+          "segment": "musik",
+          "start": 11.0
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Men det, ingen vidste, var, at Gotye aldrig har fået en krone for det.",
+          "segment": "musik",
+          "start": 16.44
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nej. Så i sidste uge sagsøgte han. Erstatningskravet er på ti millioner dollar.",
+          "segment": "musik",
+          "start": 22.59
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Han siger selv, at han ikke har modtaget én eneste dollar siden udgivelsen sidste år.",
+          "segment": "musik",
+          "start": 29.04
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og nu peger pladeselskaberne på hinanden. Det skriver Soundvenue.",
+          "segment": "musik",
+          "start": 34.57
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Åh nej, klassisk.",
+          "segment": "musik",
+          "start": 39.72
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Doechiis ene selskab, Top Dawg, siger, de hentede en skriftlig tilladelse gennem et licensbureau.",
+          "segment": "musik",
+          "start": 41.91
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så var det Capitol Records, der skulle betale?",
+          "segment": "musik",
+          "start": 48.53
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ifølge Top Dawg, ja. Og Capitol siger, de vil finde en løsning. Men de indrømmer ikke noget.",
+          "segment": "musik",
+          "start": 51.44
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Altså, en af verdens mest spillede sange, og så glemmer nogen at trykke på overfør.",
+          "segment": "musik",
+          "start": 59.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er den slags, der ender med advokater i stedet for en mail.",
+          "segment": "musik",
+          "start": 64.52
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så er der nyt fra Copenhell. Marilyn Manson-koncerten bliver flyttet.",
+          "segment": "musik",
+          "start": 68.02
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, den blev annonceret i november og skabte stor debat. Han er anklaget for overgreb.",
+          "segment": "musik",
+          "start": 73.48
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nu rykker den i stedet til K.B. Hallen den 8. juni. Altså godt to uger før festivalen.",
+          "segment": "musik",
+          "start": 79.86
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og man kan bytte sin festivalbillet til en ståplads frem til den 23. december.",
+          "segment": "musik",
+          "start": 85.89
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Skriver de noget om kritikken?",
+          "segment": "musik",
+          "start": 91.77
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nej. De skriver ikke, om kritikken har haft betydning for flytningen.",
+          "segment": "musik",
+          "start": 94.16
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hm, okay. Og så lige en god nyhed til sidst: Phoebe Bridgers har udgivet sine tabte demoer.",
+          "segment": "musik",
+          "start": 98.68
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "\"Lost Demos\", ja. Hun kalder det en chance for at høre albummet fra hendes telefons perspektiv.",
+          "segment": "musik",
+          "start": 105.66
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er altså en smuk måde at sige stemmememoer på.",
+          "segment": "musik",
+          "start": 111.81
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er det. Men vi spiller den, der koster ti millioner dollar. Doechii, \"Anxiety\".",
+          "segment": "musik",
+          "start": 115.38
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:1musbempyJAw5gfSKZHXP9",
+      "name": "Anxiety",
+      "artist": "Doechii",
+      "album": "Anxiety",
+      "image": "https://i.scdn.co/image/ab67616d0000b2733de7e97b3e5aa3eaccfc19ec",
+      "duration_ms": 249302,
+      "url": "https://open.spotify.com/track/1musbempyJAw5gfSKZHXP9",
+      "kobling": "Direkte kobling til musiknyt: det er netop 'Anxiety' og Gotye-samplet, der har udløst millionkravet — og Phoebe Bridgers udgiver nye demoer."
+    },
+    {
+      "type": "clip",
+      "src": "clip_03.mp3",
+      "duration": 82.96,
+      "label": "Dagens lette historie · Tak for i dag",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så dagens lette. Der er dansk nomineret til en fornem filmpris i Sverige.",
+          "segment": "let",
+          "start": 2.63
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nå? Hvem er det?",
+          "segment": "let",
+          "start": 7.78
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Sofie Topp Christensen. Hun er nomineret til en Guldbagge for bedste kvindelige hovedrolle.",
+          "segment": "let",
+          "start": 9.33
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og Guldbaggen, det er sådan den svenske Robert, ikke?",
+          "segment": "let",
+          "start": 15.4
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Jo, præcis. Det er det svenske filminstitut, der uddeler den.",
+          "segment": "let",
+          "start": 20.8
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hvad er det for en film?",
+          "segment": "let",
+          "start": 25.72
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Den hedder \"Lykke Post Partum\". Et drama om en mor med fødselsdepression efter sit andet barn.",
+          "segment": "let",
+          "start": 27.33
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og det er hendes første hovedrolle i en spillefilm?",
+          "segment": "let",
+          "start": 34.75
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er det. Hun siger selv, at det er meget stort for hende. Det skriver DR efter Ritzau.",
+          "segment": "let",
+          "start": 38.09
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Første hovedrolle, og så direkte til en nominering. Det er altså en god morgen for hende.",
+          "segment": "let",
+          "start": 43.93
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og det var Morgenradio for i dag. Tak fordi du var med, Frederik.",
+          "segment": "outro",
+          "start": 53.0
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Husk regnjakken. Og MitID, hvis du skal ringe til Skat.",
+          "segment": "outro",
+          "start": 58.21
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ha! God torsdag derude i det grå Aarhus.",
+          "segment": "outro",
+          "start": 62.36
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Vi slutter med noget, der kan holde humøret oppe hele vejen på arbejde.",
+          "segment": "outro",
+          "start": 66.52
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Rasmus Seebach og Ankerstjerne, \"Millionær\". Vi ses i morgen.",
+          "segment": "outro",
+          "start": 70.59
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:4pllRPq45GBTFQ1PFUgyLd",
+      "name": "Millionær",
+      "artist": "Rasmus Seebach, Ankerstjerne",
+      "album": "Mer End' Kærlighed",
+      "image": "https://i.scdn.co/image/ab67616d0000b273463f38b775b0c32098644ae9",
+      "duration_ms": 269053,
+      "url": "https://open.spotify.com/track/4pllRPq45GBTFQ1PFUgyLd",
+      "kobling": "Afslutning med dansk singalong-energi til en regnvåd torsdag — noget der kan holde humøret oppe hele vejen på arbejde."
+    }
+  ],
+  "podcast": "podcast.mp3",
+  "podcast_duration": 656.04,
+  "sources": [
+    {
+      "segment": "nyheder",
+      "titel": "Google må betale milliardbot og la foreldre slå av AI",
+      "kilde": "VG",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRVpwMVYyYUg0X2E4eG5JeERFVElzdTZlR2YxX3MyMThWQk1tUVZfWnhldDRFWkhnRTJGUVpwOWVCa0hWbGZwVXdXVHpHdk1lX3E3TDBQbVdlZGd0OThmbWRuR1NTSmhxT3AyMENLVUdkcnJpQ0RxeDZ3dTVjUGNOeVFLaE9mZEd5VGFRcXFMam9GeWcw?oc=5"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Regeringen lancerer strakspakke for AI i gymnasiet: Her er de nye regler",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/regeringen-lancerer-strakspakke-ai-i-gymnasiet-her-er-de-nye-regler"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Skat skærper identitetstjek efter CPR-læk",
+      "kilde": "DR Nyheder",
+      "link": "https://www.dr.dk/nyheder/seneste/skat-skaerper-identitetstjek-efter-cpr-laek"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Europa slår ring om Zelenskyj etter Trump-kritikk",
+      "kilde": "NRK",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTjFOcmxCcjNTM3h0VDR4UzZRMl9mdjBQOFhxYi1QNG1XaHJKdjR5TUFZTzZWMmhmNVd6algwaVBUQWhIUFV0QnFaTGFoYkFWX0l5aC1LLWJQanY5RDFZTHoyaDE3QzRTbmFzR3pxTFFTY2R3akJxNGgycUdNbUFDa01vM2Qwb3g5aExDQzFB?oc=5"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Boligsalget er på vej mod fjerdebedste år",
+      "kilde": "Politiken",
+      "link": "https://politiken.dk/danmark/art11103086/Boligsalget-er-p%C3%A5-vej-mod-fjerdebedste-%C3%A5r"
+    },
+    {
+      "segment": "sport",
+      "titel": "Eriksen taler ud: - Da jeg rejste mig, vidste jeg, det var slut",
+      "kilde": "tv2.dk",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUmRjM25weE94WjM3UmQ2S3RMTU1UQklFUnRpU3htMGQwaE5XaXNtUUd3SmpIUHRxMzJpNllMTGlSSUU1ZGpycnNOUmo5Z01ab3FLZGVQSXBNNjFSMXdzdVNFRTBMTHZaSDdSamxhS0NQMlE1aGFvRXU5MEFjSE9Vb3FLZFc1c05uRERMM0FBV0x0VDRiaWJJRDV2UUZfelE?oc=5"
+    },
+    {
+      "segment": "sport",
+      "titel": "Benfica scorer i overtiden og sender HB Køge ud i mørket",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/fodbold/championsleague/hb-koege-kaemper-overlevelse-i-champions-league"
+    },
+    {
+      "segment": "sport",
+      "titel": "Flere spørgsmål melder sig til VM-truppen: Hvad med Lauge?",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/haandbold/herrelandsholdet/i-dag-praesenteres-danmarks-vm-trup"
+    },
+    {
+      "segment": "sport",
+      "titel": "FOTBALLRYKTENE: Hevder Manchester United vil punge ut 800 millioner for stopperstjerne",
+      "kilde": "TV 2",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQXZSVXN4ZnhKQVNqeHJSMDhzeEhsR0hiUUREcDgtOUd3d2JnQW5nQU1yZTd2U1BjRlNQNDBxWXBta3FCTzJ2S19feEI3WGo3U2xCbEN5dDVHakVQSmVYblBjcnU2RGJ6TzBfQ3VQb25KdEpjX19lVHRYWXUyUlZSRFZlTktUTzM1OHk1ekVianFJOGZQMmgyMzNfSUlldUVDRGFxcnd5Vi0?oc=5"
+    },
+    {
+      "segment": "musik",
+      "titel": "Doechiis bagland reagerer på Gotyes millionstore erstatningskrav for sample af hitsang",
+      "kilde": "Soundvenue",
+      "link": "https://soundvenue.com/musik/2026/12/doechiis-bagland-reagerer-paa-gotyes-millionstore-erstatningskrav-for-sample-af-hitsang-710108"
+    },
+    {
+      "segment": "musik",
+      "titel": "Kontroversiel Marilyn Manson-koncert flyttes fra Copenhell",
+      "kilde": "Soundvenue",
+      "link": "https://soundvenue.com/musik/2026/12/kontroversiel-marilyn-manson-koncert-bliver-flyttet-709845"
+    },
+    {
+      "segment": "musik",
+      "titel": "Phoebe Bridgers officially releases ‘Lost Demos’",
+      "kilde": "NME",
+      "link": "https://www.nme.com/news/music/phoebe-bridgers-officially-releases-lost-demos-3979051"
+    },
+    {
+      "segment": "let",
+      "titel": "Dansk skuespiller nomineret til fornem filmpris i Sverige",
+      "kilde": "DR Nyheder",
+      "link": "https://www.dr.dk/nyheder/seneste/dansk-skuespiller-nomineret-til-fornem-filmpris-i-sverige"
+    }
+  ],
+  "kildestatus": {
+    "nyheder/DR Nyheder": "ok (20)",
+    "nyheder/DR Indland": "ok (20)",
+    "nyheder/DR Udland": "ok (20)",
+    "nyheder/TV 2 Nyheder": "ok (0)",
+    "nyheder/Politiken": "ok (20)",
+    "nyheder/Google News DK": "ok (30)",
+    "nyheder/Google News Tech": "ok (40)",
+    "nyheder/Google News Økonomi": "ok (40)",
+    "nyheder/Google News AI & marketing": "ok (40)",
+    "lokalt/TV 2 Østjylland": "ok (0)",
+    "lokalt/Google News Aarhus": "ok (4)",
+    "lokalt/Århus Stiftstidende": "ok (0)",
+    "sport/DR Sporten": "ok (20)",
+    "sport/TV 2 Sport": "ok (1)",
+    "sport/Bold.dk": "ok (0)",
+    "sport/Google News Fodbold": "ok (3)",
+    "sport/Google News Sport": "ok (40)",
+    "musik/GAFFA": "ok (0)",
+    "musik/Soundvenue": "ok (10)",
+    "musik/Pitchfork News": "ok (30)",
+    "musik/NME": "ok (10)",
+    "musik/Google News Musik": "ok (14)"
+  },
+  "test": false
+}

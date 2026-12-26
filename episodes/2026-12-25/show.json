@@ -1,0 +1,908 @@
+{
+  "date": "2026-12-25",
+  "dato_tekst": "fredag den 25. december 2026",
+  "title": "Kongelig jul i Aarhus, Altmans AI-advarsel og Jon Dahl til England",
+  "station": "Morgenradio",
+  "slogan": "Frederiks personlige morgen",
+  "generated_at": "2026-12-25T11:35:48+01:00",
+  "tema": "Første juledag i gråvejr: kongelig jul i Aarhus, Sam Altmans AI-advarsel og en stille fodboldferie med Jon Dahl-nyt.",
+  "items": [
+    {
+      "type": "clip",
+      "src": "clip_00.mp3",
+      "duration": 322.43,
+      "label": "God morgen + vejret · Nyhederne",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "Godmorgen, Frederik. Det er fredag den femogtyvende december, første juledag, og du er på Morgenradio.",
+          "segment": "intro",
+          "start": 8.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og godmorgen til dig også, Sofie. Jeg har stadig andesteg i systemet.",
+          "segment": "intro",
+          "start": 15.66
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det tror jeg godt, man kan høre. Vi har en god blanding i dag.",
+          "segment": "intro",
+          "start": 20.38
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, hvad får vi?",
+          "segment": "intro",
+          "start": 24.42
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Sam Altman advarer om et kritisk øjeblik for kunstig intelligens. Trump vil skrive under på en omstridt chiplov.",
+          "segment": "intro",
+          "start": 26.0
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og kongefamilien holder jul i Aarhus. Nærmest nede om hjørnet fra dig, Frederik.",
+          "segment": "intro",
+          "start": 35.13
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Plus Jon Dahl, der efter alt at dømme skal til England. Mere om det i sporten.",
+          "segment": "intro",
+          "start": 40.67
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Men først vejret. Hvor gråt er det derude?",
+          "segment": "intro",
+          "start": 47.52
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ret gråt. Syv grader og overskyet i Aarhus lige nu, og det bliver mellem syv og ti i dag.",
+          "segment": "intro",
+          "start": 51.1
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Regn?",
+          "segment": "intro",
+          "start": 56.94
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Kun tyve procents risiko. Vinden er helt mild, op til fem meter i sekundet.",
+          "segment": "intro",
+          "start": 57.72
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Så cyklen kan sagtens komme frem. Men pas på, solen står først op otte enoghalvtreds.",
+          "segment": "intro",
+          "start": 63.03
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og ned igen kvart i fire. Så det er sådan en dag, hvor man tænder stearinlys hele vejen igennem.",
+          "segment": "intro",
+          "start": 69.17
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi starter med Sam Altman, manden bag OpenAI. Han er ude med en ret kontant advarsel.",
+          "segment": "nyheder",
+          "start": 79.35
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hvad siger han?",
+          "segment": "nyheder",
+          "start": 85.66
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "At vi står i et kritisk øjeblik for kunstig intelligens. Det skriver blandt andre Finansavisen og TV 2.",
+          "segment": "nyheder",
+          "start": 86.68
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Kritisk hvordan?",
+          "segment": "nyheder",
+          "start": 94.55
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Han advarer om, at systemerne på flere områder overgår menneskelige evner. Og så opfordrer han USA til at føre mere tilsyn med branchen.",
+          "segment": "nyheder",
+          "start": 96.08
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Altså ham der sælger produktet, der beder om mere kontrol med sig selv.",
+          "segment": "nyheder",
+          "start": 105.76
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja, og det er jo præcis det, kritikerne hæfter sig ved. Han har også talt om et føderalt tilsyn.",
+          "segment": "nyheder",
+          "start": 110.96
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Frederik, du sidder med AI i marketing til daglig. Den her samtale kommer til at fylde på bureauerne i det nye år.",
+          "segment": "nyheder",
+          "start": 117.32
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Helt sikkert. Og den hænger sammen med den næste historie, for chips er jo hele fundamentet.",
+          "segment": "nyheder",
+          "start": 125.26
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Trump og chiploven, ja.",
+          "segment": "nyheder",
+          "start": 131.02
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Han siger til NBC, at han skriver under. Selvom han selv tror, det giver en masse problemer.",
+          "segment": "nyheder",
+          "start": 133.64
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Han er altså imod sin egen underskrift?",
+          "segment": "nyheder",
+          "start": 140.43
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Lidt. Han har kaldt det noget, der sandsynligvis fører til en omfattende handelskrig. Men han vil ikke nedlægge veto.",
+          "segment": "nyheder",
+          "start": 143.62
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hvad går loven ud på?",
+          "segment": "nyheder",
+          "start": 151.48
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Øget kontrol med eksport af avancerede mikrochips. Virksomheder skal kunne spore deres chips for at bekæmpe smugling.",
+          "segment": "nyheder",
+          "start": 153.48
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og Kina?",
+          "segment": "nyheder",
+          "start": 161.9
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "De har varslet et resolut modsvar. Reuters erfarer, at man overvejer restriktioner på sjældne jordarter, måske et totalt eksportforbud.",
+          "segment": "nyheder",
+          "start": 163.08
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hold da op. Det er jo det, der ligger i alt fra elbiler til telefoner.",
+          "segment": "nyheder",
+          "start": 173.0
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ursula von der Leyen er også kritisk og har bedt amerikanske politikere tænke sig om en ekstra gang. Det her skriver DR og Politiken.",
+          "segment": "nyheder",
+          "start": 177.87
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Vi bliver nok klogere i januar.",
+          "segment": "nyheder",
+          "start": 187.43
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så til noget tættere på. Kongefamilien holder jul på Marselisborg Slot.",
+          "segment": "nyheder",
+          "start": 189.98
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og de var i kirke i går aftes, ikke?",
+          "segment": "nyheder",
+          "start": 195.11
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Jo, juleaftensgudstjeneste i Aarhus Domkirke. Og i dag kom de igen, kort før klokken ti til højmesse.",
+          "segment": "nyheder",
+          "start": 198.92
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "To gange på under et døgn. Det er flittigt.",
+          "segment": "nyheder",
+          "start": 206.58
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "DR skriver, at der var kø foran kirken, før de kongelige ankom. Dronning Margrethe var også med.",
+          "segment": "nyheder",
+          "start": 210.1
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hvor længe bliver de i byen?",
+          "segment": "nyheder",
+          "start": 216.78
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ifølge kalenderen er der kongelig jul i Aarhus til den otteogtyvende. Så vender kongen tilbage til Amalienborg.",
+          "segment": "nyheder",
+          "start": 219.17
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så er der jo lige en nytårstale, der skal øves.",
+          "segment": "nyheder",
+          "start": 226.24
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hans tredje. Dronning Margrethe bliver på Marselisborg til den tredivte, skriver Ritzau.",
+          "segment": "nyheder",
+          "start": 229.76
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Sidste år holdt de ellers jul i København.",
+          "segment": "nyheder",
+          "start": 236.35
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Præcis. Så det er lidt en hjemkomst.",
+          "segment": "nyheder",
+          "start": 239.5
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "To alvorlige ting til sidst. Trump siger, at han inden for få uger vil afklare, om USA skal gribe militært ind i Cuba.",
+          "segment": "nyheder",
+          "start": 242.85
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hvad siger han helt præcist?",
+          "segment": "nyheder",
+          "start": 251.79
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "At det ved de ikke endnu, men at de finder ud af det i løbet af de næste par uger. Udenrigsminister Marco Rubio har været i dialog med Cuba.",
+          "segment": "nyheder",
+          "start": 253.94
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og presset er jo steget hele året.",
+          "segment": "nyheder",
+          "start": 264.15
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja, efter at Nicolás Maduro blev fjernet fra magten i Venezuela. Trump siger, at Cuba er bragt i en meget svækket tilstand.",
+          "segment": "nyheder",
+          "start": 267.49
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så er der uroen i Israel.",
+          "segment": "nyheder",
+          "start": 277.27
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja. I løbet af de seneste femten dage har højrefløjen demonstreret mod den nye regering, der er støttet af arabiske partier.",
+          "segment": "nyheder",
+          "start": 279.61
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og det er blevet voldsomt flere steder.",
+          "segment": "nyheder",
+          "start": 288.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Flere steder er demonstrationerne udviklet sig til voldelige sammenstød. Og israelske arabere er blevet mål for overgreb fra dele af højrefløjens støtter.",
+          "segment": "nyheder",
+          "start": 291.17
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Protesterne bakkes op af tidligere premierminister Benjamin Netanyahu. DR's Christian Klein følger det.",
+          "segment": "nyheder",
+          "start": 301.59
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det var nyhederne. Og nu skal der lidt liv i huset juledag morgen.",
+          "segment": "nyheder",
+          "start": 309.71
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Solen står jo først op otte enoghalvtreds, så vi må selv levere lyset.",
+          "segment": "nyheder",
+          "start": 314.32
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Her er Nik og Jay med Lækker.",
+          "segment": "nyheder",
+          "start": 319.8
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:6wqpsj3Gjty9r6CFs5F6Ig",
+      "name": "Lækker",
+      "artist": "Nik & Jay",
+      "album": "Nik & Jay 2",
+      "image": "https://i.scdn.co/image/ab67616d0000b2735969c8b0ead2062e4eee7a92",
+      "duration_ms": 203960,
+      "url": "https://open.spotify.com/track/6wqpsj3Gjty9r6CFs5F6Ig",
+      "kobling": "Solen står først op 08:51, så der skal dansk energi og godt humør til at vække huset juledag morgen."
+    },
+    {
+      "type": "clip",
+      "src": "clip_01.mp3",
+      "duration": 159.82,
+      "label": "Nyt fra Aarhus · Sporten",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Det er altså stadig en banger. Jeg bliver tyve år yngre.",
+          "segment": "aarhus",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så lidt mere Aarhus, for byen er jo nærmest lukket ned i dag.",
+          "segment": "aarhus",
+          "start": 6.99
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Første juledag. Ingen biler, ingen mennesker.",
+          "segment": "aarhus",
+          "start": 11.61
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Bortset fra Domkirken, hvor der ifølge DR var kø, før de kongelige kom.",
+          "segment": "aarhus",
+          "start": 15.06
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Mange ville nok bare gerne høre kongefamilien synge med på salmerne.",
+          "segment": "aarhus",
+          "start": 20.13
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og om der bliver kongelig julefrokost på Marselisborg bagefter, det har kongehuset ikke meldt ud.",
+          "segment": "aarhus",
+          "start": 25.08
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Frederik, hvis du går en tur ved slottet i dag, så kig dig for.",
+          "segment": "aarhus",
+          "start": 31.51
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vejret er faktisk til det. Gråt, ja, men tørt det meste af dagen og næsten ingen vind.",
+          "segment": "aarhus",
+          "start": 35.34
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Perfekt rester-og-frisk-luft-vejr.",
+          "segment": "aarhus",
+          "start": 42.34
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Sporten. Og der er faktisk dansk trænernyt.",
+          "segment": "sport",
+          "start": 47.8
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, flere medier skriver, at Jon Dahl Tomasson overtager roret i en engelsk klub. Det er med i DR Sportens blog.",
+          "segment": "sport",
+          "start": 51.42
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Er du overrasket?",
+          "segment": "sport",
+          "start": 60.58
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ikke rigtig. Han har jo været rundt om engelsk fodbold før, og han er en af de danske trænere, der bliver nævnt.",
+          "segment": "sport",
+          "start": 62.47
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi venter på den endelige bekræftelse, men medierne er ret enige.",
+          "segment": "sport",
+          "start": 69.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så er der ballade i Fifa igen.",
+          "segment": "sport",
+          "start": 74.25
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja, VG skriver, at en uafhængig aktør varsler en granskning. Den går i gang i det nye år.",
+          "segment": "sport",
+          "start": 77.32
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hm, okay. Så den sag lever videre ind i januar.",
+          "segment": "sport",
+          "start": 83.81
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og i Norge er Tom Bramel færdig i Brann, ifølge Bergensavisen.",
+          "segment": "sport",
+          "start": 84.23
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Men den bedste danske historie lige nu er altså badminton.",
+          "segment": "sport",
+          "start": 89.86
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Anders Antonsen, ja. Verdensetter for første gang i karrieren.",
+          "segment": "sport",
+          "start": 94.87
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Efter et efterår med tre turneringssejre. Og han troede ikke selv på det.",
+          "segment": "sport",
+          "start": 99.6
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nej, han fortæller til DR Sporten, at han engang sagde til landstræner Kenneth Jonassen, at han ikke troede, han havde stabiliteten.",
+          "segment": "sport",
+          "start": 105.11
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Han så sig selv som titeljæger. Nappe nogle titler og acceptere, at det ikke sad hele året.",
+          "segment": "sport",
+          "start": 113.84
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og nu siger han, at han har færre dage, hvor han falder igennem. Han kalder det en modning.",
+          "segment": "sport",
+          "start": 120.52
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er flot. At ligge nummer et i verden kalder han en enorm bedrift i sig selv.",
+          "segment": "sport",
+          "start": 124.03
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så United, som du altid ender med at nævne.",
+          "segment": "sport",
+          "start": 129.82
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "VG kalder det United-krisen. De skal bryde en mareridtsagtig julestatistik.",
+          "segment": "sport",
+          "start": 133.01
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det lyder som en opgave til mellem jul og nytår.",
+          "segment": "sport",
+          "start": 139.4
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og ellers er det jo sportsjul på tv. Nettavisen og Klartale har begge guider til, hvad der kommer.",
+          "segment": "sport",
+          "start": 142.91
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så der er noget at falde om i sofaen til. Vi skifter gear med noget internationalt.",
+          "segment": "sport",
+          "start": 150.45
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Her er Bruno Mars og 24K Magic.",
+          "segment": "sport",
+          "start": 156.12
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:6b8Be6ljOzmkOmFslEb23P",
+      "name": "24K Magic",
+      "artist": "Bruno Mars",
+      "album": "24K Magic",
+      "image": "https://i.scdn.co/image/ab67616d0000b273232711f7d66a1e19e89e28c5",
+      "duration_ms": 225983,
+      "url": "https://open.spotify.com/track/6b8Be6ljOzmkOmFslEb23P",
+      "kobling": "Internationalt løft efter nyhedsblokken – let og dansabelt, uden at blive for tungt oven på Cuba og Israel."
+    },
+    {
+      "type": "clip",
+      "src": "clip_02.mp3",
+      "duration": 75.27,
+      "label": "Musiknyt",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Den der basgang. Jeg kan simpelthen ikke sidde stille.",
+          "segment": "musik",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og vi bliver i musikken, for der er sluppet noget juleguf ud.",
+          "segment": "musik",
+          "start": 6.62
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Rosalía, ikke?",
+          "segment": "musik",
+          "start": 10.65
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Jo. Hun har netop udsendt en koncertfilm fra sin Lux-verdensturné. Seksoghalvfems minutter.",
+          "segment": "musik",
+          "start": 12.53
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hvad er optaget?",
+          "segment": "musik",
+          "start": 18.83
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Den sidste aften af turnéen i Miami, som var udsolgt. Det skriver NME.",
+          "segment": "musik",
+          "start": 20.37
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er en fin julegave til fansene.",
+          "segment": "musik",
+          "start": 26.28
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så er der noget til dig, Mads. Jamiroquai er på vej med første album i ti år.",
+          "segment": "musik",
+          "start": 29.2
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nej, seriøst?",
+          "segment": "musik",
+          "start": 36.25
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja, og Thundercat er med på pladen. Han siger selv, at det bliver rigtig godt.",
+          "segment": "musik",
+          "start": 38.21
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hvordan beskriver Jay Kay det?",
+          "segment": "musik",
+          "start": 43.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Tilbage til den gamle skole, men med endnu mere groove.",
+          "segment": "musik",
+          "start": 46.11
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Så er jeg solgt. Ti år er lang tid.",
+          "segment": "musik",
+          "start": 49.84
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og en sidste: Bono og The Edge har lavet en julespecial med optagelser af Glen Hansard, man ikke har set før.",
+          "segment": "musik",
+          "start": 53.04
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Er der andre med?",
+          "segment": "musik",
+          "start": 58.92
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "David Letterman og Imelda May. Og det samler ind til hjemløseorganisationen Dublin Simon Community.",
+          "segment": "musik",
+          "start": 60.39
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er en fin måde at bruge en julespecial på.",
+          "segment": "musik",
+          "start": 67.37
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så tager vi Rosalía med videre. Her er DESPECHÁ.",
+          "segment": "musik",
+          "start": 70.67
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:53tfEupEzQRtVFOeZvk7xq",
+      "name": "DESPECHÁ",
+      "artist": "ROSALÍA",
+      "album": "MOTOMAMI +",
+      "image": "https://i.scdn.co/image/ab67616d0000b2734494c44870e1de47d6461532",
+      "duration_ms": 156787,
+      "url": "https://open.spotify.com/track/53tfEupEzQRtVFOeZvk7xq",
+      "kobling": "Direkte kobling til musiknyt: Rosalía har netop sluppet sin 'Lux'-koncertfilm, Jamiroquai er på vej med første album i ti år, og Bono og The Edge er aktuelle med julespecial."
+    },
+    {
+      "type": "clip",
+      "src": "clip_03.mp3",
+      "duration": 70.83,
+      "label": "Dagens lette historie · Tak for i dag",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Den der sang får et gråt Aarhus til at ligne Mallorca i otte sekunder.",
+          "segment": "let",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi slutter med dagens mærkeligste historie. Amerikanske myndigheder har udtalt sig om julemanden.",
+          "segment": "let",
+          "start": 7.6
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hvad har han nu gjort?",
+          "segment": "let",
+          "start": 13.96
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ifølge Aftenposten lyder meldingen, at en arbejdstilladelse ikke er det samme som en opholdstilladelse.",
+          "segment": "let",
+          "start": 15.9
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Så han må gerne levere gaver, men han kan ikke bare blive boende?",
+          "segment": "let",
+          "start": 23.29
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Sådan lyder det nogenlunde, ja.",
+          "segment": "let",
+          "start": 27.54
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Han er jo heller ikke typen, der bliver hængende til morgenmad.",
+          "segment": "let",
+          "start": 30.3
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nej, han er ret effektiv. Ude igen inden solopgang.",
+          "segment": "let",
+          "start": 33.57
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og dermed er vi ved vejs ende for i dag, Frederik.",
+          "segment": "outro",
+          "start": 41.43
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Husk nu: gråt, syv til ti grader, og lys først fra otte enoghalvtreds.",
+          "segment": "outro",
+          "start": 44.68
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så tag en ekstra kop kaffe og nyd, at der ikke er noget, du skal.",
+          "segment": "outro",
+          "start": 50.36
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Rigtig glædelig jul og god fredag derude.",
+          "segment": "outro",
+          "start": 55.11
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi slutter blødt af med noget dansk. Her er Medina med Et Øjeblik.",
+          "segment": "outro",
+          "start": 58.47
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:5JfPkiYySLMiDTvcD1kb4k",
+      "name": "Et Øjeblik",
+      "artist": "Medina",
+      "album": "Tæt På",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f1e0c9f361e7746e598e1e9c",
+      "duration_ms": 196853,
+      "url": "https://open.spotify.com/track/5JfPkiYySLMiDTvcD1kb4k",
+      "kobling": "Dansk afrunding i et roligt, gråt juledagsvejr på 7-10 grader – varmt, kendt og med fart nok til at komme ud ad døren."
+    }
+  ],
+  "podcast": "podcast.mp3",
+  "podcast_duration": 640.73,
+  "sources": [
+    {
+      "segment": "nyheder",
+      "titel": "Sam Altman: – Et kritisk øyeblikk for AI",
+      "kilde": "Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRWR2R3lfbUQ2SllteGhabTBDcWx2RUxsTkJPRWZ2YjRERW5zLW8yR3BQc090dnpFTHNfSmR4a2NNMVNncUcyTmx6LUFBeDBpYXdSREVWZFV2bFdVdzE0Y0tFZjkzYm53eV9uMWlUTUl5SC0yV1NMLTQwaTdRZEt5VWVrVkxPWHBqWmZVbkE1aXBxS3JPdk1mR3RR?oc=5"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Trump vil underskrive chiplov trods frygt for handelskrig",
+      "kilde": "DR Udland",
+      "link": "https://www.dr.dk/nyheder/udland/trump-vil-underskrive-chiplov-trods-frygt-handelskrig"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Se billederne: Dronning Margrethe med til julegudstjeneste",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/se-billederne-dronning-margrethe-med-til-julegudstjeneste"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Trump vil afklare mulig militæraktion i Cuba inden for få uger",
+      "kilde": "DR Udland",
+      "link": "https://www.dr.dk/nyheder/udland/trump-vil-afklare-mulig-militaeraktion-i-cuba-inden-faa-uger"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "DR-journalist om kaos i Israel: 'Voldsomme demonstrationer'",
+      "kilde": "DR Udland",
+      "link": "https://www.dr.dk/nyheder/udland/reels/dr-journalist-om-kaos-i-israel-voldsomme-demonstrationer"
+    },
+    {
+      "segment": "sport",
+      "titel": "Fifa-bråket: Uavhengig aktør varsler gransking – starter på nyåret",
+      "kilde": "VG",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaGJhRkMyN2o3TlZjdzBMVERmYnpoSnFtMUNjdkdjWE8xRDlxV00ySzhCZ0wwbXJxcDNOYXY3RzlMUnA2aEhxVW9sM3NfcEU2Ym01RnBaMVI1MGNtQ2kwRDN0UzVNOWtKYS0yZG5USEtNZ0NhYlE3aklRS3hPX1RNcDEwTXNKaTh1SXZ3ZkdjWUc0QS1sYzVTZ1dPUllOMzVKZXc?oc=5"
+    },
+    {
+      "segment": "sport",
+      "titel": "Medier: Jon Dahl overtager roret i engelsk klub",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13097026#liveblog-embed"
+    },
+    {
+      "segment": "sport",
+      "titel": "Danmarks nye verdensetter tvivlede selv på stor bedrift",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/badminton/danmarks-nye-verdensetter-tvivlede-selv-paa-stor-bedrift"
+    },
+    {
+      "segment": "sport",
+      "titel": "United-krisen: Må bryte marerittaktig julestatistikk",
+      "kilde": "VG",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeFQ1bEpETzlyWkhOdDBFQUlzRFd2V0RUSllHaGptamgwUGVwWTJTQlFfOTVqWDFwZjN2VjBJSi1Dc3Y1R3NLS1VTRW1kaUowVWsxUFpWM2ZvbklydnJjTEZSVEp0cXhpWjVqaUt3ekc3SDNJMDZSc2ZiZ1dZSGg5aE5aS0VFQlF4bHFtN1Z3?oc=5"
+    },
+    {
+      "segment": "musik",
+      "titel": "Rosalía releases ‘Lux’ world tour concert film for Christmas – here’s how to watch",
+      "kilde": "NME",
+      "link": "https://www.nme.com/news/music/rosalia-releases-lux-world-tour-concert-film-for-christmas-heres-how-to-watch-3979904"
+    },
+    {
+      "segment": "musik",
+      "titel": "Thundercat to feature on Jamiroquai’s first new album in 10 years: “It’s gonna be great”",
+      "kilde": "NME",
+      "link": "https://www.nme.com/news/music/thundercat-to-feature-jamiroquai-first-new-album-in-10-years-3979865"
+    },
+    {
+      "segment": "musik",
+      "titel": "U2’s Bono and The Edge release Christmas special featuring unseen Glen Hansard performances",
+      "kilde": "NME",
+      "link": "https://www.nme.com/news/music/u2-bono-the-edge-christmas-special-featuring-unseen-glen-hansard-performances-3979900"
+    },
+    {
+      "segment": "let",
+      "titel": "USAs myndigheter om julenissen: – Arbeidstillatelse er ikke det samme som oppholdstillatelse",
+      "kilde": "Aftenposten",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORFU0eFM4amp1NGs3aHFMZU5KTGRQdFpXU3VicHZBMkkyS05makRFQ3d6eG0wQU1tY3BhN1E2MkR5TWVoWkZXMi10UVczMGprcWtKX1A0aGc4WGI1VVc3b2Z0VG5PZDJ1YTJPbjlkUm1WR1VsWm1VclFCSUFPZUFST1djNHRlWl9rY1VKS3l6NUJvNnZORElPNzBGMkhXRy1KeERQTkhjTGZ4bGdhaTQ4Vk5INmpmUlFUNXRNM18xc2FZRnZIMWZHSzBmdjQ?oc=5"
+    }
+  ],
+  "kildestatus": {
+    "nyheder/DR Nyheder": "ok (20)",
+    "nyheder/DR Indland": "ok (20)",
+    "nyheder/DR Udland": "ok (20)",
+    "nyheder/TV 2 Nyheder": "ok (0)",
+    "nyheder/Politiken": "ok (20)",
+    "nyheder/Google News DK": "ok (30)",
+    "nyheder/Google News Tech": "ok (40)",
+    "nyheder/Google News Økonomi": "ok (40)",
+    "nyheder/Google News AI & marketing": "ok (40)",
+    "lokalt/TV 2 Østjylland": "ok (0)",
+    "lokalt/Google News Aarhus": "ok (3)",
+    "lokalt/Århus Stiftstidende": "ok (0)",
+    "sport/DR Sporten": "ok (20)",
+    "sport/TV 2 Sport": "ok (0)",
+    "sport/Bold.dk": "ok (0)",
+    "sport/Google News Fodbold": "ok (5)",
+    "sport/Google News Sport": "ok (40)",
+    "musik/GAFFA": "ok (0)",
+    "musik/Soundvenue": "ok (10)",
+    "musik/Pitchfork News": "ok (30)",
+    "musik/NME": "ok (10)",
+    "musik/Google News Musik": "ok (10)"
+  },
+  "test": false
+}
