@@ -1,0 +1,837 @@
+{
+  "date": "2026-12-29",
+  "dato_tekst": "tirsdag den 29. december 2026",
+  "title": "Cuba-angreb, ulovligt fyrværkeri og Frank Ocean er tilbage",
+  "station": "Morgenradio",
+  "slogan": "Frederiks personlige morgen",
+  "generated_at": "2026-12-29T12:00:16+01:00",
+  "tema": "Nytåret nærmer sig med ulovligt fyrværkeri og politi på gaden, mens USA's angreb på Cuba fylder i udlandet",
+  "items": [
+    {
+      "type": "clip",
+      "src": "clip_00.mp3",
+      "duration": 320.03,
+      "label": "God morgen + vejret · Nyhederne",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "Godmorgen, Frederik. Det er tirsdag den 29. december, og du er landet i Morgenradio.",
+          "segment": "intro",
+          "start": 8.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Godmorgen. Dagene mellem jul og nytår, hvor ingen helt ved hvilken dag det er.",
+          "segment": "intro",
+          "start": 14.39
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi har en del i dag. Demokrater i USA kræver stadig svar på, hvorfor Cuba blev angrebet.",
+          "segment": "intro",
+          "start": 19.07
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og herhjemme: kanonslag i pakkeposten, politiovervågning på Store Torv og året, hvor strømmen blev rigtig dyr.",
+          "segment": "intro",
+          "start": 25.78
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Plus Frank Ocean, der dukker op med ny musik efter ti år.",
+          "segment": "intro",
+          "start": 33.83
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det troede jeg aldrig jeg skulle sige højt i radioen.",
+          "segment": "intro",
+          "start": 38.49
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Men først vejret i Aarhus. Lige nu seks grader og let støvregn.",
+          "segment": "intro",
+          "start": 42.41
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og mere af samme slags hele dagen. Mellem fem og syv grader, lidt over halvtreds procents risiko for nedbør.",
+          "segment": "intro",
+          "start": 48.08
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vind op til ni meter i sekundet. Så cyklen kan sagtens bruges, Frederik, men tag regnjakken.",
+          "segment": "intro",
+          "start": 55.68
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og solen? Den står op 8.51 og er færdig igen 15.50.",
+          "segment": "intro",
+          "start": 61.94
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi skal nok få mere lys. Nyhederne nu.",
+          "segment": "intro",
+          "start": 67.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi starter i USA. Flere demokrater spørger stadig: hvorfor var det nødvendigt at angribe Cuba?",
+          "segment": "nyheder",
+          "start": 73.86
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Angrebet mod Havana fandt sted mandag morgen dansk tid. Trump siger, Cuba udgjorde en overhængende trussel mod USA.",
+          "segment": "nyheder",
+          "start": 81.77
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Men centrale medlemmer af Kongressen er nu blevet orienteret telefonisk, og ifølge flere af dem blev der ikke fremlagt beviser.",
+          "segment": "nyheder",
+          "start": 90.45
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Mark Warner og Jim Himes, kommende formænd for efterretningsudvalgene, siger i en fælles erklæring, at intet i materialet peger på en overhængende trussel.",
+          "segment": "nyheder",
+          "start": 98.87
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og Chuck Schumer skriver på X, at administrationen flere timer efter stadig ikke kan forklare hvorfor eller med hvilket formål.",
+          "segment": "nyheder",
+          "start": 109.11
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Udenrigsminister Marco Rubio, forsvarsminister Pete Hegseth og CIA-direktør John Ratcliffe stod for orienteringen, skriver CNN.",
+          "segment": "nyheder",
+          "start": 118.13
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvad ved vi om selve angrebet?",
+          "segment": "nyheder",
+          "start": 129.0
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ikke så meget endnu. DR har talt med cubanere nær havnen i Havana. De fortæller, at det varede omkring ti minutter.",
+          "segment": "nyheder",
+          "start": 131.16
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er ikke offentligt kendt, præcis hvad administrationen lagde frem bag lukkede døre. Vi følger det.",
+          "segment": "nyheder",
+          "start": 139.32
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så til Tyskland, hvor en bygning er styrtet sammen i Leverkusen vest i landet.",
+          "segment": "nyheder",
+          "start": 146.29
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Flere er døde. Brandvæsnet arbejdede natten igennem i murbrokkerne for at lede efter overlevende, skriver det tyske medie WDR.",
+          "segment": "nyheder",
+          "start": 152.02
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "En meget svær indsats. Mere ved vi ikke på nuværende tidspunkt.",
+          "segment": "nyheder",
+          "start": 161.73
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Herhjemme nærmer nytåret sig, og DR har kigget på, hvor nemt man skaffer ulovligt fyrværkeri.",
+          "segment": "nyheder",
+          "start": 166.19
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Svaret er skræmmende nemt. Anonyme Snapchat-profiler sælger alt fra krysantemumbomber til kanonslag.",
+          "segment": "nyheder",
+          "start": 172.91
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og flere af dem tilbyder at sende det med helt almindelig pakkepost.",
+          "segment": "nyheder",
+          "start": 179.88
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Altså samme bånd som dine julegaver. Kemiker Peter Hald fra Aarhus Universitet siger, nogle kanonslag er oppe på 300 gram nettoeksplosivstof.",
+          "segment": "nyheder",
+          "start": 184.58
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvad svarer det til?",
+          "segment": "nyheder",
+          "start": 195.44
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Han kalder det en lille granat. Og problemet er, at ingen ved, det ligger der.",
+          "segment": "nyheder",
+          "start": 197.0
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Han nævner jo eksemplet med en lastbil, der brænder. Brandfolkene rykker ud uden at vide, der ligger sprængstof i pakkerne.",
+          "segment": "nyheder",
+          "start": 202.04
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "På Daos pakkecenter i Fredericia kører der lidt over tredive millioner pakker igennem om året. De kender godt problemet.",
+          "segment": "nyheder",
+          "start": 211.21
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og de spørger ganske enkelt: hvorfor udsætter I andre mennesker for det her? Det er fuldstændig uanstændigt, lyder det.",
+          "segment": "nyheder",
+          "start": 218.69
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og det hænger jo sammen med den næste. Østjyllands Politi overvåger igen Store Torv i Aarhus nytårsaften.",
+          "segment": "nyheder",
+          "start": 226.75
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja, tv-overvågning og afspærring på udvalgte veje midt i byen. Det sættes op klokken 18 nytårsaftensdag.",
+          "segment": "nyheder",
+          "start": 234.67
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og pilles ned igen 1. januar klokken 10. Politiet er særligt opmærksomme på uforsvarlig affyring af fyrværkeri.",
+          "segment": "nyheder",
+          "start": 242.88
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så hvis du skal mod midtbyen nytårsaften, Frederik, så regn med afspærringer.",
+          "segment": "nyheder",
+          "start": 251.6
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og en sidste ting fra årsregnskabet: 2026 ender som det næstdyreste strømår nogensinde.",
+          "segment": "nyheder",
+          "start": 257.47
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvor meget taler vi?",
+          "segment": "nyheder",
+          "start": 264.51
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Energiselskabet OK siger knap 96 øre per kilowatt-time i Vestdanmark og godt 98 øre i Østdanmark.",
+          "segment": "nyheder",
+          "start": 266.23
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Kun slået af energikrisen i 2022, hvor det lå over halvandet hundrede øre.",
+          "segment": "nyheder",
+          "start": 275.32
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Forklaringen er, at vi har haft få rigtig billige timer og lange perioder med dyr strøm, især sidst på året.",
+          "segment": "nyheder",
+          "start": 281.86
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vind og sol har ellers leveret rekordmeget. Men meget ujævnt fordelt.",
+          "segment": "nyheder",
+          "start": 289.53
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, og så kom november med dunkelflaute. Gråt og vindstille. Herligt ord, elendig elpris.",
+          "segment": "nyheder",
+          "start": 295.75
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Norlys siger, der har været flere dage, hvor prisen svingede over en krone fra lavest til højest på et døgn.",
+          "segment": "nyheder",
+          "start": 304.58
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Så dem med timeafregning har haft noget at kigge på.",
+          "segment": "nyheder",
+          "start": 311.56
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi skifter gear. Her er Pharrell Williams med \"Happy\" live.",
+          "segment": "nyheder",
+          "start": 315.32
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:72K0gi3DyEuaW0kPCw0lrO",
+      "name": "Happy - Live",
+      "artist": "Pharrell Williams",
+      "album": "Happy (Live)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273223c7e6520f0136c5d21733b",
+      "duration_ms": 201106,
+      "url": "https://open.spotify.com/track/72K0gi3DyEuaW0kPCw0lrO",
+      "kobling": ""
+    },
+    {
+      "type": "clip",
+      "src": "clip_01.mp3",
+      "duration": 186.35,
+      "label": "Nyt fra Aarhus · Sporten",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Svært at være sur til den sang. Selv i støvregn.",
+          "segment": "aarhus",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så lige en sag fra Aarhus. En 32-årig mand fremstilles i grundlovsforhør her til formiddag.",
+          "segment": "aarhus",
+          "start": 6.79
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Sigtet for røveri i en butik på Søndergade midt i byen. Det oplyser anklagemyndigheden ved Østjyllands Politi.",
+          "segment": "aarhus",
+          "start": 14.04
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det skete i går eftermiddags. Han blev ifølge politiet opdaget i at stjæle kosmetik for flere tusinde kroner.",
+          "segment": "aarhus",
+          "start": 21.78
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "En vagt blev tilkaldt, og manden rev vagten i skægget i et forsøg på at slippe væk. Derfor røveri og ikke tyveri.",
+          "segment": "aarhus",
+          "start": 28.87
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Han er dansk statsborger og kendt for lignende kriminalitet, oplyser politiet til Ritzau. Vi ved ikke, hvad han selv siger til det.",
+          "segment": "aarhus",
+          "start": 37.45
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så en praktisk en til dem, der skal med toget omkring nytår: DSB lukker de udendørs billetautomater.",
+          "segment": "aarhus",
+          "start": 47.62
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "For at undgå hærværk. De åbner igen i løbet af 1. januar, og man kan stadig købe billet indendørs og i 7-Eleven på stationerne.",
+          "segment": "aarhus",
+          "start": 54.37
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Sidste år uden lukning var nytåret 2007-2008. Der blev 47 automater smadret.",
+          "segment": "aarhus",
+          "start": 63.76
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så forstår man godt beslutningen.",
+          "segment": "aarhus",
+          "start": 71.34
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Sporten. Og den er faktisk mest håndbold i dag.",
+          "segment": "sport",
+          "start": 76.64
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, Final 4 i pokalen. Viborg HK er klar til finalen for første gang i elleve år efter sejr over Sønderjyske.",
+          "segment": "sport",
+          "start": 81.41
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Elleve år. Det er lang tid at vente.",
+          "segment": "sport",
+          "start": 90.59
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og i den anden semifinale fik vi noget af en kamp. Odense var bagud med fem mod Team Esbjerg.",
+          "segment": "sport",
+          "start": 93.5
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og vandt alligevel?",
+          "segment": "sport",
+          "start": 100.13
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "37-35. Halilcevic udlignede til 35-35 halvandet minut før tid, og så gik det stærkt.",
+          "segment": "sport",
+          "start": 102.16
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvem lavede det afgørende?",
+          "segment": "sport",
+          "start": 110.76
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Vyakhireva scorede på straffekast til den første Odense-føring siden de tidlige minutter. Og Halilcevic lukkede den med en bold-erobring.",
+          "segment": "sport",
+          "start": 112.85
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så Odense kan forsvare titlen fra 2025. Finalen er i dag mod Viborg.",
+          "segment": "sport",
+          "start": 121.84
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og i fodbold, Frederik: Patrick Dorgu fortæller i et stort interview om forskellen på Michael Carrick og den nye United-manager Mauricio Pochettino.",
+          "segment": "sport",
+          "start": 127.61
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Stor forandring, siger han?",
+          "segment": "sport",
+          "start": 137.88
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Stor forandring, ja. Og så går der rygter i Norge om en Haaland-klausul, som Real Madrid skulle følge med i.",
+          "segment": "sport",
+          "start": 139.96
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er TV 2 i Norge, der skriver det. Vi tager det med et gran salt indtil videre.",
+          "segment": "sport",
+          "start": 148.65
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og til sidst skak. Magnus Carlsen missede guldet ved VM i hurtigskak.",
+          "segment": "sport",
+          "start": 153.73
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvad skete der?",
+          "segment": "sport",
+          "start": 159.46
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Han så ud til at have overtaget i sidste parti, men en fejl gjorde det remis mod Abdusattorov.",
+          "segment": "sport",
+          "start": 160.85
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så løb 20-årige Pranav Venkatesh fra Indien med titlen med ti point ud af tretten. Carlsen fik 9,5 og sølv.",
+          "segment": "sport",
+          "start": 167.44
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Han kalder det selv utroligt surt. Det forstår man godt.",
+          "segment": "sport",
+          "start": 177.55
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og når vi nu er ved sport: her er Nephew med \"Superliga\".",
+          "segment": "sport",
+          "start": 181.92
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:0KbOREDwQh7iuVT2g1xc0k",
+      "name": "Superliga",
+      "artist": "Nephew",
+      "album": "USADSB",
+      "image": "https://i.scdn.co/image/ab67616d0000b2733f0cf1a32501664b826af2a5",
+      "duration_ms": 222493,
+      "url": "https://open.spotify.com/track/0KbOREDwQh7iuVT2g1xc0k",
+      "kobling": "Dansk energi efter nyhederne, og et naturligt skifte fra fyrværkeri- og elprissnak til noget mere opløftende."
+    },
+    {
+      "type": "clip",
+      "src": "clip_02.mp3",
+      "duration": 90.64,
+      "label": "Musiknyt",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Nephew holder bare. Hver gang.",
+          "segment": "musik",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så musiknyt. Frank Ocean er vendt tilbage med ny musik.",
+          "segment": "musik",
+          "start": 5.39
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Efter ti år. \"Blonde\" er altså et årti gammelt nu.",
+          "segment": "musik",
+          "start": 9.95
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er en navnløs julesang, hvor skuespilleren Taylor Russell medvirker. NME skriver om den.",
+          "segment": "musik",
+          "start": 14.4
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Frank Ocean, der udgiver en julesang den 29. december. Meget ham.",
+          "segment": "musik",
+          "start": 21.23
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og Lana Del Rey har delt en smagsprøve på Instagram. En underspillet klaverballade.",
+          "segment": "musik",
+          "start": 26.04
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Som angiveligt ligger langt fra den country-lyd, hun ellers har varslet. Hun lover mere den 31.",
+          "segment": "musik",
+          "start": 32.23
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hun har to album færdige, har hun fortalt tidligere på måneden.",
+          "segment": "musik",
+          "start": 39.29
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så er der den her større pointe fra Soundvenue: 2026 var kvindernes år i musikken.",
+          "segment": "musik",
+          "start": 43.84
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvor tydeligt er det?",
+          "segment": "musik",
+          "start": 50.65
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ret tydeligt. Syv ud af otte nominerede til årets album ved Grammy er kvinder. Historisk har mænd vundet over halvfjerds procent af årgangene.",
+          "segment": "musik",
+          "start": 52.4
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og det er ikke bare Soundvenue, der synes det?",
+          "segment": "musik",
+          "start": 61.86
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nej. Sitet Album of the Year samler årslister fra 107 medier, og top tre er Phoebe Bridgers, Olivia Rodrigo og Tinashe.",
+          "segment": "musik",
+          "start": 65.12
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Fontaines D.C. ligger fjerde. Ellers er det kvindelige solister hele vejen ned.",
+          "segment": "musik",
+          "start": 76.19
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Så hvis man laver playlister til januar, er der nok at tage af.",
+          "segment": "musik",
+          "start": 82.22
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og nu, i anledning af comebacket: Frank Ocean med \"Chanel\".",
+          "segment": "musik",
+          "start": 86.45
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:6Nle9hKrkL1wQpwNfEkxjh",
+      "name": "Chanel",
+      "artist": "Frank Ocean",
+      "album": "Chanel",
+      "image": "https://i.scdn.co/image/ab67616d0000b273a0b780c23fc3c19bd412b234",
+      "duration_ms": 210285,
+      "url": "https://open.spotify.com/track/6Nle9hKrkL1wQpwNfEkxjh",
+      "kobling": "Frank Ocean er netop vendt tilbage med ny musik efter ti år — perfekt at følge musiknyt op med et af hans kendte numre."
+    },
+    {
+      "type": "clip",
+      "src": "clip_03.mp3",
+      "duration": 98.02,
+      "label": "Dagens lette historie · Tak for i dag",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Okay, dagens lette. København fik en ny svømmehal, KAI, i starten af december.",
+          "segment": "let",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vandkulturhus, hedder det vist. Og det kostede næsten en milliard kroner.",
+          "segment": "let",
+          "start": 9.39
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Anmelderne var vilde med det. Politiken gav seks ud af seks hjerter.",
+          "segment": "let",
+          "start": 14.37
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og de almindelige gæster?",
+          "segment": "let",
+          "start": 19.05
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "2,8 stjerner ud af fem på Google. Flest ét-stjernede.",
+          "segment": "let",
+          "start": 20.7
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Av. Hvad brokker de sig over?",
+          "segment": "let",
+          "start": 25.71
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Temperaturen, blandt andet. En gæst, Morten Moe, havde glædet sig til Ildbassinet på 42 grader.",
+          "segment": "let",
+          "start": 28.13
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og det var det ikke?",
+          "segment": "let",
+          "start": 34.94
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Måske 36 grader. Og et håndskrevet skilt om, at der kun er plads til fire ad gangen, ellers kan de ikke holde varmen.",
+          "segment": "let",
+          "start": 36.54
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Håndskrevet skilt i et byggeri til en milliard. Det er næsten poesi.",
+          "segment": "let",
+          "start": 44.01
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Isbadet skulle være 15 grader. Han mener, det var tæt på tyve.",
+          "segment": "let",
+          "start": 49.26
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så bare et bad, egentlig.",
+          "segment": "let",
+          "start": 53.98
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ellers går kritikken på kø og upraktisk indretning. Men selve huset roser folk.",
+          "segment": "let",
+          "start": 56.52
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja, tegnet af japanske arkitekter, 300.000 håndlavede mursten. En kalder det kronjuvelen i dansk svømmekultur.",
+          "segment": "let",
+          "start": 63.41
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Flot er det. Varmt er det bare ikke.",
+          "segment": "let",
+          "start": 72.69
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og dermed er vi ved vejs ende, Frederik. Tak fordi du lyttede med.",
+          "segment": "outro",
+          "start": 78.04
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Husk regnjakken. Og god tirsdag derude.",
+          "segment": "outro",
+          "start": 83.18
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi er tilbage i morgen. Hav en rigtig god dag.",
+          "segment": "outro",
+          "start": 86.81
+        }
+      ]
+    }
+  ],
+  "podcast": "podcast.mp3",
+  "podcast_duration": 707.43,
+  "sources": [
+    {
+      "segment": "nyheder",
+      "titel": "Efter orientering spørger flere demokrater stadig: Hvorfor var det nødvendigt at angribe Cuba?",
+      "kilde": "DR Udland",
+      "link": "https://www.dr.dk/nyheder/udland/efter-orientering-spoerger-flere-demokrater-stadig-hvorfor-var-det-noedvendigt-angribe-cuba"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Arbejder natten igennem i kollapset bygning i Tyskland",
+      "kilde": "DR Nyheder",
+      "link": "https://www.dr.dk/nyheder/seneste/arbejder-natten-igennem-i-kollapset-bygning-i-tyskland"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Kanonslag og krysantemumbomber sendes med pakkeposten: 'Det er fuldstændig uanstændigt'",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/krysantemumbomber-og-kanonslag-sendes-med-almindelig-pakkepost-der-er-en-chance-man-bliver-slaaet"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "2026 ender som det næstdyreste strømår",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/2026-ender-som-det-naestdyreste-stroemaar"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Politi overvåger igen torv i Aarhus til nytår",
+      "kilde": "DR Nyheder",
+      "link": "https://www.dr.dk/nyheder/seneste/politi-overvaager-igen-torv-i-aarhus-til-nytaar"
+    },
+    {
+      "segment": "sport",
+      "titel": "Første finaleplads i 11 år: Viborg er klar til pokalfinalen ved Final 4",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/haandbold/liveblog-med-seneste-nyt-om-dansk-og-international-haandbold"
+    },
+    {
+      "segment": "sport",
+      "titel": "Haaland-klausul vekker oppsikt – Real Madrid følger med",
+      "kilde": "TV 2",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQWJCR0RaendKZWdCTzQ0U1ZiZzAyS0pQOWxVWUgxOUpIV0JZX2pkV2FCU3lyNzgyM21sc0gyN0plaDV1MXNWV3piN0ZJc09OYzRHbTlZM1NwWFlNc0ZHR1JrSFh6M1RIRWRvM2NSWFRleGtOaC1jVHFJdTFwZ2RFNmpqa2VBY0NNQnMyc1VOS1pkd0U?oc=5"
+    },
+    {
+      "segment": "sport",
+      "titel": "Magnus Carlsen misser guldet ved VM i hurtigskak",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/seneste-sport/magnus-carlsen-misser-guldet-ved-vm-i-hurtigskak"
+    },
+    {
+      "segment": "sport",
+      "titel": "Vanvittigt Odense-comeback er en realitet",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/haandbold/storklubber-brager-sammen-i-kamp-om-finaleplads"
+    },
+    {
+      "segment": "musik",
+      "titel": "Frank Ocean returns with rare new song featuring Taylor Russell",
+      "kilde": "NME",
+      "link": "https://www.nme.com/news/music/frank-ocean-returns-with-rare-new-song-featuring-taylor-russell-3979948"
+    },
+    {
+      "segment": "musik",
+      "titel": "Hør bid af ny Lana Del Rey-sang, inden hun deler mere til nytår",
+      "kilde": "Soundvenue",
+      "link": "https://soundvenue.com/musik/2026/12/hoer-bid-af-ny-lana-del-rey-sang-inden-hun-deler-det-hele-til-nytaar-711177"
+    },
+    {
+      "segment": "musik",
+      "titel": "Historisk omsving: Musikbranchen er mændenes, men 2026 tilhørte kvinderne",
+      "kilde": "Soundvenue",
+      "link": "https://soundvenue.com/musik/2026/12/historisk-omsving-musikbranchen-er-maendenes-men-2026-tilhoerte-kvinderne-711044"
+    },
+    {
+      "segment": "let",
+      "titel": "Lunkne anmeldelser af lunkent vand i milliarddyr svømmehal",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/lunkne-anmeldelser-af-lunkent-vand-i-milliarddyr-svoemmehal"
+    }
+  ],
+  "kildestatus": {
+    "nyheder/DR Nyheder": "ok (20)",
+    "nyheder/DR Indland": "ok (20)",
+    "nyheder/DR Udland": "ok (20)",
+    "nyheder/TV 2 Nyheder": "ok (0)",
+    "nyheder/Politiken": "ok (20)",
+    "nyheder/Google News DK": "ok (30)",
+    "nyheder/Google News Tech": "ok (40)",
+    "nyheder/Google News Økonomi": "ok (40)",
+    "nyheder/Google News AI & marketing": "ok (40)",
+    "lokalt/TV 2 Østjylland": "ok (0)",
+    "lokalt/Google News Aarhus": "ok (2)",
+    "lokalt/Århus Stiftstidende": "ok (0)",
+    "sport/DR Sporten": "ok (20)",
+    "sport/TV 2 Sport": "ok (0)",
+    "sport/Bold.dk": "ok (0)",
+    "sport/Google News Fodbold": "ok (1)",
+    "sport/Google News Sport": "ok (40)",
+    "musik/GAFFA": "ok (0)",
+    "musik/Soundvenue": "ok (10)",
+    "musik/Pitchfork News": "ok (30)",
+    "musik/NME": "ok (10)",
+    "musik/Google News Musik": "ok (9)"
+  },
+  "test": false
+}

@@ -1,0 +1,855 @@
+{
+  "date": "2026-12-30",
+  "dato_tekst": "onsdag den 30. december 2026",
+  "title": "Cuba-spænding, AI-ballade og regnvejr over Aarhus",
+  "station": "Morgenradio",
+  "slogan": "Frederiks personlige morgen",
+  "generated_at": "2026-12-30T11:47:18+01:00",
+  "tema": "Sidste hverdag før nytår: Cuba-spændingen, AI-overskrifter og regnvejr over Aarhus mens landet gør klar til raketterne.",
+  "items": [
+    {
+      "type": "clip",
+      "src": "clip_00.mp3",
+      "duration": 301.9,
+      "label": "God morgen + vejret · Nyhederne",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "Godmorgen, Frederik. Det er onsdag den 30. december, og du er landet i Morgenradio.",
+          "segment": "intro",
+          "start": 8.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Sidste rigtige hverdag før raketterne. Hvis man da overhovedet arbejder i dag.",
+          "segment": "intro",
+          "start": 14.04
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nogen gør jo. Og i dag har vi Cuba, hvor Trump taler om tålmodighed der ikke er ubegrænset.",
+          "segment": "intro",
+          "start": 19.27
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Vi har også to AI-historier, der begge to er ret pinlige. På hver sin måde.",
+          "segment": "intro",
+          "start": 25.64
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og Sydney, der fyrer knap femogtredive millioner kroner af på tyve minutter.",
+          "segment": "intro",
+          "start": 32.26
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Men først: vejret. Og Frederik, du skal have regntøj frem.",
+          "segment": "intro",
+          "start": 38.61
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Seks grader i Aarhus lige nu, skiftende skydække. Og så kommer regnen.",
+          "segment": "intro",
+          "start": 43.0
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hundrede procent risiko for nedbør. Det er ikke en risiko, det er en plan.",
+          "segment": "intro",
+          "start": 48.3
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Mellem tre og syv grader i løbet af dagen, vind op til fem meter i sekundet.",
+          "segment": "intro",
+          "start": 54.09
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og solen står først op klokken enogtyve minutter i ni. Ned igen klokken ni minutter i fire.",
+          "segment": "intro",
+          "start": 59.08
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så cykelturen ind til bureauet bliver i mørke og våd asfalt. Tag lygterne på.",
+          "segment": "intro",
+          "start": 66.46
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi starter i Cuba. Mandag angreb USA mål på øen, og nu taler Trump om styrets dage.",
+          "segment": "nyheder",
+          "start": 74.68
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, ifølge DR forsvarer han angrebet og siger, at USA's tålmodighed med det cubanske diktatur ikke er ubegrænset.",
+          "segment": "nyheder",
+          "start": 81.89
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og han giver udtryk for, at han tror, det kommunistiske styres dage er talte.",
+          "segment": "nyheder",
+          "start": 90.73
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Samtidig er der en anden melding. En systemkritiker er forsvundet.",
+          "segment": "nyheder",
+          "start": 96.85
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Den treogtresårige Manuel Cuesta. Ifølge oppositionsgruppen CTDC blev han hentet i sit hjem af statens sikkerhedsagenter tidligt mandag morgen.",
+          "segment": "nyheder",
+          "start": 102.93
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Få timer efter angrebet. Og de ved ikke, hvor han er.",
+          "segment": "nyheder",
+          "start": 115.26
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Gruppens talsperson siger til AFP, at han simpelthen er forsvundet. Cubas myndigheder har ikke kommenteret det.",
+          "segment": "nyheder",
+          "start": 120.2
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Kommunistpartiet er det eneste lovlige parti i landet. Det siger lidt om rammerne.",
+          "segment": "nyheder",
+          "start": 127.47
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Der er også øjenvidner, der fortæller om bombardementet. Vi følger det tæt i løbet af dagen.",
+          "segment": "nyheder",
+          "start": 132.88
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så til Tyskland, hvor det sidste savnede nu er fundet.",
+          "segment": "nyheder",
+          "start": 138.83
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Otte mennesker har mistet livet efter bygningskollapset i Leverkusen mandag aften.",
+          "segment": "nyheder",
+          "start": 143.37
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "En fireetagers boligblok. Redningsarbejdet har kørt i mere end otteogfyrre timer.",
+          "segment": "nyheder",
+          "start": 149.0
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "To er identificeret indtil videre, en seksogfyrreårig kvinde og en fireogfyrreårig mand.",
+          "segment": "nyheder",
+          "start": 155.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Politiet efterforsker årsagen. De har blandt andet videooptagelser, der viser ildskær lige inden kollapset.",
+          "segment": "nyheder",
+          "start": 161.4
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og en seksoghalvtredsårig mand er mistænkt for at have forårsaget en eksplosion. Han blev selv alvorligt kvæstet og er ikke afhørt endnu.",
+          "segment": "nyheder",
+          "start": 168.05
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hjem til noget lysere. Danmark har haft det laveste drabstal i mindst femogtredive år.",
+          "segment": "nyheder",
+          "start": 176.6
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Otteogtyve personer er dræbt eller udsat for dødsvold i syvogtyve sager, ifølge Ritzaus opgørelse.",
+          "segment": "nyheder",
+          "start": 183.41
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "De tre foregående år lå det på femogtredive, syvogtredive og otteogtredive.",
+          "segment": "nyheder",
+          "start": 190.02
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Men eksperterne advarer mod at konkludere for hurtigt. En retsmediciner fra Aarhus Universitet siger, at drab er sjældne.",
+          "segment": "nyheder",
+          "start": 196.9
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og når noget er sjældent, svinger det meget fra år til år. En kriminolog fra Lund siger også, at man godt kan have et aktivt bandemiljø uden drab.",
+          "segment": "nyheder",
+          "start": 206.56
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Fair nok. Men det er stadig et tal, man gerne ser falde.",
+          "segment": "nyheder",
+          "start": 217.29
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så to AI-historier, Frederik, som du nok får lov at kommentere på arbejdet i dag.",
+          "segment": "nyheder",
+          "start": 220.94
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Den første: Metas AI-chef har undskyldt nogle udtalelser om mennesker.",
+          "segment": "nyheder",
+          "start": 227.15
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, ifølge Politiken skal han sidste år have kaldt mennesker for dumme og tilbagestående.",
+          "segment": "nyheder",
+          "start": 233.07
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hold da op.",
+          "segment": "nyheder",
+          "start": 239.26
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er lige før man forstår, hvorfor man hellere vil tale med maskinen.",
+          "segment": "nyheder",
+          "start": 240.48
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Han beklager det nu. Både NRK og Finansavisen har også historien.",
+          "segment": "nyheder",
+          "start": 244.07
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og den anden: FBI efterforsker et hack af Googles mest avancerede AI-model.",
+          "segment": "nyheder",
+          "start": 250.05
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Kildekoden skal være stjålet. Det skriver blandt andre ABC Nyheter.",
+          "segment": "nyheder",
+          "start": 257.23
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Altså, det der er kronjuvelerne. Det er ikke en mappe med mødereferater.",
+          "segment": "nyheder",
+          "start": 262.9
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nej. Og der er ikke meget mere officielt endnu, så vi tager det med forbehold.",
+          "segment": "nyheder",
+          "start": 269.13
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og lige en sidste: Epinion har målt danskernes forhold til monarkiet for DR.",
+          "segment": "nyheder",
+          "start": 273.45
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Treoghalvfjerds procent vil bevare det. Femten procent vil afskaffe det, tolv ved ikke.",
+          "segment": "nyheder",
+          "start": 279.27
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Urokkeligt, står der. Og det er svært at argumentere med.",
+          "segment": "nyheder",
+          "start": 286.49
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nå. Solen står jo ikke op før ni, og det regner. Så vi skal have noget med puls.",
+          "segment": "nyheder",
+          "start": 291.19
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nephew. Police Bells and Church Sirens. Vågn op, Frederik.",
+          "segment": "nyheder",
+          "start": 297.2
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:7J4xxqtagjfWTPt2MZ7dp8",
+      "name": "Police Bells & Church Sirens",
+      "artist": "Nephew",
+      "album": "Danmark Denmark",
+      "image": "https://i.scdn.co/image/ab67616d0000b273b8fbe7ca8c39f627247fe74e",
+      "duration_ms": 311240,
+      "url": "https://open.spotify.com/track/7J4xxqtagjfWTPt2MZ7dp8",
+      "kobling": "Solen står først op 08:51 og det regner - der skal noget med puls og lys i til at vække Frederik."
+    },
+    {
+      "type": "clip",
+      "src": "clip_01.mp3",
+      "duration": 145.38,
+      "label": "Nyt fra Aarhus · Sporten",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "Den dér holder stadig. Og den passer faktisk til en våd morgen i Aarhus.",
+          "segment": "aarhus",
+          "start": 2.63
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Byen ligger jo lidt stille lige nu. Mellem jul og nytår er Aarhus halvtom.",
+          "segment": "aarhus",
+          "start": 7.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og det er sidste hverdag, før de fleste går på standby til efter nytår.",
+          "segment": "aarhus",
+          "start": 13.55
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Vejrmæssigt bliver det grimt i dag. Regn hele vejen igennem og højst syv grader.",
+          "segment": "aarhus",
+          "start": 18.51
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Til gengæld er vinden mild. Fem meter i sekundet, så paraplyen overlever faktisk.",
+          "segment": "aarhus",
+          "start": 24.77
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så en lille en fra Nordjylland, som er værd at nævne: Aalborg Universitetshospital har markant overbelægning.",
+          "segment": "aarhus",
+          "start": 31.22
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja, for mange patienter til for få senge. Så nogle må flytte over på andre afdelinger.",
+          "segment": "aarhus",
+          "start": 39.28
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er typisk det her tidspunkt af året, det presser mest.",
+          "segment": "aarhus",
+          "start": 45.16
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi holder øje. Og så går vi til sporten.",
+          "segment": "aarhus",
+          "start": 49.6
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Premier League først. Marmoush svarede igen efter kritik fra sin manager.",
+          "segment": "sport",
+          "start": 55.36
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og hvordan gik det så?",
+          "segment": "sport",
+          "start": 60.75
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Uafgjort mod Brighton. Så han leverede, men pointene blev delt.",
+          "segment": "sport",
+          "start": 62.23
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og Leeds vandt stort, står der hos Dagsavisen.",
+          "segment": "sport",
+          "start": 66.91
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja. Og så var der Haaland, som havde en af de der aftener.",
+          "segment": "sport",
+          "start": 69.99
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Målløs kamp mod Everton, ikke?",
+          "segment": "sport",
+          "start": 74.11
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nul-nul. Og hans trøje blev revet i stykker undervejs.",
+          "segment": "sport",
+          "start": 76.84
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "I stykker? Altså helt i laser?",
+          "segment": "sport",
+          "start": 81.01
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "I fillebiter, skriver Stavanger Aftenblad. Og NRK har endda eksperter, der mener trøjen er ulovlig.",
+          "segment": "sport",
+          "start": 83.84
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ha! Det er en ny undskyldning.",
+          "segment": "sport",
+          "start": 91.73
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Han står i seksten mål, så han klarer sig. Men frustreret var han.",
+          "segment": "sport",
+          "start": 94.96
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så en trist en fra Brasilien. Santos' målmand er meldt savnet efter en bådulykke.",
+          "segment": "sport",
+          "start": 97.56
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, det skriver Nettavisen. Vi ved ikke mere end det lige nu.",
+          "segment": "sport",
+          "start": 103.85
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hjemme i Danmark: Kasper Schmeichel har fået en ny titel.",
+          "segment": "sport",
+          "start": 108.26
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Arbejdsløs, skriver DR Sporten. Og det er altså ikke så ringe et cv.",
+          "segment": "sport",
+          "start": 112.72
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hundredeogtyve landskampe og en Premier League-titel.",
+          "segment": "sport",
+          "start": 117.73
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Han er niogtredive og har lagt handskerne. Men han siger, han håber ikke, hans bedste dag er overstået.",
+          "segment": "sport",
+          "start": 122.58
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det er en fin måde at sige farvel på.",
+          "segment": "sport",
+          "start": 129.59
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så Ronaldo, som nærmer sig tusind mål.",
+          "segment": "sport",
+          "start": 132.53
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Han har vist en holdning til, hvad det betyder?",
+          "segment": "sport",
+          "start": 135.94
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Bedre end Champions League og Ballon d'Or, siger han ifølge DR Sporten.",
+          "segment": "sport",
+          "start": 139.14
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Selvfølgelig gør han det.",
+          "segment": "sport",
+          "start": 143.72
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "src": "clip_02.mp3",
+      "duration": 70.61,
+      "label": "Musiknyt",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "Musikken nu. Og vi starter desværre med en dødsfaldsmelding.",
+          "segment": "musik",
+          "start": 2.63
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Suki Ewers fra Mazzy Star er død, seksogtres år gammel.",
+          "segment": "musik",
+          "start": 6.84
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hun var med fra starten og spillede på alle fire studiealbum.",
+          "segment": "musik",
+          "start": 11.05
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Multiinstrumentalist. Og det betyder, at Hope Sandoval nu er den sidste tilbage fra bandet.",
+          "segment": "musik",
+          "start": 15.75
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "NME citerer en hilsen om, at man har mistet en ægte kunstner. Det er svært at sige bedre.",
+          "segment": "musik",
+          "start": 21.75
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så en helt anden slags nyhed: Harry Styles har smidt en overraskelsesfilm ud.",
+          "segment": "musik",
+          "start": 26.49
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Berlin, Berlin, hedder den. Ti minutter bag kulisserne på det nye album.",
+          "segment": "musik",
+          "start": 32.28
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Studieoptagelser med Kid Harpoon, Tom Skinner og Nils Frahm, ifølge NME.",
+          "segment": "musik",
+          "start": 37.86
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nils Frahm? Det er en interessant makker til Harry Styles.",
+          "segment": "musik",
+          "start": 44.29
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, jeg havde ikke set den komme. Men jeg er på.",
+          "segment": "musik",
+          "start": 49.38
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så er der kommet ny video til Low med SZA og Travis Scott.",
+          "segment": "musik",
+          "start": 53.49
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "De drag racer igennem den, skriver Pitchfork. Sidste visuelle udspil for i år.",
+          "segment": "musik",
+          "start": 58.34
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nummeret er jo fra SOS. Og det holder stadig.",
+          "segment": "musik",
+          "start": 64.89
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Her er den. SZA, Low.",
+          "segment": "musik",
+          "start": 68.5
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:2GAhgAjOhEmItWLfgisyOn",
+      "name": "Low",
+      "artist": "SZA",
+      "album": "SOS",
+      "image": "https://i.scdn.co/image/ab67616d0000b273bc18bdade69ec5ef0bb25b17",
+      "duration_ms": 181080,
+      "url": "https://open.spotify.com/track/2GAhgAjOhEmItWLfgisyOn",
+      "kobling": "SZA og Travis Scott har lige sluppet en ny video til 'Low' - direkte kobling til musiknyt, med Harry Styles som alternativ efter hans overraskelsesfilm."
+    },
+    {
+      "type": "clip",
+      "src": "clip_03.mp3",
+      "duration": 103.88,
+      "label": "Dagens lette historie · Tak for i dag",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Okay, dagens tal. Ni ton fyrværkeri.",
+          "segment": "let",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Sydney?",
+          "segment": "let",
+          "start": 6.26
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Sydney. Og det bliver byens dyreste nytårsshow nogensinde, skriver DR.",
+          "segment": "let",
+          "start": 6.99
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvad koster det?",
+          "segment": "let",
+          "start": 12.38
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Knap femogtredive millioner danske kroner. For tyve minutter.",
+          "segment": "let",
+          "start": 14.06
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Tyve minutter? Det er jo omkring niogtyve tusind kroner i sekundet.",
+          "segment": "let",
+          "start": 20.65
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Præcis det tal står der faktisk. Og femten måneders planlægning bag.",
+          "segment": "let",
+          "start": 25.66
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hold da op. Femten måneder til tyve minutter.",
+          "segment": "let",
+          "start": 30.1
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Tredive kilometer ledninger. Fyrværkeri fra otte pramme, seks bygningstage og Harbour Bridge.",
+          "segment": "let",
+          "start": 34.51
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og hvor meget ligger der på prammene?",
+          "segment": "let",
+          "start": 42.29
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Omkring seks en halv ton alene der. Fyrre tusind pyrotekniske effekter i alt.",
+          "segment": "let",
+          "start": 45.27
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Den kreative direktør hedder Fortunato Foti. Familien har stået for showet i tre årtier.",
+          "segment": "let",
+          "start": 51.52
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Han siger til Nine News, at det ikke er et sted for sarte sjæle.",
+          "segment": "let",
+          "start": 58.3
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og det bedste: vi kan se det klokken fjorten dansk tid nytårsaftensdag.",
+          "segment": "let",
+          "start": 62.89
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Altså før torsken. Nytår med formiddagskaffe.",
+          "segment": "let",
+          "start": 67.64
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og det var Morgenradio for i dag. Tak fordi du var med, Frederik.",
+          "segment": "outro",
+          "start": 74.62
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Husk lygter og regnjakke. Det bliver vådt hele vejen ind til byen.",
+          "segment": "outro",
+          "start": 79.76
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Rigtig god sidste arbejdsonsdag i dette år.",
+          "segment": "outro",
+          "start": 84.24
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så slutter vi dansk, med noget der løfter.",
+          "segment": "outro",
+          "start": 88.25
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Christopher Drake og Rooftop Chase. Vi ses i morgen.",
+          "segment": "outro",
+          "start": 91.92
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:4ae9zUagzKqmcsSE3KDCdt",
+      "name": "Rooftop Chase",
+      "artist": "Christopher Drake",
+      "album": "Batman: Under The Red Hood (Soundtrack to the Animated Original Movie)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273a72ce3883aa699ffba884a51",
+      "duration_ms": 261746,
+      "url": "https://open.spotify.com/track/4ae9zUagzKqmcsSE3KDCdt",
+      "kobling": "Dansk afslutning med løft - og 'Tættere På Himlen' spiller fint op mod raketterne i Sydney og nytårsaften om to dage."
+    }
+  ],
+  "podcast": "podcast.mp3",
+  "podcast_duration": 634.15,
+  "sources": [
+    {
+      "segment": "nyheder",
+      "titel": "Trump: USA's tålmodighed med det cubanske diktatur er ikke ubegrænset",
+      "kilde": "DR Udland",
+      "link": "https://www.dr.dk/nyheder/udland/trump-usa-s-taalmodighed-med-cuba-er-ikke-ubegraenset"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Antallet af døde efter bygningskollaps i Tyskland er oppe på otte",
+      "kilde": "DR Udland",
+      "link": "https://www.dr.dk/nyheder/udland/otte-doede-i-bygningskollaps-i-tyskland"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Metas ai-chef beklager udtalelser om menneskers intelligens",
+      "kilde": "Politiken",
+      "link": "https://politiken.dk/viden/tech/art11114739/Metas-ai-chef-beklager-udtalelser-om-menneskers-intelligens1"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "FBI etterforsker hacking som stjal kildekoden til Googles AI-modell.",
+      "kilde": "Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUkVLUWh4Ulc5YTAtRnVaQkdROU44Q1h1S1Q2ektmbDJLclp6QmR5N0JraEpDaktsY1FXYjBUUGotZkJ5RzJVZDJLbUFISy1WbmllN25OV2dPNGhMbW9XVE5NaWllVUhBWTYtaEF1UHZ3OTk4SHNuejB1eTNreWstakFsd1U5MlFsTXBydE12Rkl3STQ?oc=5"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Laveste drabstal i mere end 35 år i Danmark",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/laveste-drabstal-i-mere-end-35-aar-i-danmark"
+    },
+    {
+      "segment": "sport",
+      "titel": "Marmoush slo tilbake etter managerkritikk – uavgjort mot Brighton",
+      "kilde": "Aftenposten",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeGZxNDdpRHB6Vk5yVkUtWWdQNGlnQ21tTE4xV0hjNThzZDRGSWZYdm5Hd2JzZFMzcWR4Vmcxa1RVLUVlMVFJcnppLVZyMDdiQk8yMUZQUXNwMHJsZGp5dG12OW5XZWZYelVoWm9hZ2RWemxZbkJHNWIyemtHOWwyRVAycWo5MkpMUldJQjl4ajBWdE5SYWRKWjExNFJXU1pYV2EteW5Gc2w?oc=5"
+    },
+    {
+      "segment": "sport",
+      "titel": "Haalands drakt revet i fillebiter – målløs kamp mot Everton",
+      "kilde": "Stavanger Aftenblad",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNDlmM3lId0U0bTZGYzBJallRYUxLSF9xN1Q2RzgwbU50dUYya1RXMkhaNXBvMUtmSVBJQVJnb0kyQ2tJT1NNcnNTUS1tNjRCR2gyT2VyTXl4a3hhSXZnSjZaYTNMQVh0RURQcTBvQVlYNk5XSWhhYVptQkJ5UDFfXzNpY1JpaVF2T2NraVdPbkgwaGJKa2kwdVQtUWQyZ2NlcmlB?oc=5"
+    },
+    {
+      "segment": "sport",
+      "titel": "Schmeichels nye titel: Arbejdsløs",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/nyheder/kultur/reels/schmeichels-nye-titel-arbejdsloes"
+    },
+    {
+      "segment": "sport",
+      "titel": "Ronaldo nærmer sig 1000 mål: 'Bedre end Champions League og Ballon d'Or'",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13118966#liveblog-embed"
+    },
+    {
+      "segment": "musik",
+      "titel": "Watch SZA and Travis Scott Drag Race Through a New “Low” Video",
+      "kilde": "Pitchfork News",
+      "link": "https://pitchfork.com/story/watch-sza-drag-race-through-a-new-low-video/"
+    },
+    {
+      "segment": "musik",
+      "titel": "Harry Styles shares surprise behind-the-scenes film ‘Berlin, Berlin’ documenting making of latest album",
+      "kilde": "NME",
+      "link": "https://www.nme.com/news/music/harry-styles-shares-behind-the-scenes-film-berlin-berlin-making-of-album-3979999"
+    },
+    {
+      "segment": "musik",
+      "titel": "Mazzy Star founding member Suki Ewers dies aged 66: “We have lost a true artist”",
+      "kilde": "NME",
+      "link": "https://www.nme.com/news/music/mazzy-star-founding-member-suki-ewers-dies-aged-66-we-have-lost-a-true-artist-3980023"
+    },
+    {
+      "segment": "let",
+      "titel": "Ni ton fyrværkeri: Sydney gør klar til sit dyreste nytårsshow nogensinde",
+      "kilde": "DR Udland",
+      "link": "https://www.dr.dk/nyheder/udland/ni-ton-fyrvaerkeri-sydney-goer-klar-til-sit-dyreste-nytaarsshow-nogensinde"
+    }
+  ],
+  "kildestatus": {
+    "nyheder/DR Nyheder": "ok (20)",
+    "nyheder/DR Indland": "ok (20)",
+    "nyheder/DR Udland": "ok (20)",
+    "nyheder/TV 2 Nyheder": "ok (0)",
+    "nyheder/Politiken": "ok (20)",
+    "nyheder/Google News DK": "ok (30)",
+    "nyheder/Google News Tech": "ok (40)",
+    "nyheder/Google News Økonomi": "ok (40)",
+    "nyheder/Google News AI & marketing": "ok (40)",
+    "lokalt/TV 2 Østjylland": "ok (0)",
+    "lokalt/Google News Aarhus": "ok (2)",
+    "lokalt/Århus Stiftstidende": "ok (0)",
+    "sport/DR Sporten": "ok (20)",
+    "sport/TV 2 Sport": "ok (0)",
+    "sport/Bold.dk": "ok (0)",
+    "sport/Google News Fodbold": "ok (3)",
+    "sport/Google News Sport": "ok (40)",
+    "musik/GAFFA": "ok (0)",
+    "musik/Soundvenue": "ok (10)",
+    "musik/Pitchfork News": "ok (30)",
+    "musik/NME": "ok (10)",
+    "musik/Google News Musik": "ok (8)"
+  },
+  "test": false
+}

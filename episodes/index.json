@@ -1,0 +1,68 @@
+[
+  {
+    "date": "2027-01-02",
+    "dato_tekst": "lørdag den 2. januar 2027",
+    "title": "Angreb på Iran, aflyste fly fra København og nyt Odbjerg-album",
+    "path": "episodes/2027-01-02"
+  },
+  {
+    "date": "2027-01-01",
+    "dato_tekst": "fredag den 1. januar 2027",
+    "title": "Nytårsdag 2027: nye regler, nytårstaler og Lana Del Rey",
+    "path": "episodes/2027-01-01"
+  },
+  {
+    "date": "2026-12-31",
+    "dato_tekst": "torsdag den 31. december 2026",
+    "title": "Nytårsaften: Raketter, kongens tale og året der gik",
+    "path": "episodes/2026-12-31"
+  },
+  {
+    "date": "2026-12-30",
+    "dato_tekst": "onsdag den 30. december 2026",
+    "title": "Cuba-spænding, AI-ballade og regnvejr over Aarhus",
+    "path": "episodes/2026-12-30"
+  },
+  {
+    "date": "2026-12-29",
+    "dato_tekst": "tirsdag den 29. december 2026",
+    "title": "Cuba-angreb, ulovligt fyrværkeri og Frank Ocean er tilbage",
+    "path": "episodes/2026-12-29"
+  },
+  {
+    "date": "2026-12-28",
+    "dato_tekst": "mandag den 28. december 2026",
+    "title": "USA angriber Cuba, Thomas Frank bortdømt og Danmarks største pantdag",
+    "path": "episodes/2026-12-28"
+  },
+  {
+    "date": "2026-12-27",
+    "dato_tekst": "søndag den 27. december 2026",
+    "title": "Byttekø, Cuba-pres og Doja Cats overraskelse",
+    "path": "episodes/2026-12-27"
+  },
+  {
+    "date": "2026-12-26",
+    "dato_tekst": "lørdag den 26. december 2026",
+    "title": "Anden juledag: Kø på vejene, indbrudsbølge og Antonsen i verdenstoppen",
+    "path": "episodes/2026-12-26"
+  },
+  {
+    "date": "2026-12-25",
+    "dato_tekst": "fredag den 25. december 2026",
+    "title": "Kongelig jul i Aarhus, Altmans AI-advarsel og Jon Dahl til England",
+    "path": "episodes/2026-12-25"
+  },
+  {
+    "date": "2026-12-24",
+    "dato_tekst": "torsdag den 24. december 2026",
+    "title": "Juleaften i Aarhus: våbenhvile i Ukraine, rekordmange får julehjælp og kongelig hilsen fra Marselisborg",
+    "path": "episodes/2026-12-24"
+  },
+  {
+    "date": "2026-12-23",
+    "dato_tekst": "onsdag den 23. december 2026",
+    "title": "Clint Eastwood er død, Isaksen-triumf i Italien og julemandstakster",
+    "path": "episodes/2026-12-23"
+  }
+]

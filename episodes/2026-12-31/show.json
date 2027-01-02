@@ -1,0 +1,884 @@
+{
+  "date": "2026-12-31",
+  "dato_tekst": "torsdag den 31. december 2026",
+  "title": "Nytårsaften: Raketter, kongens tale og året der gik",
+  "station": "Morgenradio",
+  "slogan": "Frederiks personlige morgen",
+  "generated_at": "2026-12-31T11:58:23+01:00",
+  "tema": "Nytårsaften: Danmark gør klar til raketter og nytårstale, mens året gøres op i tech, aktier og fodbold.",
+  "items": [
+    {
+      "type": "clip",
+      "src": "clip_00.mp3",
+      "duration": 295.61,
+      "label": "God morgen + vejret · Nyhederne",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "Godmorgen, Frederik! Det er torsdag den enogtredivte december, og du har tændt for Morgenradio. Sidste morgen i toogtyve seksogtyve.",
+          "segment": "intro",
+          "start": 8.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Sidste gang i år jeg siger godmorgen. Det skal nydes.",
+          "segment": "intro",
+          "start": 18.18
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi har fyrværkeri og en politiopfordring, et amerikansk forbud mod kinesiske biler, og hvad en tech-analytiker spår om AI i syvogtyve.",
+          "segment": "intro",
+          "start": 22.08
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så har Arsenal fået større luke i toppen. Bare så det er sagt.",
+          "segment": "intro",
+          "start": 32.58
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Men vejret først. Aarhus lige nu: seks grader og overskyet.",
+          "segment": "intro",
+          "start": 37.48
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og regn i løbet af dagen. Niogfirs procent risiko for nedbør.",
+          "segment": "intro",
+          "start": 43.0
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Mellem fire og seks grader, og vind op til syv meter i sekundet. Cykler du, Frederik, så tag regnjakken.",
+          "segment": "intro",
+          "start": 48.05
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og solen står først op otteogtredive minutter i ni. Altså, ni. Nærmest.",
+          "segment": "intro",
+          "start": 56.76
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Otteoghalvtreds minutter over otte, Mads.",
+          "segment": "intro",
+          "start": 61.85
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, ja. Mørkt er det.",
+          "segment": "intro",
+          "start": 65.55
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så er det nu. Fra midnat må du lovligt fyre nytårsfyrværkeri af.",
+          "segment": "nyheder",
+          "start": 70.2
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "I dag og i morgen. Og så er det slut igen.",
+          "segment": "nyheder",
+          "start": 74.92
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Politiet opfordrer til, at man passer på sig selv og hinanden. Det lyder banalt, men det er der jo en grund til.",
+          "segment": "nyheder",
+          "start": 78.42
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så er der lige det med nødblus.",
+          "segment": "nyheder",
+          "start": 84.72
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja, Sydsjællands og Lolland-Falsters Politi fik kort efter midnat en melding om to affyrede nødblus ved Nakskov.",
+          "segment": "nyheder",
+          "start": 87.38
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hvor der så ikke var nogen i havsnød?",
+          "segment": "nyheder",
+          "start": 95.48
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nej. De hang langt inde over land. Og politiet er meget klare: man må ikke skyde nødblus af for sjov.",
+          "segment": "nyheder",
+          "start": 98.16
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er ulovligt, og der kan komme både bøde og erstatningskrav, fordi det kan sætte en redningsaktion i gang.",
+          "segment": "nyheder",
+          "start": 105.56
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så er de ressourcer ikke til rådighed, når det rigtige nødråb kommer. Sådan siger politiet det selv.",
+          "segment": "nyheder",
+          "start": 112.44
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Så lad nødblussene blive, hvor de hører til.",
+          "segment": "nyheder",
+          "start": 119.82
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi skal også lige til USA. Trump underskrev i går en lov, der forbyder salg af kinesiske biler i USA i femten år.",
+          "segment": "nyheder",
+          "start": 122.54
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Femten år? Det er ikke en nølen, det der.",
+          "segment": "nyheder",
+          "start": 131.0
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nej. Og Kina reagerer, skriver Politiken. Hvordan præcis, skal vi nok være forsigtige med at konkludere på her til morgen.",
+          "segment": "nyheder",
+          "start": 134.8
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Men handelskrig er altså ikke gået på juleferie.",
+          "segment": "nyheder",
+          "start": 144.52
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og i Hormuzstrædet er der meldinger om flere skibe i brand. Iran siger, de er stødt på miner.",
+          "segment": "nyheder",
+          "start": 148.35
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Norske Nettavisen og flere andre skriver om det. Blandt andet olietankere.",
+          "segment": "nyheder",
+          "start": 154.92
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Billedet er stadig uklart, så vi holder os til det, der er bekræftet. Men det er et af verdens vigtigste stræder.",
+          "segment": "nyheder",
+          "start": 161.76
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og noget, der godt kan mærkes på oliepriserne.",
+          "segment": "nyheder",
+          "start": 170.6
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nå. Noget helt andet, og det her kan du måske bruge på kontoret, Frederik.",
+          "segment": "nyheder",
+          "start": 173.99
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nu bliver det Californien, ikke?",
+          "segment": "nyheder",
+          "start": 179.05
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Jo. Google, Meta og TikTok har forsøgt at stoppe en ny lov om sociale medier. De har tabt sagen.",
+          "segment": "nyheder",
+          "start": 181.7
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og loven træder i kraft i morgen.",
+          "segment": "nyheder",
+          "start": 189.24
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Fredag, ja. Den skal forbyde såkaldt udnyttende funktioner til børn på sociale medier. Det er Politiken, der skriver det.",
+          "segment": "nyheder",
+          "start": 192.13
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Californien plejer at smitte af på resten af branchen.",
+          "segment": "nyheder",
+          "start": 199.99
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Præcis. Og så er der jo det, alle snakker om ved kransekagen.",
+          "segment": "nyheder",
+          "start": 203.77
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "To bogstaver.",
+          "segment": "nyheder",
+          "start": 207.4
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "AI. DR har bedt tech-analytiker Marcel Mirzaei-Fard spå om syvogtyve. Han har fire forudsigelser.",
+          "segment": "nyheder",
+          "start": 208.88
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og den første er ikke ligefrem hyggelig.",
+          "segment": "nyheder",
+          "start": 216.2
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nej. Han tror, der kommer et cyberangreb med alvorlige fysiske konsekvenser. Vandværker, elektricitet, noget i den stil.",
+          "segment": "nyheder",
+          "start": 219.01
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Fordi hackernes arbejde også er blevet effektiviseret af AI.",
+          "segment": "nyheder",
+          "start": 228.54
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja, og han siger, at vi ikke kan blive ved med at være heldige.",
+          "segment": "nyheder",
+          "start": 233.31
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Men der var også en sjovere en. Den der med mærkning.",
+          "segment": "nyheder",
+          "start": 237.37
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja! Han spår, at det bliver attraktivt at markedsføre sig som AI-frit. Ligesom Fairtrade eller Svanemærket.",
+          "segment": "nyheder",
+          "start": 241.86
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hold da op. Altså, lavet af mennesker, med hænder.",
+          "segment": "nyheder",
+          "start": 250.41
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det bliver kikset at være doven og have brugt AI til kreativt arbejde, siger han. Selvom maskinerne jo bliver bedre.",
+          "segment": "nyheder",
+          "start": 254.44
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Der ligger altså et stykke kundeargumentation og venter der.",
+          "segment": "nyheder",
+          "start": 262.42
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det gør der. Og hele året har jo budt på vildfarne AI-agenter, debat om udslettelse og flere hackerangreb, end man gad tælle.",
+          "segment": "nyheder",
+          "start": 266.75
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og en gammel matematisk gåde, der pludselig blev løst. Det glemmer folk.",
+          "segment": "nyheder",
+          "start": 275.84
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nå, men nu skal vi have gang i den sidste dag af toogtyve seksogtyve.",
+          "segment": "nyheder",
+          "start": 282.48
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Noget dansk, der kan vække på en mørk morgen. Tobias Rahim og Andreas Odbjerg, \"Stor Mand\".",
+          "segment": "nyheder",
+          "start": 287.95
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:0BGEImCBesJKIm5kZ0fOkH",
+      "name": "STOR MAND (feat. Andreas Odbjerg)",
+      "artist": "Tobias Rahim, andreas odbjerg",
+      "album": "Når sjælen kaster op",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739b6acf87601a2caa4c971c45",
+      "duration_ms": 182816,
+      "url": "https://open.spotify.com/track/0BGEImCBesJKIm5kZ0fOkH",
+      "kobling": "Vækker på en mørk nytårsmorgen hvor solen først står op 08:51 – dansk energi til at sparke sidste dag af 2026 i gang."
+    },
+    {
+      "type": "clip",
+      "src": "clip_01.mp3",
+      "duration": 157.3,
+      "label": "Nyt fra Aarhus · Sporten",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så lige hjemme i Aarhus. Der har været travlt i nat.",
+          "segment": "aarhus",
+          "start": 2.63
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, klokken enogfyrre minutter over tre fik Østjyllands Brandvæsen melding om bilbrande ved Langkærvej i Tilst.",
+          "segment": "aarhus",
+          "start": 7.11
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nordvest for byen. Og det var omfattende. Ilden nåede at sprede sig til flere køretøjer.",
+          "segment": "aarhus",
+          "start": 15.35
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Operationschef Kent Winther siger til TV2 Østjylland, at fire biler er brændt ud.",
+          "segment": "aarhus",
+          "start": 21.8
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og en bil er muligvis totalskadet af strålevarmen alene.",
+          "segment": "aarhus",
+          "start": 27.71
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Plus to busser og en varevogn, som er påvirket af varmen.",
+          "segment": "aarhus",
+          "start": 32.26
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Der er ikke meldt om personskade i det, vi har fået ind. Mere ved vi ikke endnu.",
+          "segment": "aarhus",
+          "start": 36.6
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Kører du den vej i dag, så regn med lidt rod på stedet.",
+          "segment": "aarhus",
+          "start": 41.94
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Sport. Og du må da være i godt humør, Mads.",
+          "segment": "sport",
+          "start": 48.46
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Arsenal vendte kampen mod Fulham og har fået større luke på tabeltoppen.",
+          "segment": "sport",
+          "start": 51.75
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "VG kalder kontringen utrolig.",
+          "segment": "sport",
+          "start": 57.28
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, og det er jo sådan en sæson, hvor de bare bliver ved med at hente point, når det ser skidt ud.",
+          "segment": "sport",
+          "start": 60.27
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Liverpool fik også en god dag.",
+          "segment": "sport",
+          "start": 66.56
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Et rødt kort kickstartede et comeback, der endte i en stor sejr, skriver DR Sporten.",
+          "segment": "sport",
+          "start": 69.27
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Et rødt kort til modstanderen, går jeg ud fra?",
+          "segment": "sport",
+          "start": 76.02
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det må man formode. Det er i hvert fald der, kampen vender.",
+          "segment": "sport",
+          "start": 79.26
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og United?",
+          "segment": "sport",
+          "start": 83.32
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Rashford er i form og frelste United i endnu en sejr. Men der var straffesituationer, som skabte reaktioner.",
+          "segment": "sport",
+          "start": 84.91
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Der er altid straffesituationer, der skaber reaktioner.",
+          "segment": "sport",
+          "start": 92.7
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er faktisk hele ligaens forretningsmodel.",
+          "segment": "sport",
+          "start": 96.91
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så helt væk fra banen. Magnus Carlsen har vundet VM i lynskak igen.",
+          "segment": "sport",
+          "start": 99.88
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Tiende gang. Og det er hans enogtyvende VM-guld på tværs af klassisk, hurtig og lyn.",
+          "segment": "sport",
+          "start": 106.56
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "I finalen i Tyrkiet vandt han suverænt over hjemmebaneoverraskelsen Ediz Gürel, uden at tabe et sæt.",
+          "segment": "sport",
+          "start": 112.83
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og det var faktisk tiltrængt. Han vandt hverken klassisk eller hurtigskak i år.",
+          "segment": "sport",
+          "start": 120.29
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så det var første gang siden tolv, det kunne være gået galt?",
+          "segment": "sport",
+          "start": 126.38
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, bortset fra tyve, hvor VM var aflyst på grund af corona. Så han reddede året på falderebet.",
+          "segment": "sport",
+          "start": 131.64
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hos kvinderne nåede den kun elleve-årige brite Bodhana Sivanandan finalen. Hun tabte til kineseren Zhu Jiner.",
+          "segment": "sport",
+          "start": 139.38
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Elleve år. Jeg kunne dårligt binde snørebånd.",
+          "segment": "sport",
+          "start": 148.45
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi skruer tempoet op igen. Her er Dua Lipa med \"Levitating\".",
+          "segment": "sport",
+          "start": 151.81
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:39LLxExYz6ewLAcYrzQQyP",
+      "name": "Levitating",
+      "artist": "Dua Lipa",
+      "album": "Future Nostalgia",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c88bae7846e62a8ba59ee0bd",
+      "duration_ms": 203807,
+      "url": "https://open.spotify.com/track/39LLxExYz6ewLAcYrzQQyP",
+      "kobling": ""
+    },
+    {
+      "type": "clip",
+      "src": "clip_02.mp3",
+      "duration": 119.89,
+      "label": "Musiknyt",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Den holder bare. Fem-seks år efter.",
+          "segment": "musik",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og apropos lange æraer. SZA har lukket sin.",
+          "segment": "musik",
+          "start": 5.53
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, hun har endelig delt videoen til \"Low\" med Travis Scott.",
+          "segment": "musik",
+          "start": 10.43
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nummeret udkom for fire år siden på albummet \"SOS\". På Instagram skriver hun: afslutningen på året, afslutningen på en æra.",
+          "segment": "musik",
+          "start": 15.29
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og den æra har varet seks år. Første single kom to år før albummet.",
+          "segment": "musik",
+          "start": 24.79
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hun skriver også: skål for syvogtyve. Lad os se, hvad vi ellers har liggende på harddisken.",
+          "segment": "musik",
+          "start": 30.24
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det lyder altså som en, der har noget liggende.",
+          "segment": "musik",
+          "start": 35.86
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Herhjemme er der også album på årets sidste dag. Wesmo er ude med debuten \"Beskidt\".",
+          "segment": "musik",
+          "start": 38.4
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Grime, ikke? Soundvenue kalder det overbevisende.",
+          "segment": "musik",
+          "start": 44.34
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Jo. Han er blevet stjernen i front for en ny dansk grimebølge. Og han rapper blandt andet om kongen.",
+          "segment": "musik",
+          "start": 48.61
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Han gør hvad?",
+          "segment": "musik",
+          "start": 55.73
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "På nummeret \"Kongeriget\": hele kongeriget skælver, monarkiet vælter. Og så ringer Kong Frederik, fordi han ikke er klar til det her.",
+          "segment": "musik",
+          "start": 57.18
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og det på dagen, hvor manden skal holde nytårstale. Timing.",
+          "segment": "musik",
+          "start": 66.75
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så en mere alvorlig en. Den slovakiske popstjerne Adéla har haft sit store gennembrudsår.",
+          "segment": "musik",
+          "start": 70.67
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hende med \"Ain't in LA\". Hun spiller på Roskilde til sommer.",
+          "segment": "musik",
+          "start": 77.06
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja. Men i et nyt opslag skriver hun om, hvor hårdt det har været. Hun følte sig fuldkommen dehumaniseret omkring albumudgivelsen.",
+          "segment": "musik",
+          "start": 81.88
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og fans, der går over stregen?",
+          "segment": "musik",
+          "start": 91.86
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Fremmede er dukket op ved familiens hus med vinyler, hun skulle signere. Og hendes forældre og søskende får dusinvis af opkald hver dag.",
+          "segment": "musik",
+          "start": 94.3
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er altså ikke i orden.",
+          "segment": "musik",
+          "start": 103.03
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nej. Hun beskriver det som et sted med angst og depression. Og at en helt almindelig indkøbstur fik hende til at føle sig som et menneske igen.",
+          "segment": "musik",
+          "start": 104.52
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Godt hun siger det højt.",
+          "segment": "musik",
+          "start": 113.77
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så spiller vi SZA. Her er \"Snooze\".",
+          "segment": "musik",
+          "start": 115.83
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:4iZ4pt7kvcaH6Yo8UoZ4s2",
+      "name": "Snooze",
+      "artist": "SZA",
+      "album": "SOS",
+      "image": "https://i.scdn.co/image/ab67616d0000b273bc18bdade69ec5ef0bb25b17",
+      "duration_ms": 201800,
+      "url": "https://open.spotify.com/track/4iZ4pt7kvcaH6Yo8UoZ4s2",
+      "kobling": "Direkte kobling til musiknyt: SZA lukker SOS-æraen med den nye video til 'Low' med Travis Scott."
+    },
+    {
+      "type": "clip",
+      "src": "clip_03.mp3",
+      "duration": 75.68,
+      "label": "Dagens lette historie · Tak for i dag",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Okay, dagens bedste historie.",
+          "segment": "let",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Kom.",
+          "segment": "let",
+          "start": 5.03
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Femte klasse på Thyholm Skole har givet kongen gode råd til nytårstalen.",
+          "segment": "let",
+          "start": 5.43
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og de har kvalifikationerne?",
+          "segment": "let",
+          "start": 10.51
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja da. De har selv prøvet kræfter med nytårstalens kunst oppe på Struer rådhus.",
+          "segment": "let",
+          "start": 12.8
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så de har stået bag skrivebordet og det hele. Det er DR, der har været med.",
+          "segment": "let",
+          "start": 18.83
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Perfekt klædt på, står der. Og talen kommer klokken atten i aften.",
+          "segment": "let",
+          "start": 24.44
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Der bliver skænket i glassene, og så retter alle blikket mod skærmen.",
+          "segment": "let",
+          "start": 29.64
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Jeg håber bare, et af rådene var: hold den kort.",
+          "segment": "let",
+          "start": 34.79
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og det var Morgenradio for i dag, og faktisk for i år.",
+          "segment": "outro",
+          "start": 41.79
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Sidste udsendelse i toogtyve seksogtyve. Det føles stort.",
+          "segment": "outro",
+          "start": 45.86
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Tak fordi du lyttede med, Frederik. Hav en rigtig god torsdag i Aarhus, og husk regnjakken.",
+          "segment": "outro",
+          "start": 50.86
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og pas på fingrene i aften. Og lad nødblussene blive i skuffen.",
+          "segment": "outro",
+          "start": 57.56
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi slutter dansk og optimistisk. Nik og Jay, \"Gi' Mig Dine Tanker\". Godt nytår!",
+          "segment": "outro",
+          "start": 62.4
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:0e8EMCR6jtEi4ofPgbhlHu",
+      "name": "Gi' Mig Dine Tanker",
+      "artist": "Nik & Jay",
+      "album": "Engle Eller Dæmoner",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736ca4c0a1ca9007c6dcad30ed",
+      "duration_ms": 216866,
+      "url": "https://open.spotify.com/track/0e8EMCR6jtEi4ofPgbhlHu",
+      "kobling": "Dansk afslutning med optimisme op til nytårsaften – 'Op Med Hovedet' passer til årsskiftet og det nye år."
+    }
+  ],
+  "podcast": "podcast.mp3",
+  "podcast_duration": 660.86,
+  "sources": [
+    {
+      "segment": "nyheder",
+      "titel": "Nu må du fyre nytårskrudtet af",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/seneste/nu-maa-du-fyre-nytaarskrudtet-af"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "USA indfører forbud mod kinesiske biler. Nu reagerer Kina",
+      "kilde": "Politiken",
+      "link": "https://politiken.dk/internationalt/art11115507/USA-indf%C3%B8rer-forbud-mod-kinesiske-biler.-Nu-reagerer-Kina"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Hormuzstredet: Flere skip brenner",
+      "kilde": "Nettavisen",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVDV3SnJZLVBOamZPa2N6bzlFeUxrVG1TQUlROVFkSXVxTmlVY19KdnlGNnFzWnJJTTVPYmJROEktTmRsMXpRYWZUZEhxc1UyUkgwVXBvNTlFNGVOX3ZpZnI5di1yd2tkX2FydTdLZFpHQ2RxbU9jUm9MM0RWUmRQNEdzSERoa1BEWnRBV2swMFZmWWppOW9SVWtSZmtPTVozYlJ4T3FfWDhHMVJjeGEzbFFmMUZfTEE?oc=5"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Google, Meta og TikTok har forsøgt at stoppe ny lov om sociale medier. Nu har de tabt sage",
+      "kilde": "Politiken",
+      "link": "https://politiken.dk/viden/tech/art11115463/Google-Meta-og-TikTok-har-fors%C3%B8gt-at-stoppe-ny-lov-om-sociale-medier.-Nu-har-de-tabt-sage"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Hvad venter os med AI i 2027? Her er tech-analytikerens fire forudsigelser",
+      "kilde": "DR Udland",
+      "link": "https://www.dr.dk/nyheder/udland/hvad-venter-os-med-ai-i-2027-her-er-tech-analytikerens-fire-forudsigelser"
+    },
+    {
+      "segment": "sport",
+      "titel": "Arsenal snudde etter «utrolig» kontring – fikk større luke på tabelltopp",
+      "kilde": "VG",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNREU2ZTVHWHd1NjI5NVdILS1aYXBUU09KQXZGTEJiekJDZ1ZhWHBBZGU0SFpuMGNZdlNJc28zSkdSSXFRQ0dZSXpKV1FwWDg1YmJrRndjeVlfZHd1aGp2bXFMVHFMTFVIRVo5TmNEZDgtMGxpU2dPVUJXS3lNZGcwREQzTGlDc3VwcDhSYkJRRmhkb0R5ZF92QmZnSkFiLXpPMGhn?oc=5"
+    },
+    {
+      "segment": "sport",
+      "titel": "Rødt kort kickstarter Liverpool-comeback, der ender i stor sejr",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13130018#liveblog-embed"
+    },
+    {
+      "segment": "sport",
+      "titel": "Formsterke Rashford frelste Manchester United i ny seier – straffesituasjoner skapte reaksjoner",
+      "kilde": "Dagsavisen",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNzhhQlowd1Z0ZFVmaWFmLVZOQV9hQ3cwV0tWVzFaNEF3aUU4UkhfT3lWeHhKZF9pZV81MkI5b3Rfd1dGYkpGMC1qelY3a0FGOGh0T0FRaHJlRGpYZG54WXd1ejJ6VWFkck8yUmJaTTBvOHJXcG1hM0tJSmJrZWVMelZhOGp1VktwcXFyYzFQN3hUVjN0SXA4eXp1SGhub0hxaGJjNzBkSjZUZzhGajVIZVlZY2pySFRUUUgxXzNfVE9EVVVSaHpUOWpqMjB5Q0k?oc=5"
+    },
+    {
+      "segment": "sport",
+      "titel": "Magnus Carlsen vinder VM i lynskak for tiende gang",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/seneste-sport/magnus-carlsen-vinder-vm-i-lynskak-tiende-gang"
+    },
+    {
+      "segment": "musik",
+      "titel": "Se musikvideoen, som SZA kalder »afslutningen på en æra«",
+      "kilde": "Soundvenue",
+      "link": "https://soundvenue.com/musik/2026/12/se-musikvideoen-som-sza-kalder-afslutningen-paa-en-aera-711269"
+    },
+    {
+      "segment": "musik",
+      "titel": "Selv kongen må vige for Wesmo på ny dansk grime-stjernes overbevisende debutalbum",
+      "kilde": "Soundvenue",
+      "link": "https://soundvenue.com/musik/2026/12/selv-kongen-maa-vige-for-wesmo-paa-ny-dansk-grime-stjernes-overbevisende-debutalbum-710489"
+    },
+    {
+      "segment": "musik",
+      "titel": "Adéla kritiserer upassende fan-opførsel: »Fremmede er dukket op ved vores hus«",
+      "kilde": "Soundvenue",
+      "link": "https://soundvenue.com/musik/2026/12/adela-kritiserer-upassende-fan-opfoersel-fremmede-er-dukket-op-ved-vores-hus-711294"
+    },
+    {
+      "segment": "let",
+      "titel": "Skolebørn giver kongen gode råd til nytårstalen",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/indland/reels/skoleboern-giver-kongen-gode-raad-til-nytaarstalen"
+    }
+  ],
+  "kildestatus": {
+    "nyheder/DR Nyheder": "ok (20)",
+    "nyheder/DR Indland": "ok (20)",
+    "nyheder/DR Udland": "ok (20)",
+    "nyheder/TV 2 Nyheder": "ok (0)",
+    "nyheder/Politiken": "ok (20)",
+    "nyheder/Google News DK": "ok (30)",
+    "nyheder/Google News Tech": "ok (40)",
+    "nyheder/Google News Økonomi": "ok (40)",
+    "nyheder/Google News AI & marketing": "ok (40)",
+    "lokalt/TV 2 Østjylland": "ok (0)",
+    "lokalt/Google News Aarhus": "ok (2)",
+    "lokalt/Århus Stiftstidende": "ok (0)",
+    "sport/DR Sporten": "ok (20)",
+    "sport/TV 2 Sport": "ok (0)",
+    "sport/Bold.dk": "ok (0)",
+    "sport/Google News Fodbold": "ok (4)",
+    "sport/Google News Sport": "ok (40)",
+    "musik/GAFFA": "ok (0)",
+    "musik/Soundvenue": "ok (10)",
+    "musik/Pitchfork News": "ok (30)",
+    "musik/NME": "ok (10)",
+    "musik/Google News Musik": "ok (17)"
+  },
+  "test": false
+}

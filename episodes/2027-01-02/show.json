@@ -1,0 +1,848 @@
+{
+  "date": "2027-01-02",
+  "dato_tekst": "lørdag den 2. januar 2027",
+  "title": "Angreb på Iran, aflyste fly fra København og nyt Odbjerg-album",
+  "station": "Morgenradio",
+  "slogan": "Frederiks personlige morgen",
+  "generated_at": "2027-01-02T11:25:30+01:00",
+  "tema": "USA og Israels fornyede angreb på Iran dominerer – med flyaflysninger fra København som mærkbar dansk konsekvens.",
+  "items": [
+    {
+      "type": "clip",
+      "src": "clip_00.mp3",
+      "duration": 241.89,
+      "label": "God morgen + vejret · Nyhederne",
+      "transcript": [
+        {
+          "vaert": "Sofie",
+          "tekst": "Godmorgen, Frederik. Det er lørdag den anden januar, og du har fundet Morgenradio.",
+          "segment": "intro",
+          "start": 8.14
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Godmorgen. Årets anden dag, og den starter desværre tungt.",
+          "segment": "intro",
+          "start": 13.85
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja. USA og Israel har angrebet Iran igen i nat. Vi tager det om lidt.",
+          "segment": "intro",
+          "start": 17.88
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og det kan mærkes helt herhjemme. Fly fra Københavns Lufthavn bliver forsinket og aflyst i dag.",
+          "segment": "intro",
+          "start": 22.68
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi skal også forbi Mette Frederiksens nytårstale, sporten og et nyt album fra Andreas Odbjerg.",
+          "segment": "intro",
+          "start": 29.29
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Men først: hvordan ser der ud udenfor i Aarhus?",
+          "segment": "intro",
+          "start": 35.84
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Tre grader og overskyet lige nu. Og sådan bliver det stort set hele dagen.",
+          "segment": "intro",
+          "start": 39.11
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Mellem nul og fire grader, og kun fire procents risiko for nedbør. Det er jo tørt.",
+          "segment": "intro",
+          "start": 44.26
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vinden er helt stille, op til fire meter i sekundet. Cyklen kan sagtens komme ud.",
+          "segment": "intro",
+          "start": 49.96
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Bare ikke før klokken ni. Solen står først op otte enoghalvtreds.",
+          "segment": "intro",
+          "start": 55.6
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og er nede igen femten femoghalvtreds. Januar, ikke?",
+          "segment": "intro",
+          "start": 60.12
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi starter i Mellemøsten. USA og Israel har natten til i dag rettet en række angreb mod mål i Iran.",
+          "segment": "nyheder",
+          "start": 66.47
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Donald Trump har selv bekræftet angrebene. Iran melder, at gengældelsesangreb mod Israel er i gang.",
+          "segment": "nyheder",
+          "start": 73.59
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og det her er ikke bare et angreb på anlæg. Ifølge Politiken har USA forsøgt at dræbe Irans øverste leder.",
+          "segment": "nyheder",
+          "start": 80.72
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Mojtaba Khamenei. Og det er uvist, om det er lykkedes.",
+          "segment": "nyheder",
+          "start": 88.36
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Politikens analyse kalder det, at Trump har sluppet håndbremsen.",
+          "segment": "nyheder",
+          "start": 92.25
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "DR's USA-korrespondent kalder det en meget omfattende eskalering.",
+          "segment": "nyheder",
+          "start": 96.86
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Baggrunden er blandt andet, at amerikanerne siger, Iran har stadig mere omfattende attentatplaner mod Trump.",
+          "segment": "nyheder",
+          "start": 101.54
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Der er også meldinger om angreb mod amerikanske ambassader i Riyadh og Bagdad. Billedet er stadig uklart i morgentimerne.",
+          "segment": "nyheder",
+          "start": 109.31
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja, og det skal vi være ærlige om. Meget af det her bliver først bekræftet i løbet af dagen.",
+          "segment": "nyheder",
+          "start": 118.03
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så er der den danske ende af det. Københavns Lufthavn.",
+          "segment": "nyheder",
+          "start": 124.65
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja, Politiken skriver, at flyafgange fra København i dag bliver forsinket eller aflyst som følge af angrebene.",
+          "segment": "nyheder",
+          "start": 128.76
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Luftrummet over store dele af regionen bliver lukket, og så rammer det ruter langt væk.",
+          "segment": "nyheder",
+          "start": 136.68
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så skal du flyve i dag, eller kender nogen der skal, så tjek afgangen før du tager afsted.",
+          "segment": "nyheder",
+          "start": 142.95
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Også selvom du bare skal sydpå. Det er ikke kun de lange ruter.",
+          "segment": "nyheder",
+          "start": 149.43
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Herhjemme holdt statsministeren nytårstale i går. Og den var heller ikke ligefrem let.",
+          "segment": "nyheder",
+          "start": 153.96
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nej. Mette Frederiksen advarer direkte om, at Rusland vil angribe ind i Europa igen og igen.",
+          "segment": "nyheder",
+          "start": 160.16
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hun nævner cyberangreb, sabotage og måske flere forsøg på likvideringer. Og siger, at Danmark ikke lader sig intimidere.",
+          "segment": "nyheder",
+          "start": 166.78
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Hun kom også ind på Grønlands-krisen sidste år. Hendes ord var: vi stod fast, og vi stod sammen.",
+          "segment": "nyheder",
+          "start": 175.76
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så var der en del, der bed mærke i noget helt andet i talen.",
+          "segment": "nyheder",
+          "start": 182.56
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Pensionspengene, ikke?",
+          "segment": "nyheder",
+          "start": 187.02
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Jo. Politikens EU-korrespondent læser talen som et opgør med blind dansk investering i amerikansk tech.",
+          "segment": "nyheder",
+          "start": 188.58
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Altså at vores pensionskroner i højere grad skal arbejde i Europa.",
+          "segment": "nyheder",
+          "start": 195.88
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Præcis. Og det er jo en ret stor tanke at lægge ud i en nytårstale.",
+          "segment": "nyheder",
+          "start": 200.55
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Den diskussion dør ikke i januar, det tror jeg ikke.",
+          "segment": "nyheder",
+          "start": 205.3
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så en sidste en, som rammer boligejerne. Tre tusind husstande har fejlagtigt fået fjernet deres skattestop.",
+          "segment": "nyheder",
+          "start": 208.98
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Tre tusind? Det var ellers enkeltstående fejl, sagde de.",
+          "segment": "nyheder",
+          "start": 216.78
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det sagde Vurderingsstyrelsen for ti måneder siden, ja. Nu viser det sig, at op mod tre tusind boligejere kan have betalt for meget i boligskat.",
+          "segment": "nyheder",
+          "start": 220.74
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er Politiken, der har den. Og har du købt bolig de senere år, er det nok værd at kigge efter.",
+          "segment": "nyheder",
+          "start": 230.95
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vi skal have lidt luft. Her er Kendrick Lamar og HUMBLE.",
+          "segment": "nyheder",
+          "start": 237.82
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:7KXjTSCq5nL1LoYtL7XAwS",
+      "name": "HUMBLE.",
+      "artist": "Kendrick Lamar",
+      "album": "DAMN.",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738b52c6b9bc4e43d873869699",
+      "duration_ms": 177000,
+      "url": "https://open.spotify.com/track/7KXjTSCq5nL1LoYtL7XAwS",
+      "kobling": "Energisk dansk opvågner til en mørk januarmorgen i Aarhus, hvor solen først står op 08:51."
+    },
+    {
+      "type": "clip",
+      "src": "clip_01.mp3",
+      "duration": 152.83,
+      "label": "Nyt fra Aarhus · Sporten",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Den vækker altså bedre end kaffe.",
+          "segment": "aarhus",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det gør den. Og så lidt hjemlige toner fra Aarhus.",
+          "segment": "aarhus",
+          "start": 5.45
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Som er forbløffende stille en lørdag morgen den anden januar.",
+          "segment": "aarhus",
+          "start": 9.73
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja, byen ligger jo lidt og kommer sig stadig. Halvdelen har fri, og den anden halvdel sover.",
+          "segment": "aarhus",
+          "start": 14.94
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Der er ikke mange store nyheder fra byen i dag, og det er faktisk en slags godt tegn.",
+          "segment": "aarhus",
+          "start": 22.81
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Vejret er med os i hvert fald. Tørt, svag vind, fire grader på det højeste.",
+          "segment": "aarhus",
+          "start": 30.07
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Men mørkt. Du har reelt syv timer med lys, Frederik.",
+          "segment": "aarhus",
+          "start": 36.48
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så hvis man vil ud i dagslys, skal man ud mellem ni og tre.",
+          "segment": "aarhus",
+          "start": 40.93
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og ellers er der jo caféer i Aarhus. Det er en helt legitim plan.",
+          "segment": "aarhus",
+          "start": 45.97
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Sporten. Og der er faktisk dansk succes at tage fat i.",
+          "segment": "sport",
+          "start": 54.26
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Holger Rune slog en stjerne i årets første kamp, skriver DR Sporten.",
+          "segment": "sport",
+          "start": 58.51
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og Clara Tauson vandt også. Så dansk tennis fik en perfekt start på United Cup.",
+          "segment": "sport",
+          "start": 63.86
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er en fin måde at åbne året på. Rune har jo haft nogle sæsoner med op og ned.",
+          "segment": "sport",
+          "start": 70.08
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så er det transfervindue, og det er din yndlingssport, Mads.",
+          "segment": "sport",
+          "start": 76.46
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ha! Ja. Norske medier kører rygter om Antonio Nusa, og der bliver nævnt meget store beløb.",
+          "segment": "sport",
+          "start": 81.18
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvor store?",
+          "segment": "sport",
+          "start": 88.26
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "TV 2 kalder det en milliardbesked. Og der bliver nævnt Arsenal i rygterne. Men det er altså rygter.",
+          "segment": "sport",
+          "start": 89.13
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Januarvinduet er jo også bare en rygtemaskine.",
+          "segment": "sport",
+          "start": 96.92
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Helt enig. Halvdelen af det bliver aldrig til noget.",
+          "segment": "sport",
+          "start": 100.54
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så er der en dansk historie i United. DR skriver, at Manchester United kalder en dansker hjem.",
+          "segment": "sport",
+          "start": 104.64
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, altså hjem fra leje. Detaljerne er ikke helt på plads endnu, så vi holder øje.",
+          "segment": "sport",
+          "start": 112.27
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og der er masser af Premier League i dag?",
+          "segment": "sport",
+          "start": 118.73
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Fuld lørdag. Brighton mod Manchester United, Chelsea mod Newcastle, Liverpool mod Coventry.",
+          "segment": "sport",
+          "start": 121.96
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og Bournemouth mod Aston Villa.",
+          "segment": "sport",
+          "start": 129.12
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja, hvor Villa leder efter revanche efter et kollaps. Og Forest mod Fulham.",
+          "segment": "sport",
+          "start": 131.56
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "En af de der lørdage, hvor sofaen bare vinder.",
+          "segment": "sport",
+          "start": 137.46
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Helt klart. Og Leeds er i øvrigt i kanonform, syv sejre i de seneste ti kampe.",
+          "segment": "sport",
+          "start": 141.09
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Godt. Vi løfter stemningen lidt her. Bruno Mars og That's What I Like.",
+          "segment": "sport",
+          "start": 147.23
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:0KKkJNfGyhkQ5aFogxQAPU",
+      "name": "That's What I Like",
+      "artist": "Bruno Mars",
+      "album": "24K Magic",
+      "image": "https://i.scdn.co/image/ab67616d0000b273232711f7d66a1e19e89e28c5",
+      "duration_ms": 206693,
+      "url": "https://open.spotify.com/track/0KKkJNfGyhkQ5aFogxQAPU",
+      "kobling": "Internationalt hit med drive efter en tung nyhedsblok – løfter stemningen uden at blive fjollet."
+    },
+    {
+      "type": "clip",
+      "src": "clip_02.mp3",
+      "duration": 122.6,
+      "label": "Musiknyt",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Den der er bare svær at sidde stille til.",
+          "segment": "musik",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Nej, umuligt. Og så til musiknyt, hvor der er dansk album på vej.",
+          "segment": "musik",
+          "start": 5.86
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Andreas Odbjerg. Tredje album, og det kommer allerede den femtende januar.",
+          "segment": "musik",
+          "start": 10.98
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Om to uger, altså. Det hedder Jeg sku' nok ha' holdt min kæft.",
+          "segment": "musik",
+          "start": 16.82
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ha! Den titel er jo sin egen anmeldelse.",
+          "segment": "musik",
+          "start": 21.7
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Han annoncerede det på Instagram, skriver Soundvenue. Og der er tolv numre.",
+          "segment": "musik",
+          "start": 24.85
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Blandt andet Medina-samarbejdet Den forbandede kærlighed og det store solohit Jeg tror jeg elsker dig for evigt.",
+          "segment": "musik",
+          "start": 30.77
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Han har jo brugt hele sidste år på singler. Nu samler han dem.",
+          "segment": "musik",
+          "start": 39.59
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Senest han var albumaktuel var i fireogtyve med Un Hommage. Den fik fire stjerner i Soundvenue.",
+          "segment": "musik",
+          "start": 44.48
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og hvis man så ham på Grøn i sommer, har man måske allerede hørt nogle af de nye.",
+          "segment": "musik",
+          "start": 51.97
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Der er en sang, der hedder White Boy Moves. Den vil jeg altså gerne høre.",
+          "segment": "musik",
+          "start": 58.35
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Så er der Lana Del Rey, som har sat dato. To album, samme dag.",
+          "segment": "musik",
+          "start": 64.1
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "To? På én gang?",
+          "segment": "musik",
+          "start": 68.99
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja. Det ene hedder Stove, det andet You've Got a Friend. Begge udkommer sekstende april.",
+          "segment": "musik",
+          "start": 70.17
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og Stove skulle efter sigende være et countryalbum.",
+          "segment": "musik",
+          "start": 77.11
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det har hun selv sagt tidligere, ja. Jack Antonoff producerer igen.",
+          "segment": "musik",
+          "start": 81.12
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Klassisk makkerpar efterhånden.",
+          "segment": "musik",
+          "start": 86.41
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Titelnummeret fra You've Got a Friend lander allerede den fjortende januar.",
+          "segment": "musik",
+          "start": 88.85
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og så er der Chappell Roan, som har skrevet nytårsbrev til sine fans.",
+          "segment": "musik",
+          "start": 94.76
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hvad siger hun?",
+          "segment": "musik",
+          "start": 100.2
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "At album nummer to er firs procent skrevet. Og at hun er glad igen.",
+          "segment": "musik",
+          "start": 101.38
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Hun kaldte ellers året, der gik, for måske det værste i sit liv.",
+          "segment": "musik",
+          "start": 106.66
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ja. Så det er faktisk en fin melding at gå ind i det nye år med.",
+          "segment": "musik",
+          "start": 111.7
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og når vi nu taler om hende: her er Lana Del Rey med Young And Beautiful.",
+          "segment": "musik",
+          "start": 116.75
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:2nMeu6UenVvwUktBCpLMK9",
+      "name": "Young And Beautiful",
+      "artist": "Lana Del Rey",
+      "album": "Young And Beautiful",
+      "image": "https://i.scdn.co/image/ab67616d0000b273d7fb3e4c63020039d1cff6b2",
+      "duration_ms": 236053,
+      "url": "https://open.spotify.com/track/2nMeu6UenVvwUktBCpLMK9",
+      "kobling": "Direkte kobling til musiknyt, hvor Andreas Odbjerg annoncerer nyt album – alternativt Lana Del Rey, der lige har sat dato for to album."
+    },
+    {
+      "type": "clip",
+      "src": "clip_03.mp3",
+      "duration": 95.87,
+      "label": "Dagens lette historie · Tak for i dag",
+      "transcript": [
+        {
+          "vaert": "Mads",
+          "tekst": "Okay, og så noget helt andet. Vidste du, at dans er den hurtigste vej til opmærksomhed?",
+          "segment": "let",
+          "start": 2.63
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Det lyder som noget, du har fundet på.",
+          "segment": "let",
+          "start": 8.24
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Nej, det er Politiken. Citatet er: hvis du vil fange nogens opmærksomhed, er det nemmeste, du kan gøre, at danse.",
+          "segment": "let",
+          "start": 10.69
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Okay. Og det virker?",
+          "segment": "let",
+          "start": 17.98
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Ret vildt, ja. Et enkelt trin kan sende en sang ud som en steppebrand på sociale medier.",
+          "segment": "let",
+          "start": 19.27
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så er der ham den unge, Adam Ahmad.",
+          "segment": "let",
+          "start": 24.94
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Præcis. Ukendt teenager, et par armsving, og så er han pludselig verdensstjerne på TikTok.",
+          "segment": "let",
+          "start": 27.39
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Altså, det er jo lidt vanvittigt, at et par armsving slår alt muligt andet.",
+          "segment": "let",
+          "start": 33.2
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Det er faktisk ret interessant, hvis man arbejder med markedsføring. Bevægelse holder folk på videoen.",
+          "segment": "let",
+          "start": 38.03
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Frederik, du må meget gerne lade være med at foreslå det på mandagens møde.",
+          "segment": "let",
+          "start": 44.61
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Eller gør det. Og fortæl os så, hvordan det gik.",
+          "segment": "let",
+          "start": 49.44
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Og så er vi ved vejs ende. Tak fordi du lagde øre til, Frederik.",
+          "segment": "outro",
+          "start": 55.27
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Husk at tjekke afgangen, hvis du eller nogen du kender skal flyve i dag.",
+          "segment": "outro",
+          "start": 61.19
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ja. Og ellers: tørt vejr, svag vind og lys fra omkring ni til tre i Aarhus.",
+          "segment": "outro",
+          "start": 67.84
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Og en Premier League-lørdag at læne sig ind i.",
+          "segment": "outro",
+          "start": 74.78
+        },
+        {
+          "vaert": "Sofie",
+          "tekst": "Ha! Ja. Hav en rigtig god lørdag derude.",
+          "segment": "outro",
+          "start": 79.03
+        },
+        {
+          "vaert": "Mads",
+          "tekst": "Vi slutter med The Weeknd og Blinding Lights. Vi ses i morgen.",
+          "segment": "outro",
+          "start": 82.73
+        }
+      ]
+    },
+    {
+      "type": "track",
+      "uri": "spotify:track:0VjIjW4GlUZAMYd2vXMi3b",
+      "name": "Blinding Lights",
+      "artist": "The Weeknd",
+      "album": "After Hours",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738863bc11d2aa12b54f5aeb36",
+      "duration_ms": 200040,
+      "url": "https://open.spotify.com/track/0VjIjW4GlUZAMYd2vXMi3b",
+      "kobling": ""
+    }
+  ],
+  "podcast": "podcast.mp3",
+  "podcast_duration": 625.57,
+  "sources": [
+    {
+      "segment": "nyheder",
+      "titel": "USA og Israel angriber Iran igen",
+      "kilde": "Politiken",
+      "link": "https://politiken.dk/internationalt/art11116015/USA-og-Israel-angriber-Iran-igen"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "USA: Iran har 'stadig mere omfattende' attentatplaner mod Trump",
+      "kilde": "DR Udland",
+      "link": "https://www.dr.dk/nyheder/udland/iran-lukker-sit-luftrum-efter-meldinger-eksplosioner-fra-iransk-stats-tv?focusId=13138454#liveblog-embed"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Fly fra København er påvirket efter angreb i Iran",
+      "kilde": "Politiken",
+      "link": "https://politiken.dk/rejser/art11116154/Fly-fra-K%C3%B8benhavn-er-p%C3%A5virket-efter-angreb-i-Iran"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "Mette Frederiksen advarer om flere russiske angreb",
+      "kilde": "DR Indland",
+      "link": "https://www.dr.dk/nyheder/politik/mette-frederiksen-advarer-om-flere-russiske-angreb"
+    },
+    {
+      "segment": "nyheder",
+      "titel": "3.000 boligejere har fejlagtigt fået fjernet deres skattestop",
+      "kilde": "Politiken",
+      "link": "https://politiken.dk/danmark/art11113070/3.000-boligejere-har-fejlagtigt-f%C3%A5et-fjernet-deres-skattestop"
+    },
+    {
+      "segment": "sport",
+      "titel": "Rune slår stjerne i årets første kamp",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/tennis/seneste-nyt-om-tennis?focusId=13138752#liveblog-embed"
+    },
+    {
+      "segment": "sport",
+      "titel": "Fotballryktene: Milliardbeskjed om Nusa",
+      "kilde": "TV 2",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1USW9oUjB4QmpzZ1dPQURTenRRNm1wSkJuU256VnJCOWpua2RjQ2ZrVHQtNUxOcTV1ekVYVXNYY28yYnRPZlRjTGdfcHhPVnJoXzFlRkRORFFRSXlJNHdhZGRSR05YZmxJVVE?oc=5"
+    },
+    {
+      "segment": "sport",
+      "titel": "Brighton – Manchester United på TV: Pochettino jakter tredje strake seier",
+      "kilde": "TVkampen.com",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVmpXcmU1S0Rhb1U2Yi1ob2xBNHZGX0FudUUzQWNUc2tYLUdCM1Z4Y0o1bUxXTFptRkpUbEllSGlQWW53UnEwYWNkUkxpNUgtSjk4NHUwOWVzU2wydzJld1VWQUhQM1B4X3BNc3BGQkI5bThXS0R6V0RWcFZ0Q0FaMnRoVQ?oc=5"
+    },
+    {
+      "segment": "sport",
+      "titel": "Manchester United kalder dansker hjem",
+      "kilde": "DR Sporten",
+      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13136792#liveblog-embed"
+    },
+    {
+      "segment": "musik",
+      "titel": "Andreas Odbjerg annoncerer nyt album – ude meget snart",
+      "kilde": "Soundvenue",
+      "link": "https://soundvenue.com/musik/2027/01/andreas-odbjerg-annoncerer-nyt-album-ude-meget-snart-711305"
+    },
+    {
+      "segment": "musik",
+      "titel": "Lana Del Rey deler udgivelsesdato for to kommende album",
+      "kilde": "Soundvenue",
+      "link": "https://soundvenue.com/musik/2027/01/lana-del-rey-deler-udgivelsesdato-for-to-kommende-album-711303"
+    },
+    {
+      "segment": "musik",
+      "titel": "Chappell Roan says second album is “80 per cent written”: “I’m happy again”",
+      "kilde": "NME",
+      "link": "https://www.nme.com/news/music/chappell-roan-says-second-album-is-80-per-cent-written-im-happy-again-3980134"
+    },
+    {
+      "segment": "let",
+      "titel": "»Hvis du vil fange nogens opmærksomhed, er det nemmeste, du kan gøre, at danse«",
+      "kilde": "Politiken",
+      "link": "https://politiken.dk/kultur/art11104942/%C2%BBHvis-du-vil-fange-nogens-opm%C3%A6rksomhed-er-det-nemmeste-du-kan-g%C3%B8re-at-danse%C2%AB"
+    }
+  ],
+  "kildestatus": {
+    "nyheder/DR Nyheder": "ok (20)",
+    "nyheder/DR Indland": "ok (20)",
+    "nyheder/DR Udland": "ok (20)",
+    "nyheder/TV 2 Nyheder": "ok (0)",
+    "nyheder/Politiken": "ok (20)",
+    "nyheder/Google News DK": "ok (30)",
+    "nyheder/Google News Tech": "ok (40)",
+    "nyheder/Google News Økonomi": "ok (40)",
+    "nyheder/Google News AI & marketing": "ok (40)",
+    "lokalt/TV 2 Østjylland": "ok (0)",
+    "lokalt/Google News Aarhus": "ok (1)",
+    "lokalt/Århus Stiftstidende": "ok (0)",
+    "sport/DR Sporten": "ok (20)",
+    "sport/TV 2 Sport": "ok (0)",
+    "sport/Bold.dk": "ok (0)",
+    "sport/Google News Fodbold": "ok (10)",
+    "sport/Google News Sport": "ok (40)",
+    "musik/GAFFA": "ok (0)",
+    "musik/Soundvenue": "ok (10)",
+    "musik/Pitchfork News": "ok (30)",
+    "musik/NME": "ok (10)",
+    "musik/Google News Musik": "ok (12)"
+  },
+  "test": false
+}
